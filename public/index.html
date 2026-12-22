@@ -97,6 +97,35 @@ button{font-family:inherit}
 .ruler .lbls{display:flex;justify-content:space-between;margin-top:5px}
 .ruler .now{position:absolute;right:0;top:-18px;color:var(--dim)}
 
+#globe{cursor:grab;-webkit-user-select:none;user-select:none}
+#globe.drag{cursor:grabbing}#globe.hit{cursor:pointer}
+.g-title{transition:opacity .3s}
+.city-bar{display:flex;align-items:center;gap:6px;margin-top:10px;overflow-x:auto;padding:2px 0 6px;scrollbar-width:thin}
+.city-bar>span{font:400 11px var(--mono);color:var(--dim);white-space:nowrap;margin-right:6px}
+.city-bar .chip{white-space:nowrap;flex:none;min-height:34px}
+.city-bar .chip.main{color:var(--text);border-color:rgba(224,169,63,.4)}
+.city-bar .chip[aria-pressed="true"]{color:var(--gold2)}
+.cp{position:absolute;top:12px;right:12px;bottom:12px;width:400px;z-index:4;display:flex;flex-direction:column;background:rgba(7,11,19,.94);backdrop-filter:blur(10px);border:1px solid var(--line2);border-radius:10px;overflow:hidden}
+.cp-h{display:flex;justify-content:space-between;gap:12px;padding:14px 16px 10px}
+.cp-h h2{margin:0;font:600 18px/1.25 var(--sans);color:var(--white)}
+.cp-h p{margin:4px 0 0;font:400 11px/1.5 var(--mono);color:var(--dim)}
+.cp-x{flex:none;width:40px;height:40px;margin:-6px -8px 0 0;background:none;border:0;border-radius:6px;color:var(--dim);font-size:24px;line-height:1;cursor:pointer}
+.cp-x:hover{color:var(--white)}
+.cp-t{display:flex;gap:6px;padding:0 16px 10px}
+.cp-b{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:0 16px;border-top:1px solid var(--line)}
+.cp-w{height:100%;margin:0 -6px}
+.cp-f a{color:var(--text)}
+.cp-r em{font-style:normal;text-align:right;white-space:nowrap}
+.cp-note{margin:14px 0;font-size:12.5px;line-height:1.55;color:var(--dim)}
+.cp-g,.cp-r.fx{display:grid;grid-template-columns:minmax(0,1fr) 72px 92px;gap:8px;align-items:center}
+.cp-g{padding:14px 0 6px;font:400 10.5px var(--mono);color:var(--dim)}.cp-g span:first-child{color:var(--gold2)}.cp-g span+span{text-align:right}
+.cp-r.fx{padding:12px 0;border-bottom:1px solid var(--line);font:400 12.5px var(--mono);font-variant-numeric:tabular-nums}.cp-r.fx b{color:var(--white);font:600 13.5px/1.3 var(--sans)}.cp-r.fx small{font:400 11px var(--mono);color:var(--dim)}.cp-r.fx em+em{color:var(--white)}
+.cp-n{padding:12px 0;border-bottom:1px solid var(--line)}
+.cp-n b{display:block;font:600 14px/1.4 var(--sans);color:var(--white)}
+.cp-n p{margin:5px 0 0;font-size:13px;line-height:1.55;color:var(--text)}
+.cp-m{padding:22px 0;color:var(--dim);font-size:13px}
+.cp-f{padding:9px 16px;border-top:1px solid var(--line);font:400 10.5px/1.5 var(--mono);color:var(--dim)}
+
 .mk2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:12px}
 .big{font:300 64px/1 var(--sans);color:var(--white);letter-spacing:-1px;font-variant-numeric:tabular-nums}
 .big small{font:400 13px var(--mono);color:var(--dim);margin-left:8px;letter-spacing:0}
@@ -169,7 +198,7 @@ button{font-family:inherit}
 .player.on .wave i{background:var(--gold)}
 .pctl{display:flex;gap:8px}
 .pctl button{background:transparent;border:1px solid var(--line2);color:var(--text);border-radius:6px;font:400 12px var(--mono);padding:6px 10px;cursor:pointer;min-height:36px}
-.now{font:500 17px/1.5 var(--sans);color:var(--white);min-height:78px;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
+.player .now{font:500 17px/1.5 var(--sans);color:var(--white);min-height:78px;background:rgba(0,0,0,.35);border:1px solid var(--line);border-radius:8px;padding:12px 14px}
 .sub-l{display:flex;justify-content:space-between;font:400 10.5px var(--mono);color:var(--faint)}
 .prog2{height:3px;background:var(--line2);border-radius:2px;overflow:hidden}.prog2 i{display:block;height:100%;width:0;background:var(--gold);transition:width .4s}
 
@@ -250,6 +279,7 @@ details summary{cursor:pointer;color:var(--gold2)}
 .gx .kpis b{display:block;font:400 18px var(--mono);margin-top:3px;font-variant-numeric:tabular-nums}
 #gx-chart{width:100%;height:190px;display:block;margin-top:14px}
 .gx-msg{font:400 12px var(--mono);color:var(--dim);margin-top:10px;min-height:18px}
+.tv-c{font:400 11px var(--mono);text-align:right;padding-top:4px;padding-bottom:4px}.tv-c a,.sec-h span a,.gx-msg a{color:var(--dim)}
 .live-wrap{height:0;overflow:hidden;transition:height .4s}
 @media (max-width:1100px){.gx{grid-template-columns:minmax(0,1fr)}}
 .mnav{display:none}
@@ -286,6 +316,9 @@ details summary{cursor:pointer;color:var(--gold2)}
   body{font-size:15px}
   .story p{font-size:15px}
 }
+@media (min-width:1101px){.globe-panel.open .g-head{right:436px;grid-template-columns:minmax(0,1fr)}.globe-panel.open .pil:nth-child(n+2){display:none}.globe-panel.open .ruler{right:436px}}
+@media (min-width:681px) and (max-width:1100px){.globe-panel.open .g-title{opacity:0}.cp{width:360px}.globe-panel.open .g-head,.globe-panel.open .ruler{right:396px}}
+@media (max-width:680px){.cp{position:fixed;top:auto;left:0;right:0;bottom:calc(43px + env(safe-area-inset-bottom,0px));width:auto;height:62vh;z-index:29;border-radius:14px 14px 0 0;border-width:1px 0 0;background:#070B13}.city-bar .chip{min-height:40px}.city-bar>span{display:none}}
 @media (prefers-reduced-motion:reduce){.tape-in{animation:none}.term .c{animation:none}}
 </style>
 </head>
@@ -306,12 +339,13 @@ details summary{cursor:pointer;color:var(--gold2)}
   </header>
 </div>
 <div class="live-wrap" id="tv-tape-wrap" aria-label="Canlı fiyat şeridi"><div style="height:46px"></div></div>
+<div class="tv-c wrap" id="tape-c" hidden><a href="https://tr.tradingview.com/" target="_blank" rel="noopener nofollow">Piyasa verisi: TradingView</a></div>
 <div class="tape" aria-label="Piyasa şeridi"><div class="tape-in" id="tape"></div></div>
 
 <div class="wrap">
   <section class="hero" aria-label="Genel bakış">
     <div class="panel globe-panel" data-hot>
-      <canvas id="globe" aria-hidden="true"></canvas>
+      <canvas id="globe" role="img" aria-label="Çevrilebilir dünya haritası. Şehirler haritanın altındaki düğmelerden de açılır."></canvas>
       <div class="g-title">
         <div class="k">Piyasa Amerika · canlı masa</div>
         <h1>Amerika'nın <b>gündemi</b></h1>
@@ -322,7 +356,14 @@ details summary{cursor:pointer;color:var(--gold2)}
         <div class="line"><div class="cur" id="r-cur"></div><span class="now" id="r-now"></span></div>
         <div class="lbls"><span>04:00 açılış öncesi</span><span>09:30 açılış</span><span>16:00 kapanış</span><span>20:00 ET</span></div>
       </div>
+      <aside class="cp" id="cp" role="region" aria-labelledby="cp-name" hidden>
+        <div class="cp-h"><div><h2 id="cp-name" tabindex="-1"></h2><p id="cp-sub"></p></div><button class="cp-x" type="button" id="cp-x" aria-label="Paneli kapat">×</button></div>
+        <div class="cp-t" id="cp-t" role="group" aria-label="Görünüm"></div>
+        <div class="cp-b" id="cp-b" tabindex="0" aria-label="Liste"></div>
+        <div class="cp-f" id="cp-f"></div>
+      </aside>
     </div>
+    <div class="city-bar" id="city-bar" role="group" aria-label="Haritadaki şehirler"><span>Dünyayı çevir, şehre tıkla</span></div>
   </section>
 
   <div class="panel note-bar"><span class="ok a">YASAL</span><span>Bu platformdaki hiçbir içerik <b>yatırım tavsiyesi değildir</b>. <a href="#yasal">Yasal uyarıyı oku</a></span></div>
@@ -351,22 +392,15 @@ details summary{cursor:pointer;color:var(--gold2)}
     <div class="gx">
       <div class="panel pb" style="padding:20px" data-hot>
         <form id="gx-form" onsubmit="return false">
-          <div class="fl"><label for="gx-sym">Hisse, fon veya kripto</label>
+          <div class="fl"><label for="gx-sym">Yatırım</label>
             <select id="gx-sym">
               <optgroup label="Endeks ve fon">
                 <option value="SPX" selected>S&amp;P 500 endeksi</option>
-                <option value="SPY">SPY · S&amp;P 500 fonu (temettüler dahil)</option>
+                <option value="SPTR">S&amp;P 500, temettüler yeniden yatırılırsa</option>
               </optgroup>
-              <optgroup label="Dev şirketler">
-                <option value="AAPL">Apple (AAPL)</option><option value="MSFT">Microsoft (MSFT)</option><option value="NVDA">Nvidia (NVDA)</option>
-                <option value="AMZN">Amazon (AMZN)</option><option value="GOOGL">Alphabet · Google (GOOGL)</option><option value="META">Meta (META)</option>
-                <option value="TSLA">Tesla (TSLA)</option>
-              </optgroup>
-              <optgroup label="Kripto"><option value="BTC-USD">Bitcoin (BTC)</option></optgroup>
-              <option value="__custom" id="gx-custom-opt" hidden disabled>Başka bir hisse kodu yaz…</option>
+              <optgroup label="Emtia"><option value="AU">Altın (ons)</option></optgroup>
             </select>
           </div>
-          <div class="fl" id="gx-custom-wrap" hidden><label for="gx-custom">Hisse kodu (ör. AMD, PLTR, VOO)</label><input id="gx-custom" type="text" autocomplete="off" placeholder="AMD" style="text-transform:uppercase"></div>
           <div class="frow">
             <div class="fl"><label for="gx-amt">Yatırılan tutar ($)</label><input id="gx-amt" type="number" inputmode="decimal" min="1" step="any" value="10000"></div>
             <div class="fl"><label for="gx-year">Başlangıç yılı</label><select id="gx-year"></select></div>
@@ -382,6 +416,7 @@ details summary{cursor:pointer;color:var(--gold2)}
         <div class="kpis"><div><span>Toplam getiri</span><b id="gx-tot">—</b></div><div><span>Yıllık ortalama</span><b id="gx-cagr">—</b></div><div><span>Kazanç</span><b id="gx-gain">—</b></div></div>
         <svg id="gx-chart" viewBox="0 0 600 190" preserveAspectRatio="none" aria-hidden="true"></svg>
         <div class="gx-msg" id="gx-msg"></div>
+        <div class="gx-msg">Veri: <a href="https://github.com/datasets/s-and-p-500" target="_blank" rel="noopener">Robert Shiller, S&amp;P 500</a> · <a href="https://github.com/datasets/gold-prices" target="_blank" rel="noopener">Dünya Bankası, altın</a></div>
       </div>
     </div>
   </section>
@@ -389,6 +424,7 @@ details summary{cursor:pointer;color:var(--gold2)}
   <section class="sec" id="piyasalar" aria-labelledby="h-mk">
     <div class="sec-h"><h2 id="h-mk">Piyasalar</h2><span>endeksler, makro ve canlı paneller</span></div>
     <div class="live-wrap panel" id="tv-quotes-wrap" style="border-width:0;margin-bottom:12px"><div style="height:520px"></div></div>
+    <div class="tv-c" id="quotes-c" style="margin:-6px 0 12px" hidden><a href="https://tr.tradingview.com/" target="_blank" rel="noopener nofollow">Piyasa verisi: TradingView</a></div>
     <div class="mk2">
       <div class="panel" data-hot>
         <div class="ph"><h2 id="lead-name">S&amp;P 500</h2><span class="pill" id="lead-chg">—</span></div>
@@ -473,6 +509,7 @@ details summary{cursor:pointer;color:var(--gold2)}
         <button class="chip" type="button" data-h="CRYPTO" aria-pressed="false">Kripto</button>
       </div></div>
     <div class="panel tv"><div class="tv-fallback">Canlı ısı haritası TradingView'den yüklenir.<br>Görünmüyorsa sayfayı yenile; veriler gecikmeli olabilir.</div><div id="w-heat" style="position:relative;height:100%"></div></div>
+    <div class="tv-c" style="margin-top:8px"><a href="https://tr.tradingview.com/" target="_blank" rel="noopener nofollow">Piyasa verisi: TradingView</a></div>
   </section>
 
   <section class="sec" id="sirketler" aria-labelledby="h-co">
@@ -528,7 +565,6 @@ details summary{cursor:pointer;color:var(--gold2)}
 <nav class="mnav" aria-label="Alt menü"><a href="#top">Genel</a><a href="#haberler">Haberler</a><a href="#kripto">Kripto</a><a href="#piyasalar">Piyasa</a><a href="#abone">Abone</a></nav>
 
 <script id="snapshot" type="application/json">{"date": "2026-12-19", "asOfLabel": "19 Ara 2026 Cumartesi · 08:15 (ABD Doğu) · hafta sonu özeti", "headline": "Wall Street haftayı üç günlük ralliyle kapattı; kuantum hisseleri JPMorgan haberiyle uçtu", "summary": "S&P 500 Cuma %1,5 yükselerek 7.301'e çıktı; 2025 Nisan'ından beri en iyi üç günü yaşadı ve haftayı +%3,3 ile kapattı (Nasdaq +%5,5). JPMorgan'ın 'kuantuma dayanıklı şifreleme' takvimiyle Quantinuum %16, D-Wave %12 yükseldi; Anthropic 2 trilyon $'ı aştı. Micron ve Nike ise bilanço sonrası %6+ düştü. Hafta sonu Bitcoin ~%5 toparlanarak 47 bin $'a çıktı. Gelecek hafta kısa: Çarşamba PCE enflasyonu ve büyüme verisi var, Fed'in Ocak'ta faiz artırma ihtimali hâlâ ~%80'in üzerinde.", "indices": [{"chg": 1.46, "name": "S&P 500", "note": "18 Ara kapanış · hafta +%3,3 · yıl başından +%6,7", "value": 7301.33}, {"chg": 1.92, "name": "Nasdaq Bileşik", "note": "18 Ara kapanış · hafta +%5,5", "value": 24888.18}, {"chg": 1.23, "name": "Dow Jones", "note": "18 Ara kapanış · hafta +%1,2", "value": 49574.63}, {"chg": 0.72, "name": "Russell 2000", "note": "18 Ara kapanış · hafta +%1,5", "value": 2687.17}], "macro": [{"name": "10 yıllık tahvil", "note": "18 Ara kapanış · %5 sınırının hemen altında", "value": "%4,98"}, {"chg": -0.56, "name": "Petrol (WTI)", "note": "18 Ara · Hürmüz'de tanker saldırıları haberleri", "value": "$81,05"}, {"chg": -1.59, "name": "Altın", "note": "18 Ara · güçlü dolar baskısı", "value": "$3.675"}, {"chg": -14.67, "name": "VIX (korku endeksi)", "note": "18 Ara · sakinleşme", "value": "17,39"}], "crypto": [{"chg": 4.95, "name": "Bitcoin", "note": "19 Ara sabah · ETF çıkışları 6 gün sonra durdu", "price": 47041, "symbol": "BTC"}, {"chg": 9.67, "name": "Ethereum", "note": "19 Ara sabah", "price": 1566.51, "symbol": "ETH"}, {"chg": 8.21, "name": "Solana", "note": "19 Ara sabah", "price": 60.18, "symbol": "SOL"}], "calendar": [{"day": "Cumartesi 19 – Pazar 20 Ara", "items": ["ABD borsaları kapalı; kripto 7/24 işlem görüyor", "Fiyatlar 18 Aralık Cuma kapanışıdır"]}, {"day": "Pazartesi 21 Ara", "items": ["Açılış öncesi: Nasdaq-100 değişikliği (Anthropic, GM, Hilton, Kimberly-Clark, Medline giriyor; CoreWeave, DexCom, Microchip, Alnylam, Old Dominion çıkıyor) ve S&P 500 dönemsel güncellemesi", "08:30: Chicago Fed ulusal aktivite endeksi"]}, {"day": "Salı 22 Ara", "items": ["Açılış öncesi: Paychex bilançosu", "10:00: Tüketici güveni (Aralık) · Richmond Fed endeksi", "GlobalFoundries temettüsü"]}, {"day": "Çarşamba 23 Ara", "items": ["08:30: 3. çeyrek büyümesi (3. tahmin), Kasım PCE enflasyonu (Fed'in baktığı gösterge), dayanıklı mal siparişleri", "10:00: Yeni konut satışları"]}, {"day": "Perşembe 24 – Cuma 25 Ara", "items": ["24 Ara 08:30: Haftalık işsizlik başvuruları · borsa 13:00'te kapanıyor", "25 Ara: Noel, borsalar kapalı"]}, {"day": "İleride", "items": ["31 Ara: Rigetti'nin Hindistan sistemi kabul tarihi", "5 Oca: Anthropic'te yeni kilit açılımı", "12 Oca: GE Vernova temettü hak kesim", "14 Oca: JPMorgan bilançosu", "26-27 Oca: Fed toplantısı (faiz artışı ihtimali ~%84) · ~26-27 Oca: Corning bilançosu", "4 Şub: IREN bilançosu"]}], "sources": [{"title": "Closing Look — Friday, December 18, 2026", "url": "https://closinglook.substack.com/p/friday-december-18-2026"}, {"title": "AP — How major US stock indexes fared Friday 12/18/2026", "url": "https://krmg.com/2026/12/18/how-major-us-stock-indexes-fared-friday-12-18-2026/"}, {"title": "TokenPost — Quantinuum shares climb 16.24% as JPMorgan sets encryption target", "url": "https://www.tokenpost.com/news/investing/78622"}, {"title": "Motley Fool — Why D-Wave Quantum stock popped today", "url": "https://www.fool.com/investing/2026/12/18/why-d-wave-quantum-stock-popped-today/"}, {"title": "GuruFocus — Jefferies raises Quantinuum price target", "url": "https://www.gurufocus.com/news/9264297/why-quantinuum-qnt-stock-is-up-today-jefferies-raises-price-target"}, {"title": "CNBC — QBTS quote", "url": "https://www.cnbc.com/quotes/QBTS"}, {"title": "stockanalysis.com — IREN", "url": "https://stockanalysis.com/stocks/iren/"}, {"title": "stockanalysis.com — VOO", "url": "https://stockanalysis.com/etf/voo/"}, {"title": "stockanalysis.com — JPM", "url": "https://stockanalysis.com/stocks/jpm/"}, {"title": "stockanalysis.com — GLW", "url": "https://stockanalysis.com/stocks/glw/"}, {"title": "stockanalysis.com — SPY holdings", "url": "https://stockanalysis.com/etf/spy/holdings/"}, {"title": "stockanalysis.com — Largest US companies", "url": "https://stockanalysis.com/list/largest-us-companies/"}, {"title": "stockanalysis.com — DIS", "url": "https://stockanalysis.com/stocks/dis/"}, {"title": "stockanalysis.com — MRVL", "url": "https://stockanalysis.com/stocks/mrvl/"}, {"title": "stockanalysis.com — GEV", "url": "https://stockanalysis.com/stocks/gev/"}, {"title": "stockanalysis.com — NBIS", "url": "https://stockanalysis.com/stocks/nbis/"}, {"title": "stockanalysis.com — SOXL holdings (Micron)", "url": "https://stockanalysis.com/etf/soxl/holdings/"}, {"title": "nasdaq.com — Prediction: SpaceX will be the most-watched stock of 2027", "url": "https://www.nasdaq.com/articles/prediction-spacex-will-be-most-watched-stock-2027-and-elon-musk-only-part-reason"}, {"title": "nasdaq.com — My 3 favorite AI semiconductor stocks for 2027", "url": "https://www.nasdaq.com/articles/my-3-favorite-ai-semiconductor-stocks-2027"}, {"title": "nasdaq.com — Quantum names form bullish cup-with-handles", "url": "https://www.nasdaq.com/articles/quantum-names-form-bullish-cup-handles-stocks-watch"}, {"title": "investingLive — Cerebras raises 2026 outlook", "url": "https://investinglive.com/stocks/cerebras-raises-2026-outlook-sees-revenue-tripling-in-2027-as-26bn-backlog-builds/"}, {"title": "MarketAlleys Daily Brief — Dec 19, 2026", "url": "https://marketalleys.com/post/marketalleys-daily-brief-2026-12-19"}, {"title": "CryptoTicker — Bitcoin tops $47,000 as ETF outflows end", "url": "https://cryptoticker.io/en/bitcoin-price-tops-47000-as-etf-outflows-end-and-shorts-liquidated"}, {"title": "MLQ — Week ahead: PCE, Q3 GDP, Paychex", "url": "https://mlq.ai/news/week-ahead-pce-inflation-q3-gdp-and-paychex-in-a-christmas-shortened-week/"}, {"title": "Schaeffer's — The week ahead", "url": "https://www.schaeffersresearch.com/content/news/2026/12/17/the-week-ahead-inflation-gdp-data-close-out-christmas-week"}], "news": [{"title": "Kuantum hisseleri JPMorgan'ın şifreleme takvimiyle uçtu", "summary": "Reuters'ın haberine göre JPMorgan CEO'su Jamie Dimon, bankanın sistemlerinin bir kısmını 1 Temmuz 2027'ye kadar 'kuantuma dayanıklı şifrelemeye' hazırlamayı hedeflediğini diğer banka yöneticilerine anlattı. Quantinuum %16,2 (67,70 $), D-Wave %11,8 (10,42 $), Rigetti ~%13, IonQ ~%9-11 yükseldi.", "impact": "up", "sector": "Kuantum", "tickers": ["QNT", "QBTS", "RGTI", "IONQ", "JPM"]}, {"title": "S&P 500 üç günde ~%6 toparlandı, haftayı +%3,3 ile kapattı", "summary": "Cuma S&P 500 %1,46 artışla 7.301,33'e, Nasdaq %1,92 artışla 24.888'e çıktı; 11 sektörün hepsi yükseldi. Endeks, hafta başında rekorunun ~%12 altına inmişken artık ~%6,6 altında. Korku endeksi VIX %15 düştü.", "impact": "up", "sector": "Makro", "tickers": ["SPY", "VOO"]}, {"title": "Anthropic %12,8 yükseldi, piyasa değeri 2 trilyon $'ı aştı", "summary": "Anthropic rekor kapanışla 155,07 $'a çıktı; ~2,07 trilyon $ değerle Meta ve Broadcom'u geçti. Pazartesi açılıştan önce Nasdaq-100'e giriyor (GM, Hilton, Kimberly-Clark, Medline da giriyor; CoreWeave, DexCom gibi isimler çıkıyor).", "impact": "up", "sector": "Yapay zekâ", "tickers": ["ANT"]}, {"title": "Micron rekor çeyreğe rağmen %6 düştü; Nike de bilanço sonrası sert geriledi", "summary": "Micron'un gelecek çeyrek tahmini, çok yükselmiş beklentiyi karşılamadı ve hisse %6,2 düştü; Sandisk de %4,4 geriledi. Nike'ın hisse başı kârı (0,37 $) beklentinin (0,39 $) altında kaldı, hisse %6,65 düştü.", "impact": "down", "sector": "Çip", "tickers": ["MU", "NKE"]}, {"title": "Japonya faizi %1,5'e çıkardı; ABD'de Ocak'ta faiz artışı ihtimali ~%84", "summary": "Japonya Merkez Bankası faizi 31 yılın zirvesine çıkardı ve daha fazla artış sinyali verdi. ABD'de vadeli piyasalar 27 Ocak Fed toplantısında artış ihtimalini ~%84 fiyatlıyor; 10 yıllık tahvil faizi %4,98. Michigan tüketici güveni 56,4 ile beklentiyi aştı.", "impact": "neutral", "sector": "Makro", "tickers": ["SPY"]}, {"title": "Bitcoin hafta sonu 47 bin $'ı geri aldı", "summary": "Bitcoin 24 saatte ~%5, Ethereum ~%10, Solana ~%8 yükseldi. ABD'deki spot Bitcoin ETF'leri 6 günlük çıkış serisini küçük bir girişle bitirdi; açığa satanların pozisyonları zorla kapatıldı (short squeeze).", "impact": "up", "sector": "Kripto", "tickers": ["BTCUSD", "IREN"]}, {"title": "SpaceX: S&P 500 kararı yaklaşıyor, müşteri yoğunlaşması dikkat çekiyor", "summary": "nasdaq.com'daki bir analiz yazısına göre SpaceX'in S&P 500'e alınma kararı yakında; 3. çeyrek raporunda tek bir müşteri (Bloomberg'e göre Anthropic) gelirin %34,5'ini oluşturuyor. Hisse Cuma +%1 (154 $).", "impact": "neutral", "sector": "Uzay", "tickers": ["SPCX"]}, {"title": "Hürmüz'de tanker saldırıları sürüyor; petrol ise hafif düştü", "summary": "İran'ın 24 saatte en az sekiz tankeri hedef aldığı bildirildi; Avrupa güvenli deniz yolu çağrısı yaptı. WTI yine de günü %0,6 düşüşle 81,05 $'dan kapattı.", "impact": "neutral", "sector": "Enerji", "tickers": ["XOM"]}, {"title": "Trump hisse işlemleri: bu hafta yeni beyan bulunamadı", "summary": "Bu hafta yayımlanmış yeni bir OGE 278-T (hisse işlem) beyanına rastlanmadı. Son büyük beyanlar 2026'nın ilk çeyreğindeki binlerce işlemi kapsıyordu.", "impact": "neutral", "sector": "Makro", "tickers": []}], "bigcaps": [{"ticker": "TSLA", "name": "Tesla", "price": "$393,33 (18 Ara kapanış)", "chg": 4.6, "note": "Haber akışı yok; yapay zekâ rallisiyle birlikte ~%4,6 yükseldi. AB'de 'destekli sürüş' onayı ve Kaliforniya'da sürücüsüz test başvurusu bu haftanın haberleri."}, {"ticker": "SPCX", "name": "SpaceX", "price": "$154,00 (18 Ara kapanış)", "chg": 1.04, "note": "S&P 500'e alınma kararı yaklaşıyor. Son çeyrek raporuna göre tek bir müşteri (Bloomberg'e göre Anthropic) gelirin %34,5'ini oluşturuyor; bu yoğunlaşma bir risk."}, {"ticker": "MSFT", "name": "Microsoft", "price": "$452,15 (18 Ara kapanış)", "chg": 2.95, "note": ""}, {"ticker": "AAPL", "name": "Apple", "price": "$337,76 (18 Ara kapanış)", "chg": 2.75, "note": ""}, {"ticker": "NVDA", "name": "Nvidia", "price": "$141,22 (18 Ara kapanış)", "chg": 2.5, "note": "Rallinin üçüncü gününde +%2,5."}, {"ticker": "AMZN", "name": "Amazon", "price": "$264,38 (18 Ara kapanış)", "chg": 1.91, "note": ""}, {"ticker": "GOOGL", "name": "Alphabet", "price": "$282,49 (18 Ara kapanış)", "chg": 0.92, "note": ""}, {"ticker": "META", "name": "Meta", "price": "$712,46 (18 Ara kapanış)", "chg": 1.23, "note": "Anthropic piyasa değerinde Meta'yı geçti."}, {"ticker": "AVGO", "name": "Broadcom", "price": "$391,05 (18 Ara kapanış)", "chg": 0.51, "note": ""}, {"ticker": "NFLX", "name": "Netflix", "price": "$61,53 (18 Ara kapanış)", "chg": 1.74, "note": ""}, {"ticker": "BRK.B", "name": "Berkshire Hathaway", "price": "$576,17 (18 Ara kapanış)", "chg": 1.69, "note": ""}, {"ticker": "V", "name": "Visa", "price": "$428,21 (18 Ara kapanış)", "chg": 1.08, "note": ""}, {"ticker": "LLY", "name": "Eli Lilly", "price": "$1.315,00 (18 Ara kapanış)", "chg": -0.75, "note": ""}, {"ticker": "WMT", "name": "Walmart", "price": "$121,78 (18 Ara kapanış)", "chg": 1.38, "note": ""}, {"ticker": "COST", "name": "Costco", "price": "$1.041,02 (18 Ara kapanış)", "chg": 2.09, "note": ""}, {"ticker": "XOM", "name": "Exxon Mobil", "price": "$154,31 (18 Ara kapanış)", "chg": 2.78, "note": "İran'ın Hürmüz'de tankerlere saldırdığı haberleri enerji hisselerini destekledi, ama WTI günü hafif düşüşle kapattı."}, {"ticker": "AMD", "name": "AMD", "price": "$512,84 (18 Ara kapanış)", "chg": 1.12, "note": ""}, {"ticker": "ORCL", "name": "Oracle", "price": "$120,46 (18 Ara kapanış)", "chg": 0.37, "note": ""}, {"ticker": "PLTR", "name": "Palantir", "price": "$204,26 (18 Ara kapanış)", "chg": 4.86, "note": ""}, {"ticker": "DIS", "name": "Disney", "price": "$129,12 (18 Ara kapanış)", "chg": 2.18, "note": ""}], "audio": [{"en": "Wall Street closed the week with a three-day rally, and quantum stocks soared on news from JPMorgan.", "tr": "Wall Street haftayı üç günlük ralliyle kapattı; kuantum hisseleri JPMorgan haberiyle uçtu"}, {"en": "Story one. Quantum stocks soared on JPMorgan's encryption timeline.", "tr": "Birinci haber. Kuantum hisseleri JPMorgan'ın şifreleme takvimiyle uçtu."}, {"en": "According to Reuters, JPMorgan CEO Jamie Dimon told other bank executives that the bank aims to prepare part of its systems for quantum-resistant encryption by July 1st, 2027.", "tr": "Reuters'ın haberine göre JPMorgan CEO'su Jamie Dimon, bankanın sistemlerinin bir kısmını 1 Temmuz 2027'ye kadar 'kuantuma dayanıklı şifrelemeye' hazırlamayı hedeflediğini diğer banka yöneticilerine anlattı."}, {"en": "Quantinuum rose 16.2 percent to 67 dollars and 70 cents, D-Wave gained 11.8 percent, Rigetti about 13 percent, and IonQ roughly 9 to 11 percent.", "tr": "Quantinuum %16,2 (67,70 $), D-Wave %11,8 (10,42 $), Rigetti ~%13, IonQ ~%9-11 yükseldi."}, {"en": "Story two. The S&P 500 recovered about 6 percent in three days and finished the week up 3.3 percent.", "tr": "İkinci haber. S&P 500 üç günde ~%6 toparlandı, haftayı +%3,3 ile kapattı."}, {"en": "On Friday, the S&P 500 rose 1.46 percent to 7,301, and the Nasdaq gained 1.92 percent to 24,888. All 11 sectors moved higher.", "tr": "Cuma S&P 500 %1,46 artışla 7.301,33'e, Nasdaq %1,92 artışla 24.888'e çıktı; 11 sektörün hepsi yükseldi."}, {"en": "Early in the week the index was about 12 percent below its record; now it is about 6.6 percent below. The VIX fear index fell 15 percent.", "tr": "Endeks, hafta başında rekorunun ~%12 altına inmişken artık ~%6,6 altında. Korku endeksi VIX %15 düştü."}, {"en": "Story three. Anthropic rose 12.8 percent, and its market value topped 2 trillion dollars.", "tr": "Üçüncü haber. Anthropic %12,8 yükseldi, piyasa değeri 2 trilyon $'ı aştı."}, {"en": "Anthropic closed at a record 155 dollars, passing Meta and Broadcom with a value of about 2.07 trillion dollars.", "tr": "Anthropic rekor kapanışla 155,07 $'a çıktı; ~2,07 trilyon $ değerle Meta ve Broadcom'u geçti."}, {"en": "It joins the Nasdaq 100 before Monday's open, along with GM, Hilton, Kimberly-Clark and Medline, while names such as CoreWeave and DexCom leave the index.", "tr": "Pazartesi açılıştan önce Nasdaq-100'e giriyor (GM, Hilton, Kimberly-Clark, Medline da giriyor; CoreWeave, DexCom gibi isimler çıkıyor)."}, {"en": "Story four. Micron fell 6 percent despite a record quarter, and Nike also dropped sharply after earnings.", "tr": "Dördüncü haber. Micron rekor çeyreğe rağmen %6 düştü; Nike de bilanço sonrası sert geriledi."}, {"en": "Micron's outlook for next quarter missed very high expectations, and the stock fell 6.2 percent. Sandisk slipped 4.4 percent.", "tr": "Micron'un gelecek çeyrek tahmini, çok yükselmiş beklentiyi karşılamadı ve hisse %6,2 düştü; Sandisk de %4,4 geriledi."}, {"en": "Nike earned 37 cents per share, below the expected 39 cents, and the stock fell 6.65 percent.", "tr": "Nike'ın hisse başı kârı (0,37 $) beklentinin (0,39 $) altında kaldı, hisse %6,65 düştü."}, {"en": "Story five. Japan raised rates to 1.5 percent, and markets see about an 84 percent chance of a US rate hike in January.", "tr": "Beşinci haber. Japonya faizi %1,5'e çıkardı; ABD'de Ocak'ta faiz artışı ihtimali ~%84."}, {"en": "The Bank of Japan lifted rates to a 31-year high and signaled more increases.", "tr": "Japonya Merkez Bankası faizi 31 yılın zirvesine çıkardı ve daha fazla artış sinyali verdi."}, {"en": "US futures price roughly an 84 percent chance of a hike at the January 27th Fed meeting. The 10-year Treasury yield is 4.98 percent, and Michigan consumer sentiment beat expectations at 56.4.", "tr": "ABD'de vadeli piyasalar 27 Ocak Fed toplantısında artış ihtimalini ~%84 fiyatlıyor; 10 yıllık tahvil faizi %4,98. Michigan tüketici güveni 56,4 ile beklentiyi aştı."}, {"en": "This is not investment advice.", "tr": "Yatırım tavsiyesi değildir."}]}</script>
-<script id="cryptosnap" type="application/json">{"asOf": "21 Ara sabahı", "live": false, "coins": [{"rank": 1, "name": "Bitcoin", "symbol": "btc", "price": 45097.28, "chg": null, "mcap": 907555305518}, {"rank": 2, "name": "Ethereum", "symbol": "eth", "price": 1495.05, "chg": null, "mcap": 182872624670}, {"rank": 3, "name": "Tether", "symbol": "usdt", "price": 0.9995, "chg": null, "mcap": 170080027555}, {"rank": 4, "name": "USDC", "symbol": "usdc", "price": 0.9997, "chg": null, "mcap": 69295286837}, {"rank": 5, "name": "BNB", "symbol": "bnb", "price": 441.2, "chg": null, "mcap": 58020828210}, {"rank": 6, "name": "XRP", "symbol": "xrp", "price": 0.7584, "chg": null, "mcap": 48343133046}, {"rank": 7, "name": "Solana", "symbol": "sol", "price": 57.84, "chg": null, "mcap": 34467510815}, {"rank": 9, "name": "TRON", "symbol": "trx", "price": 0.2785, "chg": null, "mcap": 26486855744}, {"rank": 10, "name": "Hyperliquid", "symbol": "hype", "price": 66.34, "chg": null, "mcap": 15608430393}]}</script>
 <script src="https://cdn.jsdelivr.net/npm/d3-array@3"></script>
 <script src="https://cdn.jsdelivr.net/npm/d3-geo@3"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
@@ -684,7 +720,6 @@ details summary{cursor:pointer;color:var(--gold2)}
   $("pillars").addEventListener("click", function(e){ var a = e.target.closest("[data-p]"); if (!a) return; filter = a.dataset.p; Array.prototype.forEach.call($("filt").children, function(x){ x.setAttribute("aria-pressed", x.dataset.f === filter); }); renderNews(); });
 
   var CRYPTO = null;
-  try { CRYPTO = JSON.parse($("cryptosnap").textContent); } catch(e){}
   function money(x){ if (x == null) return "—"; if (x >= 1e12) return "$" + num(x / 1e12, 2) + " trilyon"; if (x >= 1e9) return "$" + num(x / 1e9, 1) + " milyar"; return "$" + num(x / 1e6, 0) + " milyon"; }
   function price(x){ return x == null ? "—" : num(x, x >= 1000 ? 0 : x >= 1 ? 2 : 4); }
   function renderCrypto(){
@@ -694,7 +729,7 @@ details summary{cursor:pointer;color:var(--gold2)}
     $("btc").innerHTML = '<div style="font:300 44px/1 var(--sans);color:var(--white)">$' + price(bp) + "</div>" + (bc != null ? '<div class="mono ' + cls(bc) + '" style="font-size:13px;margin-top:6px">' + pct(bc) + " · 24 saat</div>" : "") +
       (b && b.mcap ? '<div class="mono" style="font-size:11px;color:var(--dim);margin-top:8px">Piyasa değeri ' + esc(money(b.mcap)) + "</div>" : "");
     $("btc-note").textContent = rb && rb.note ? "Gündem: " + rb.note : "";
-    $("kr-asof").textContent = CRYPTO ? (CRYPTO.live ? "canlı · CoinGecko" : CRYPTO.asOf + " · CoinGecko") : "";
+    $("kr-asof").innerHTML = CRYPTO ? '<a href="https://www.coingecko.com/" target="_blank" rel="noopener" style="font-size:13.5px;color:var(--text)">Powered by CoinGecko</a>' : "";
     $("top10").innerHTML = list.slice(0, 10).map(function(c, i){
       return '<tr><td class="m r">' + (i + 1) + '</td><td class="n"><b>' + esc(c.name) + "</b><span>" + esc(String(c.symbol).toUpperCase()) + '</span></td><td class="m">' + price(c.price) + '</td><td class="m ' + cls(c.chg) + '">' + (c.chg == null ? "—" : pct(c.chg)) + '</td><td class="m" style="color:var(--dim)">' + esc(money(c.mcap)) + "</td></tr>";
     }).join("") || '<tr><td colspan="5" style="color:var(--dim)">Kripto verisi yüklenemedi.</td></tr>';
@@ -765,9 +800,27 @@ details summary{cursor:pointer;color:var(--gold2)}
 
   /* ---------- globe ---------- */
   var cv = $("globe"), ctx = cv.getContext("2d"), land = null, rot = [70, -22], W = 0, H = 0, DPR = 1;
+  // ad, boylam, enlem, tür (1: ana şehir), etiket yönü, panel anahtarı
   var cities = [
-    ["New York · NYSE, Nasdaq", -74.0, 40.7, 1], ["Chicago", -87.6, 41.9, 0], ["San Francisco · Silikon Vadisi", -122.4, 37.8, 2],
-    ["İstanbul · okurlar", 28.98, 41.0, 1], ["Londra", -0.13, 51.5, 0], ["Frankfurt", 8.68, 50.1, 0], ["Tokyo", 139.7, 35.7, 2], ["Washington", -77.0, 38.9, 0]
+    {k:"ny", n:"New York · NYSE, Nasdaq", lon:-74.0, lat:40.7, main:1, side:1, tz:"America/New_York", h:"09:30–16:00", t:"New York borsası", x:"NYSE ve Nasdaq"},
+    {k:"tr", n:"İstanbul · Döviz ve altın", lon:28.98, lat:41.0, main:1, side:1, tz:"Europe/Istanbul", t:"İstanbul: döviz ve altın", x:"TL karşılığı"},
+    {k:"sv", n:"San Francisco · Silikon Vadisi", lon:-122.4, lat:37.8, main:1, side:-1, tz:"America/Los_Angeles", h:"06:30–13:00", t:"Silikon Vadisi", x:"Merkezi bölgede olan teknoloji şirketleri"},
+    {k:"was", n:"Washington", lon:-77.0, lat:38.9, side:-1, tz:"America/New_York", t:"Washington", x:"Fed ve ABD ekonomisi"},
+    {k:"chi", n:"Chicago", lon:-87.6, lat:41.9, side:-1, tz:"America/Chicago", h:"08:30–15:00", x:"Merkezi bölgede olan şirketler", q:[["NASDAQ:CME","CME Group"],["NYSE:MCD","McDonald's"],["NASDAQ:MDLZ","Mondelez"],["NYSE:ABT","Abbott"]]},
+    {k:"tor", n:"Toronto", lon:-79.4, lat:43.7, side:-1, tz:"America/Toronto", h:"09:30–16:00", x:"Toronto Borsası", q:[["AMEX:EWC","Kanada hisse fonu (ABD'de işlem görür)"]]},
+    {k:"sao", n:"São Paulo", lon:-46.6, lat:-23.5, side:1, tz:"America/Sao_Paulo", x:"B3 borsası", q:[["AMEX:EWZ","Brezilya hisse fonu (ABD'de işlem görür)"]]},
+    {k:"lon", n:"Londra", lon:-0.13, lat:51.5, side:-1, tz:"Europe/London", h:"08:00–16:30", x:"Londra Borsası", q:[["FOREXCOM:UK100","İngiltere 100"],["AMEX:EWU","İngiltere hisse fonu (ABD'de işlem görür)"]]},
+    {k:"par", n:"Paris", lon:2.35, lat:48.86, side:-1, tz:"Europe/Paris", h:"09:00–17:30", x:"Euronext Paris", q:[["FOREXCOM:FRA40","Fransa 40"],["AMEX:EWQ","Fransa hisse fonu (ABD'de işlem görür)"]]},
+    {k:"fra", n:"Frankfurt", lon:8.68, lat:50.1, side:1, tz:"Europe/Berlin", h:"09:00–17:30", x:"Frankfurt Borsası", q:[["FOREXCOM:GER40","Almanya 40"],["AMEX:EWG","Almanya hisse fonu (ABD'de işlem görür)"]]},
+    {k:"zur", n:"Zürih", lon:8.54, lat:47.37, side:1, tz:"Europe/Zurich", h:"09:00–17:30", x:"SIX İsviçre Borsası", q:[["OANDA:CH20CHF","İsviçre 20"],["AMEX:EWL","İsviçre hisse fonu (ABD'de işlem görür)"]]},
+    {k:"riy", n:"Riyad", lon:46.7, lat:24.7, side:1, tz:"Asia/Riyadh", h:"10:00–15:00", x:"Suudi Borsası", q:[["AMEX:KSA","Suudi Arabistan hisse fonu (ABD'de işlem görür)"]]},
+    {k:"bom", n:"Mumbai", lon:72.88, lat:19.07, side:1, tz:"Asia/Kolkata", h:"09:15–15:30", x:"BSE", q:[["AMEX:INDA","Hindistan hisse fonu (ABD'de işlem görür)"]]},
+    {k:"sin", n:"Singapur", lon:103.8, lat:1.35, side:1, tz:"Asia/Singapore", h:"09:00–17:00", x:"Singapur Borsası", q:[["OANDA:SG30SGD","Singapur 30"],["AMEX:EWS","Singapur hisse fonu (ABD'de işlem görür)"]]},
+    {k:"hkg", n:"Hong Kong", lon:114.17, lat:22.3, side:1, tz:"Asia/Hong_Kong", h:"09:30–16:00", x:"Hong Kong Borsası", q:[["FOREXCOM:HK50","Hong Kong 50"],["AMEX:EWH","Hong Kong hisse fonu (ABD'de işlem görür)"]]},
+    {k:"sha", n:"Şanghay", lon:121.47, lat:31.23, side:-1, tz:"Asia/Shanghai", h:"09:30–15:00", x:"Şanghay Borsası", q:[["OANDA:CN50USD","Çin 50"],["NASDAQ:MCHI","Çin hisse fonu (ABD'de işlem görür)"]]},
+    {k:"sel", n:"Seul", lon:126.98, lat:37.57, side:-1, tz:"Asia/Seoul", h:"09:00–15:30", x:"Kore Borsası", q:[["AMEX:EWY","Güney Kore hisse fonu (ABD'de işlem görür)"]]},
+    {k:"tyo", n:"Tokyo", lon:139.7, lat:35.7, side:1, tz:"Asia/Tokyo", h:"09:00–15:30", x:"Tokyo Borsası", q:[["FOREXCOM:JP225","Japonya 225"],["AMEX:EWJ","Japonya hisse fonu (ABD'de işlem görür)"]]},
+    {k:"syd", n:"Sidney", lon:151.2, lat:-33.87, side:-1, tz:"Australia/Sydney", h:"10:00–16:00", x:"Avustralya Borsası", q:[["OANDA:AU200AUD","Avustralya 200"],["AMEX:EWA","Avustralya hisse fonu (ABD'de işlem görür)"]]}
   ];
   var orbit = [];
   function setOrbit(d){
@@ -777,7 +830,7 @@ details summary{cursor:pointer;color:var(--gold2)}
       .concat(mac.filter(function(x){ return x.chg != null; }).slice(0, 2).map(function(x){ return x.name.split(" ")[0] + " " + pct(x.chg, 1); }));
   }
   function size(){ var r = cv.getBoundingClientRect(); DPR = Math.min(2, window.devicePixelRatio || 1); W = r.width; H = r.height; cv.width = W * DPR; cv.height = H * DPR; }
-  window.addEventListener("resize", size);
+  window.addEventListener("resize", function(){ size(); kick(); });
   var stars = []; for (var si = 0; si < 220; si++) stars.push([Math.random(), Math.random(), Math.random() * 1.1 + 0.2, Math.random()]);
   function pill(x, y, txt, hot){
     ctx.font = "11px JetBrains Mono, monospace";
@@ -786,15 +839,33 @@ details summary{cursor:pointer;color:var(--gold2)}
     ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(x, y - 10, w, 20, 5); else ctx.rect(x, y - 10, w, 20); ctx.fill(); ctx.stroke();
     ctx.fillStyle = hot ? "#F2C468" : "#D9E0EA"; ctx.fillText(txt, x + 7, y + 4);
   }
-  var t0 = performance.now();
+  var t0 = performance.now(), last = t0, queued = false, active = null, hover = null, hits = [], disc = {x:0, y:0, r:0}, vel = [0, 0], idleAt = 0, target = null, dragging = null, shift = 0;
+  function kick(){ if (!queued && window.d3 && d3.geoOrthographic){ queued = true; requestAnimationFrame(frame); } }
+  function wrap180(x){ return ((x + 180) % 360 + 360) % 360 - 180; }
+  function spin(t, dt){
+    if (dragging) return;
+    if (target){
+      var e = RM ? 1 : 1 - Math.exp(-dt * 5), dx = wrap180(target[0] - rot[0]), dy = target[1] - rot[1];
+      rot[0] += dx * e; rot[1] += dy * e;
+      if (Math.abs(dx) + Math.abs(dy) < 0.05) target = null;
+    } else if (Math.abs(vel[0]) + Math.abs(vel[1]) > 1){
+      rot[0] += vel[0] * dt; rot[1] = Math.max(-80, Math.min(80, rot[1] + vel[1] * dt));
+      var f = Math.exp(-dt * 3); vel[0] *= f; vel[1] *= f;
+    } else if (!RM && !active && !hover && t > idleAt) rot[0] -= dt * 4;
+  }
   function frame(t){
+    queued = false;
     if (!W) size();
-    var el = (t - t0) / 1000;
-    if (!RM) rot[0] = 70 - el * 4;
+    var el = RM ? 0 : (t - t0) / 1000, dt = Math.max(0, Math.min(0.05, (t - last) / 1000)); last = t;
+    spin(t, dt);
     ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
     ctx.clearRect(0, 0, W, H);
     stars.forEach(function(s){ ctx.fillStyle = "rgba(220,228,240," + (0.25 + 0.5 * Math.abs(Math.sin(el * 0.6 + s[3] * 9))) * 0.8 + ")"; ctx.fillRect(s[0] * W, s[1] * H, s[2], s[2]); });
-    var mob = W < 700, R = mob ? Math.min(W * 0.36, H * 0.26) : Math.min(W * 0.36, H * 0.4), cx = W * (mob ? 0.5 : 0.48), cy = H * (mob ? 0.55 : 0.52);
+    var mob = W < 700, R = mob ? Math.min(W * 0.36, H * 0.26) : Math.min(W * 0.36, H * 0.4), cy = H * (mob ? 0.55 : 0.52), pw = active && innerWidth > 680 ? cp.offsetWidth + 12 : 0;
+    shift += (pw - shift) * (RM ? 1 : 1 - Math.exp(-dt * 6));
+    var VW = W - shift, cx = VW * (mob ? 0.5 : 0.48);
+    if (shift > 1) R = Math.min(R, VW * 0.42);
+    disc = {x:cx, y:cy, r:R};
     var proj = d3.geoOrthographic().scale(R).translate([cx, cy]).rotate(rot).clipAngle(90).precision(0.5);
     var path = d3.geoPath(proj, ctx);
     // orbit (back half)
@@ -832,29 +903,156 @@ details summary{cursor:pointer;color:var(--gold2)}
     var arc = {type:"LineString", coordinates:[[-74.0, 40.7], [28.98, 41.0]]};
     ctx.beginPath(); path(arc); ctx.strokeStyle = "rgba(242,196,104,.7)"; ctx.lineWidth = 1.4; ctx.setLineDash([4, 4]); ctx.lineDashOffset = -el * 12; ctx.stroke(); ctx.setLineDash([]);
     // cities
-    var center = [-rot[0], -rot[1]], lab = 0;
+    var center = [-rot[0], -rot[1]], placed = [], vis = [];
     cities.forEach(function(c, i){
-      if (d3.geoDistance([c[1], c[2]], center) > Math.PI / 2 - 0.08) return;
-      var p = proj([c[1], c[2]]), pulse = 3 + 2 * Math.abs(Math.sin(el * 2 + i));
-      ctx.fillStyle = c[3] ? "rgba(242,196,104,.35)" : "rgba(217,224,234,.25)"; ctx.beginPath(); ctx.arc(p[0], p[1], pulse + 3, 0, 7); ctx.fill();
-      ctx.fillStyle = c[3] ? "#F2C468" : "#D9E0EA"; ctx.beginPath(); ctx.arc(p[0], p[1], 2.6, 0, 7); ctx.fill();
-      if (!c[3] || W < 700) return;
-      var right = c[1] > -40, lx = p[0] + (right ? 22 : -22), ly = p[1] - 26;
-      ctx.strokeStyle = "rgba(217,224,234,.35)"; ctx.beginPath(); ctx.moveTo(p[0], p[1]); ctx.lineTo(lx, ly); ctx.stroke();
-      ctx.font = "11px JetBrains Mono, monospace"; var tw = ctx.measureText(c[0]).width + 14;
-      var bx = right ? lx : lx - tw; bx = Math.max(8, Math.min(W - tw - 8, bx));
-      pill(bx, ly, c[0], c[3] === 1);
+      if (d3.geoDistance([c.lon, c.lat], center) > Math.PI / 2 - 0.08) return;
+      var p = proj([c.lon, c.lat]), on = c === active || c === hover, r = c.main ? 3 : 2.2;
+      var pulse = (c.main ? 3 : 1.5) + 2 * Math.abs(Math.sin(el * 2 + i));
+      ctx.fillStyle = c.main || on ? "rgba(242,196,104,.35)" : "rgba(217,224,234,.22)"; ctx.beginPath(); ctx.arc(p[0], p[1], pulse + (on ? 7 : 3), 0, 7); ctx.fill();
+      ctx.fillStyle = c.main || on ? "#F2C468" : "#D9E0EA"; ctx.beginPath(); ctx.arc(p[0], p[1], on ? r + 1.5 : r, 0, 7); ctx.fill();
+      vis.push({c:c, x:p[0], y:p[1], on:on});
     });
+    function free(b){ return !placed.some(function(q){ return b[0] < q[2] && b[2] > q[0] && b[1] < q[3] && b[3] > q[1]; }); }
+    // ana şehirler ve seçili şehir önce yerleşir; küçük adlar yalnızca boş yere yazılır
+    vis.slice().sort(function(a, b){ return (b.on - a.on) || ((b.c.main || 0) - (a.c.main || 0)); }).forEach(function(v){
+      var c = v.c, big = c.main || v.on, txt = mob && c.main ? c.n.split(" · ")[0] : c.n;
+      ctx.font = (big ? "11px" : "10px") + " JetBrains Mono, monospace";
+      var tw = ctx.measureText(txt).width + (big ? 14 : 0), off = big ? (mob ? 12 : 22) : 8, ly = v.y - (big ? (mob ? 18 : 26) : 0);
+      var bx = c.side > 0 ? v.x + off : v.x - off - tw; bx = Math.max(8, Math.min(VW - tw - 8, bx));
+      var box = [bx, ly - 10, bx + tw, ly + 10];
+      if (!free(box)){ if (!big) return; ly = v.y + 26; box = [bx, ly - 10, bx + tw, ly + 10]; if (!free(box) && !v.on) return; }
+      placed.push(box); v.box = box;
+      if (big){
+        ctx.strokeStyle = "rgba(217,224,234,.35)"; ctx.beginPath(); ctx.moveTo(v.x, v.y); ctx.lineTo(c.side > 0 ? bx : bx + tw, ly); ctx.stroke();
+        pill(bx, ly, txt, true);
+      } else { ctx.fillStyle = "rgba(217,224,234,.8)"; ctx.fillText(txt, bx, ly + 3.5); }
+    });
+    hits = vis;
     // orbit front half + labels
     drawOrbit(false);
-    sats.forEach(function(s){ if (s[0] <= Math.PI){ var p = orbitPt(s[0]); ctx.fillStyle = "#F4F1EA"; ctx.beginPath(); ctx.arc(p[0], p[1], 3.5, 0, 7); ctx.fill(); ctx.strokeStyle = "rgba(244,241,234,.5)"; ctx.beginPath(); ctx.arc(p[0], p[1], 7, 0, 7); ctx.stroke(); ctx.font = "11px JetBrains Mono, monospace"; var sw = ctx.measureText(s[1]).width + 14; pill(Math.max(8, Math.min(W - sw - 8, p[0] + 10)), p[1] + 2, s[1], /[+]/.test(s[1])); } });
-    if (!RM || !frame.once){ frame.once = true; requestAnimationFrame(frame); }
+    sats.forEach(function(s){ if (s[0] <= Math.PI){ var p = orbitPt(s[0]); ctx.fillStyle = "#F4F1EA"; ctx.beginPath(); ctx.arc(p[0], p[1], 3.5, 0, 7); ctx.fill(); ctx.strokeStyle = "rgba(244,241,234,.5)"; ctx.beginPath(); ctx.arc(p[0], p[1], 7, 0, 7); ctx.stroke(); ctx.font = "11px JetBrains Mono, monospace"; var sw = ctx.measureText(s[1]).width + 14; var sx = Math.max(8, Math.min(VW - sw - 8, p[0] + 10)); if (p[0] < VW && free([sx, p[1] - 8, sx + sw, p[1] + 12])) pill(sx, p[1] + 2, s[1], false); } });
+    if (!RM || target) kick();
   }
   function startGlobe(){
     size();
     fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/land-110m.json").then(function(r){ return r.json(); })
-      .then(function(topo){ land = topojson.feature(topo, topo.objects.land); }).catch(function(){});
-    if (window.d3 && d3.geoOrthographic) requestAnimationFrame(frame);
+      .then(function(topo){ land = topojson.feature(topo, topo.objects.land); kick(); }).catch(function(){});
+    kick();
+  }
+
+  /* ---------- globe: çevirme ve tıklama ---------- */
+  function at(e){ var r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; }
+  function cityAt(p, touch){
+    var best = null, bd = touch ? 26 : 15;
+    hits.forEach(function(h){ var d = Math.hypot(h.x - p[0], h.y - p[1]); if (d < bd){ bd = d; best = h.c; } });
+    if (best) return best;
+    hits.forEach(function(h){ var b = h.box, m = touch ? 8 : 2; if (b && p[0] > b[0] - m && p[0] < b[2] + m && p[1] > b[1] - m && p[1] < b[3] + m) best = h.c; });
+    return best;
+  }
+  cv.addEventListener("pointerdown", function(e){
+    if (e.button || dragging) return;
+    var p = at(e);
+    dragging = {id:e.pointerId, x:p[0], y:p[1], x0:p[0], y0:p[1], t:e.timeStamp, moved:false, touch:e.pointerType === "touch"};
+    vel = [0, 0]; target = null; cv.setPointerCapture(e.pointerId); kick();
+  });
+  cv.addEventListener("pointermove", function(e){
+    var p = at(e);
+    if (!dragging){ var h = cityAt(p); if (h !== hover){ hover = h; cv.classList.toggle("hit", !!h); kick(); } return; }
+    if (e.pointerId !== dragging.id) return;
+    if (!dragging.moved && Math.hypot(p[0] - dragging.x0, p[1] - dragging.y0) < (dragging.touch ? 9 : 4)) return;
+    dragging.moved = true; hover = null; cv.classList.remove("hit"); cv.classList.add("drag");
+    var k = 57.3 / Math.max(80, disc.r), dx = (p[0] - dragging.x) * k, dy = -(p[1] - dragging.y) * k, dt = Math.max(8, e.timeStamp - dragging.t) / 1000;
+    rot[0] = wrap180(rot[0] + dx); rot[1] = Math.max(-80, Math.min(80, rot[1] + dy));
+    vel = [vel[0] * 0.6 + dx / dt * 0.4, vel[1] * 0.6 + dy / dt * 0.4];
+    dragging.x = p[0]; dragging.y = p[1]; dragging.t = e.timeStamp; kick();
+  });
+  function drop(e){
+    if (!dragging || e.pointerId !== dragging.id) return;
+    var d = dragging; dragging = null; cv.classList.remove("drag"); idleAt = performance.now() + 5000;
+    if (RM || !d.moved || e.timeStamp - d.t > 80) vel = [0, 0];
+    if (!d.moved && e.type === "pointerup"){ var c = cityAt([d.x0, d.y0], d.touch); if (c) openCity(c); }
+    kick();
+  }
+  cv.addEventListener("pointerup", drop); cv.addEventListener("pointercancel", drop);
+  cv.addEventListener("pointerleave", function(){ if (hover){ hover = null; cv.classList.remove("hit"); kick(); } });
+  // Dokunmatikte: parmak dünyanın üstündeyse dünya döner, dışındaysa sayfa kayar
+  cv.addEventListener("touchstart", function(e){ var p = at(e.touches[0]); if (e.touches.length === 1 && e.cancelable && Math.hypot(p[0] - disc.x, p[1] - disc.y) < disc.r) e.preventDefault(); }, {passive:false});
+
+  /* ---------- şehir paneli ---------- */
+  var cp = $("cp"), IST = null, view = "", drawn = "", opener = null, cpTimer = null;
+  var PANEL = {
+    NYSE:[["BRK.B","Berkshire Hathaway"],["LLY","Eli Lilly"],["JPM","JPMorgan Chase"],["V","Visa"],["ORCL","Oracle"],["MA","Mastercard"],["XOM","ExxonMobil"],["JNJ","Johnson & Johnson"],["BAC","Bank of America"],["ABBV","AbbVie"],["HD","Home Depot"],["PG","Procter & Gamble"],["GE","GE Aerospace"],["KO","Coca-Cola"],["CVX","Chevron"],["CAT","Caterpillar"],["UNH","UnitedHealth"],["GS","Goldman Sachs"],["WFC","Wells Fargo"],["IBM","IBM"],["DIS","Disney"]].map(function(x){ return ["NYSE:" + x[0], x[1]]; }),
+    Nasdaq:[["NVDA","Nvidia"],["AAPL","Apple"],["MSFT","Microsoft"],["GOOGL","Alphabet (Google)"],["AMZN","Amazon"],["META","Meta"],["AVGO","Broadcom"],["TSLA","Tesla"],["ANT","Anthropic"],["SPCX","SpaceX"],["WMT","Walmart"],["COST","Costco"],["NFLX","Netflix"],["AMD","AMD"],["PLTR","Palantir"],["MU","Micron"],["CSCO","Cisco"],["INTC","Intel"]].map(function(x){ return ["NASDAQ:" + x[0], x[1]]; }),
+    hisse:[["NASDAQ:NVDA","Nvidia"],["NASDAQ:AAPL","Apple"],["NASDAQ:GOOGL","Alphabet (Google)"],["NASDAQ:META","Meta"],["NASDAQ:AVGO","Broadcom"],["NASDAQ:ANT","Anthropic"],["NASDAQ:AMD","AMD"],["NASDAQ:NFLX","Netflix"],["NASDAQ:CSCO","Cisco"],["NASDAQ:INTC","Intel"],["NYSE:CRM","Salesforce"],["NASDAQ:AMAT","Applied Materials"],["NASDAQ:LRCX","Lam Research"],["NASDAQ:KLAC","KLA"],["NYSE:ANET","Arista Networks"],["NASDAQ:ADBE","Adobe"],["NASDAQ:INTU","Intuit"],["NYSE:NOW","ServiceNow"],["NASDAQ:PANW","Palo Alto Networks"],["NYSE:UBER","Uber"],["NASDAQ:ABNB","Airbnb"]]
+  };
+  $("city-bar").insertAdjacentHTML("beforeend", cities.map(function(c, i){ return '<button class="chip' + (c.main ? " main" : "") + '" type="button" data-c="' + i + '" aria-pressed="false">' + esc(c.n) + "</button>"; }).join(""));
+  $("city-bar").addEventListener("click", function(e){ var b = e.target.closest("[data-c]"); if (b) openCity(cities[+b.dataset.c], b); });
+  function openCity(c, btn){
+    active = c; opener = btn || null; view = c.k === "ny" ? "NYSE" : "hisse";
+    target = [-c.lon, Math.max(-60, Math.min(60, -c.lat * 0.7))]; vel = [0, 0];
+    cp.hidden = false; cp.parentNode.classList.add("open");
+    drawn = ""; marks(); drawCity(); clearInterval(cpTimer);
+    if (c.k === "tr"){ loadIst(); cpTimer = setInterval(function(){ if (!document.hidden) loadIst(); }, 60000); }
+    if (btn) $("cp-name").focus({preventScroll:true});
+    kick();
+  }
+  function closeCity(){
+    if (!active) return;
+    active = null; cp.hidden = true; cp.parentNode.classList.remove("open"); clearInterval(cpTimer); $("cp-b").innerHTML = ""; drawn = ""; idleAt = performance.now() + 3000; marks();
+    if (opener) opener.focus({preventScroll:true}); opener = null; kick();
+  }
+  function marks(){ Array.prototype.forEach.call($("city-bar").querySelectorAll("[data-c]"), function(b){ b.setAttribute("aria-pressed", String(cities[+b.dataset.c] === active)); }); }
+  $("cp-x").addEventListener("click", closeCity);
+  document.addEventListener("keydown", function(e){ if (e.key === "Escape") closeCity(); });
+  $("cp-t").addEventListener("click", function(e){ var b = e.target.closest("[data-v]"); if (!b) return; view = b.dataset.v; drawCity(); $("cp-b").scrollTop = 0; });
+  function loadIst(){
+    fetch("/api/istanbul").then(function(r){ if (!r.ok) throw 0; return r.json(); })
+      .then(function(j){ if (!j.fx || !j.fx.length) throw 0; IST = j; })
+      .catch(function(){ if (!IST) IST = {fail:true}; })
+      .then(function(){ if (active && active.k === "tr") drawCity(); });
+  }
+  // TradingView listesi; logo ve kaynak bağlantısı TradingView koşulları gereği görünür kalmalı
+  function tvList(key, list, chart){
+    if (drawn === key) return; drawn = key;
+    var el = $("cp-b"); el.innerHTML = '<div class="cp-w"></div>';
+    tv(el.firstChild, "market-overview", {colorTheme:"dark", locale:"tr", isTransparent:true, width:"100%", height:"100%", dateRange:"12M", showChart:chart, showSymbolLogo:true, showFloatingTooltip:false, largeChartUrl:"",
+      tabs:[{title:"Hisseler", symbols:list.map(function(x){ return {s:x[0], d:x[1]}; })}]});
+    setTimeout(function(){ if (drawn === key && !el.querySelector("iframe")) el.innerHTML = '<div class="cp-m">TradingView listesi yüklenemedi. Reklam engelleyici kullanıyorsan bu site için kapatıp yeniden dene.</div>'; }, 7000);
+  }
+  function istHTML(){
+    var q = IST, row = function(n, s, cells){ return '<div class="cp-r fx"><b>' + esc(n) + (s ? " <small>" + esc(s) + "</small>" : "") + "</b>" + cells + "</div>"; };
+    var SG = {USD:"1 $", EUR:"1 €", GBP:"1 £"};
+    var h = '<div class="cp-g"><span>Döviz</span><span>Alış</span><span>Satış</span></div>' + q.fx.map(function(x){ return row(x.n, SG[x.s], "<em>" + num(x.a, 2) + " ₺</em><em>" + num(x.p, 2) + " ₺</em>"); }).join("");
+    if (!q.gram) return h + '<div class="cp-m">Altın fiyatı şu an alınamadı.</div>';
+    // [ad, gram, saflık]: ziynet ve Cumhuriyet altını 22 ayardır (916,6 milyem)
+    return h + '<div class="cp-g"><span>Altın</span><span></span><span>Altın değeri</span></div>' + [["Gram altın", 1, 1], ["Yarım altın", 3.508, 0.9166], ["Tam altın", 7.016, 0.9166], ["Cumhuriyet altını", 7.216, 0.9166]].map(function(x){
+      return row(x[0], x[1] === 1 ? "24 ayar" : num(x[1], 2) + " g", "<em></em><em>" + num(q.gram * x[1] * x[2], x[1] === 1 ? 2 : 0) + " ₺</em>"); }).join("") +
+      '<p class="cp-note">Altın değeri, içindeki saf altının ons fiyatından hesaplanan karşılığıdır. İşçilik ve kâr payı eklendiği için kuyumcu fiyatı genelde daha yüksektir.</p>';
+  }
+  function newsHTML(p){
+    var l = ((DATA && DATA.news) || []).filter(function(n){ return pillarOf(n) === p; });
+    return l.map(function(n){ return '<div class="cp-n"><b>' + esc(n.title) + "</b><p>" + esc(n.summary || "") + "</p></div>"; }).join("") || '<div class="cp-m">Bugün bu başlıkta öne çıkan haber yok.</div>';
+  }
+  var TVC = '<a href="https://tr.tradingview.com/" target="_blank" rel="noopener nofollow">Piyasa verisi: TradingView</a>';
+  function drawCity(){
+    var c = active, now = new Date().toLocaleTimeString("tr-TR", {timeZone:c.tz, hour:"2-digit", minute:"2-digit"}), el = $("cp-b");
+    $("cp-name").textContent = c.t || c.n;
+    $("cp-sub").textContent = c.x + " · yerel saat " + now + (c.h ? " · normal seans " + c.h : "");
+    var tabs = c.k === "ny" ? [["NYSE", "NYSE"], ["Nasdaq", "Nasdaq"], ["haber", "Haberler"]] : c.k === "sv" ? [["hisse", "Hisseler"], ["haber", "Haberler"]] : [];
+    $("cp-t").hidden = !tabs.length;
+    $("cp-t").innerHTML = tabs.map(function(t){ return '<button class="chip" type="button" data-v="' + t[0] + '" aria-pressed="' + (view === t[0]) + '">' + t[1] + "</button>"; }).join("");
+    var foot = TVC + ", gecikmeli olabilir. Yatırım tavsiyesi değildir.", news = "Haberler: " + esc((DATA && DATA.asOfLabel) || "");
+    if (c.k === "was" || view === "haber"){
+      drawn = "haber"; el.innerHTML = newsHTML(c.k === "was" ? "Ekonomi" : c.k === "sv" ? "Silikon Vadisi" : "Wall Street"); foot = news;
+    } else if (c.k === "tr"){
+      if (!IST){ el.innerHTML = '<div class="cp-m">Kurlar yükleniyor…</div>'; foot = ""; }
+      else if (IST.fail) tvList("tr", [["FX_IDC:USDTRY", "Dolar/TL"], ["FX_IDC:EURTRY", "Euro/TL"], ["FX_IDC:GBPTRY", "Sterlin/TL"], ["FX_IDC:XAUTRYG", "Gram altın (₺)"]], false);
+      else {
+        el.innerHTML = istHTML(); drawn = "tr-ok";
+        foot = 'Kurlar: <a href="https://www.tcmb.gov.tr/kurlar/today.xml" target="_blank" rel="noopener">TCMB</a> gösterge kuru, ' + esc(IST.tarih || "") + (IST.gram ? '. Ons altın: <a href="https://xaus.com" target="_blank" rel="noopener">xaus.com</a>' : "") + ". Banka kurları farklı olabilir. Yatırım tavsiyesi değildir.";
+      }
+    } else tvList(c.k + view, c.main ? PANEL[view] : c.q, !c.main);
+    $("cp-f").innerHTML = foot; $("cp-f").hidden = !foot;
   }
 
   /* ---------- bitcoin sphere ---------- */
@@ -965,81 +1163,43 @@ details summary{cursor:pointer;color:var(--gold2)}
 
 
   /* ---------- "10 yıl önce yatırsaydım?" ---------- */
-  // S&P 500 endeksi yıl sonu kapanışları (fiyat endeksi, temettü hariç); güncel değer günün raporundan gelir.
-  var SPX_YE = {2009:1115.10, 2010:1257.64, 2011:1257.60, 2012:1426.19, 2013:1848.36, 2014:2058.90, 2015:2043.94, 2016:2238.83, 2017:2673.61, 2018:2506.85, 2019:3230.78, 2020:3756.07, 2021:4766.18, 2022:3839.50, 2023:4769.83, 2024:5881.63, 2025:6845.50};
+  // Açık lisanslı aylık veriler: S&P 500 (Robert Shiller) ve altın (Dünya Bankası), PDDL
   var AYLAR = ["Ocak","Şubat","Mart","Nisan","Mayıs","Haziran","Temmuz","Ağustos","Eylül","Ekim","Kasım","Aralık"];
-  var GX = {cache:{}, seq:0};
+  var GX = {data:null, seq:0};
   (function(){
     var ys = $("gx-year"), ms = $("gx-month"), cy = new Date().getFullYear();
-    for (var y = cy; y >= 2010; y--){ var o = document.createElement("option"); o.value = y; o.textContent = y; if (y === 2016) o.selected = true; ys.appendChild(o); }
+    for (var y = cy; y >= 1990; y--){ var o = document.createElement("option"); o.value = y; o.textContent = y; if (y === 2016) o.selected = true; ys.appendChild(o); }
     AYLAR.forEach(function(a, i){ var o = document.createElement("option"); o.value = i + 1; o.textContent = a; ms.appendChild(o); });
   })();
   function money0(x){ return "$" + num(x, x >= 100 ? 0 : 2); }
-  // Yıl sonu kapanışları (bölünmelere göre düzeltilmiş; hisselerde ve SPY'de temettüler de düzeltilmiş). Kaynak: StatMuse, Bitcoin için StatMuse + 2025 kapanışı haberlerden.
-  var EMB = {
-    SPY:{name:"SPY · S&P 500 fonu", ye:{2009:82.96,2010:95.45,2011:97.26,2012:112.81,2013:149.26,2014:169.35,2015:171.45,2016:192.01,2017:233.69,2018:223.01,2019:292.65,2020:346.29,2021:445.78,2022:364.76,2023:460.24,2024:574.78,2025:676.64}},
-    AAPL:{name:"Apple", ye:{2009:6.31,2010:9.66,2011:12.14,2012:16.09,2013:17.39,2014:24.45,2015:23.71,2016:26.67,2017:39.60,2018:37.46,2019:70.79,2020:129.05,2021:173.76,2022:127.88,2023:190.55,2024:249.06,2025:271.61}},
-    MSFT:{name:"Microsoft", ye:{2009:22.64,2010:21.16,2011:20.21,2012:21.37,2013:30.84,2014:39.34,2015:48.27,2016:55.55,2017:78.18,2018:94.43,2019:148.79,2020:212.08,2021:323.37,2022:232.74,2023:368.18,2024:415.78,2025:480.57}},
-    NVDA:{name:"Nvidia", ye:{2009:0.43,2010:0.35,2011:0.32,2012:0.28,2013:0.38,2014:0.48,2015:0.80,2016:2.62,2017:4.77,2018:3.30,2019:5.84,2020:12.99,2021:29.29,2022:14.57,2023:49.38,2024:133.94,2025:186.06}},
-    AMZN:{name:"Amazon", ye:{2009:6.73,2010:9.00,2011:8.66,2012:12.54,2013:19.94,2014:15.52,2015:33.79,2016:37.49,2017:58.47,2018:75.10,2019:92.39,2020:162.85,2021:166.72,2022:84.00,2023:151.94,2024:219.39,2025:230.82}},
-    GOOGL:{name:"Alphabet (Google)", ye:{2009:15.37,2010:14.72,2011:16.01,2012:17.53,2013:27.78,2014:26.28,2015:38.53,2016:39.25,2017:52.17,2018:51.76,2019:66.34,2020:86.81,2021:143.49,2022:87.40,2023:138.37,2024:188.20,2025:312.39}},
-    META:{name:"Meta", ye:{2012:26.37,2013:54.13,2014:77.28,2015:103.67,2016:113.96,2017:174.79,2018:129.85,2019:203.30,2020:270.57,2021:333.16,2022:119.20,2023:350.60,2024:582.17,2025:658.40}},
-    TSLA:{name:"Tesla", ye:{2010:1.78,2011:1.90,2012:2.26,2013:10.03,2014:14.83,2015:16.00,2016:14.25,2017:20.76,2018:22.19,2019:27.89,2020:235.22,2021:352.26,2022:123.18,2023:248.48,2024:403.84,2025:449.72}},
-    "BTC-USD":{name:"Bitcoin", ye:{2014:320.44,2015:430.57,2016:963.74,2017:14156.40,2018:3742.70,2019:7193.60,2020:29001.72,2021:46306.45,2022:16547.50,2023:42265.19,2024:93429.20,2025:87496}}
+  var GXS = {
+    SPX:{k:"sp", i:1, name:"S&P 500 endeksi", note:"Aylık ortalama endeks değeri, temettüler hariç"},
+    SPTR:{k:"sp", i:2, name:"S&P 500 endeksi (temettüler dahil)", note:"Temettülerin yeniden yatırıldığı varsayımıyla yaklaşık hesap"},
+    AU:{k:"au", i:1, name:"altın", note:"Aylık ortalama ons fiyatı"}
   };
-  var SPX_NOW = function(){ var L = DATA && (DATA.indices || []).filter(function(x){ return /S&P/.test(x.name); })[0]; return L ? L.value : null; };
-  function curPrice(sym){
-    var d = String((DATA && DATA.date) || "").slice(0, 7);
-    if (sym === "SPY"){ var s = SPX_NOW(); return s ? [d, EMB.SPY.ye[2025] * s / SPX_YE[2025], "S&P 500 endeksinin bu yılki değişimiyle hesaplandı"] : null; }
-    if (sym === "BTC-USD"){ var c = (CRYPTO && CRYPTO.coins || []).filter(function(x){ return /^btc$/i.test(x.symbol); })[0]; if (c && c.price) return [new Date().toISOString().slice(0, 7), c.price, "Bitcoin fiyatı " + (CRYPTO.live ? "canlı" : CRYPTO.asOf)]; var r = (DATA && DATA.crypto || [])[0]; return r ? [d, r.price, "rapordaki Bitcoin fiyatı"] : null; }
-    var b = (DATA && DATA.bigcaps || []).filter(function(x){ return x.ticker === sym; })[0];
-    if (!b) return null;
-    var p = parseFloat(String(b.price).replace(/[^0-9,.]/g, "").replace(/\./g, "").replace(",", "."));
-    return isFinite(p) ? [d, p, "son fiyat: " + String(b.price).replace(/^\$[\d.,]+\s*/, "").replace(/[()]/g, "")] : null;
-  }
-  function embSeries(sym){
-    if (sym === "SPX"){
-      var pts = Object.keys(SPX_YE).map(function(y){ return [(+y + 1) + "-01", SPX_YE[y]]; }), now = SPX_NOW();
-      if (now) pts.push([String(DATA.date || "").slice(0, 7), now]);
-      return {name:"S&P 500 endeksi", yearly:true, note:"Endeks fiyatı, temettüler hariç · yıl sonu kapanışları", points:pts};
-    }
-    var e = EMB[sym]; if (!e) return null;
-    var pts2 = Object.keys(e.ye).map(function(y){ return [(+y + 1) + "-01", e.ye[y]]; }), cp = curPrice(sym);
-    if (cp) pts2.push([cp[0], cp[1]]);
-    return {name:e.name, yearly:true, note:(sym === "BTC-USD" ? "Yıl sonu kapanışları" : "Bölünme ve temettülere göre düzeltilmiş yıl sonu kapanışları") + (cp ? " · " + cp[2] : ""), points:pts2};
-  }
-  var API_OK = null;
   function gxSeries(sym){
-    if (GX.cache[sym]) return Promise.resolve(GX.cache[sym]);
-    var emb = embSeries(sym);
-    if (sym === "SPX" || API_OK === false) return emb ? Promise.resolve(emb) : Promise.reject(0);
-    return fetch("/api/gecmis?s=" + encodeURIComponent(sym)).then(function(r){ if (!r.ok) throw r.status; return r.json(); }).then(function(j){
-      if (!j.points || !j.points.length) throw 0;
-      API_OK = true;
-      var s = {name:(EMB[sym] && EMB[sym].name) || j.name || sym, yearly:false, note:"Bölünme ve temettülere göre düzeltilmiş aylık kapanışlar · " + (j.source || ""), points:j.points}; GX.cache[sym] = s; return s;
-    }).catch(function(e){ if (e === 404 && !emb) throw e; if (emb) return emb; throw e; });
+    if (!GX.data){
+      var get = function(u){ return fetch(u).then(function(r){ if (!r.ok) throw 0; return r.json(); }).then(function(j){ if (!j.sp || !j.au) throw 0; return j; }); };
+      GX.data = get("/api/gecmis").catch(function(){ return get("/data/gecmis.json"); });
+      GX.data.catch(function(){ GX.data = null; });
+    }
+    var g = GXS[sym];
+    return GX.data.then(function(d){ return {name:g.name, note:g.note, points:d[g.k].map(function(r){ return [r[0], r[g.i]]; })}; });
   }
-  // Sunucu fonksiyonu varsa (gerçek site) serbest hisse kodu seçeneğini aç
-  fetch("/api/gecmis?s=SPY").then(function(r){ if (!r.ok) throw 0; return r.json(); }).then(function(j){ if (j && j.points){ API_OK = true; var o = $("gx-custom-opt"); o.hidden = false; o.disabled = false; } }).catch(function(){ API_OK = false; });
   function gxRun(){
-    var sel = $("gx-sym").value, custom = sel === "__custom";
-    $("gx-custom-wrap").hidden = !custom;
-    var sym = custom ? String($("gx-custom").value || "").toUpperCase().trim().replace(".", "-") : sel;
-    $("gx-month").disabled = sel === "SPX" || (API_OK !== true && !custom);
-    if (!sym){ $("gx-msg").textContent = "Bir hisse kodu yaz."; return; }
-    var amt = parseFloat($("gx-amt").value) || 0, y = +$("gx-year").value, m = $("gx-month").disabled ? 1 : +$("gx-month").value, my = ++GX.seq;
+    var sym = $("gx-sym").value;
+    var amt = parseFloat($("gx-amt").value) || 0, y = +$("gx-year").value, m = +$("gx-month").value, my = ++GX.seq;
     $("gx-msg").textContent = "Hesaplanıyor…";
     gxSeries(sym).then(function(s){
       if (my !== GX.seq) return;
       var key = y + "-" + String(m).padStart(2, "0"), pts = s.points, i = 0;
-      if (s.yearly) key = y + "-01";
       if (pts.length && key < pts[0][0]){ $("gx-msg").textContent = s.name + " için en erken başlangıç: " + pts[0][0].slice(0, 4) + "."; return; }
       while (i < pts.length && pts[i][0] < key) i++;
       if (i >= pts.length - 1 || amt <= 0){ $("gx-msg").textContent = "Bu tarih için veri yok; daha geç bir tarih seç."; return; }
       var p0 = pts[i], pN = pts[pts.length - 1], mult = pN[1] / p0[1], val = amt * mult;
       var yrs = Math.max(0.08, ((+pN[0].slice(0, 4) - +p0[0].slice(0, 4)) * 12 + (+pN[0].slice(5, 7) - +p0[0].slice(5, 7))) / 12);
-      var cagr = Math.pow(mult, 1 / yrs) - 1, startLbl = s.yearly ? p0[0].slice(0, 4) + " başında" : AYLAR[+p0[0].slice(5, 7) - 1] + " " + p0[0].slice(0, 4) + "'da";
-      $("gx-sent").innerHTML = "<b>" + esc(startLbl) + "</b> <b>" + esc(money0(amt)) + "</b> ile <b>" + esc(s.name) + "</b> alsaydın, bugün yaklaşık";
+      var cagr = Math.pow(mult, 1 / yrs) - 1, ay = function(q){ return AYLAR[+q[0].slice(5, 7) - 1] + " " + q[0].slice(0, 4); };
+      $("gx-sent").innerHTML = "<b>" + esc(ay(p0)) + "</b> döneminde <b>" + esc(money0(amt)) + "</b> ile <b>" + esc(s.name) + "</b> alsaydın, <b>" + esc(ay(pN)) + "</b> itibarıyla yaklaşık";
       $("gx-val").textContent = money0(val);
       $("gx-tot").textContent = pct((mult - 1) * 100, 1); $("gx-tot").className = cls(mult - 1);
       $("gx-cagr").textContent = pct(cagr * 100, 1); $("gx-cagr").className = cls(cagr);
@@ -1051,11 +1211,11 @@ details summary{cursor:pointer;color:var(--gold2)}
       $("gx-chart").innerHTML = '<line x1="0" x2="600" y1="' + Y(amt).toFixed(1) + '" y2="' + Y(amt).toFixed(1) + '" stroke="#243048" stroke-dasharray="4 4"/>' +
         '<path d="' + d + " L" + X(seg.length - 1).toFixed(1) + " " + (H - 16) + " L" + X(0).toFixed(1) + " " + (H - 16) + ' Z" fill="rgba(224,169,63,.10)"/>' +
         '<path d="' + d + '" fill="none" stroke="#F2C468" stroke-width="2.2" vector-effect="non-scaling-stroke"/>' +
-        '<text x="4" y="' + (H - 2) + '" fill="#5C6880" font-size="11" font-family="JetBrains Mono,monospace">' + esc(seg[0][0].slice(0, 4)) + '</text><text x="596" y="' + (H - 2) + '" text-anchor="end" fill="#5C6880" font-size="11" font-family="JetBrains Mono,monospace">bugün</text>';
+        '<text x="4" y="' + (H - 2) + '" fill="#5C6880" font-size="11" font-family="JetBrains Mono,monospace">' + esc(seg[0][0].slice(0, 4)) + '</text><text x="596" y="' + (H - 2) + '" text-anchor="end" fill="#5C6880" font-size="11" font-family="JetBrains Mono,monospace">' + esc(ay(pN)) + '</text>';
     }).catch(function(){
       if (my !== GX.seq) return;
       $("gx-sent").textContent = "—"; $("gx-val").textContent = "—"; ["gx-tot", "gx-cagr", "gx-gain"].forEach(function(id){ $(id).textContent = "—"; }); $("gx-chart").innerHTML = "";
-      $("gx-msg").textContent = "Bu kod için geçmiş fiyat bulunamadı. Kodu kontrol et (ör. AMD, PLTR, BRK-B).";
+      $("gx-msg").textContent = "Geçmiş veriler şu an yüklenemedi. Biraz sonra yeniden dene.";
     });
   }
   ["gx-sym", "gx-year", "gx-month"].forEach(function(id){ $(id).addEventListener("change", gxRun); });
@@ -1065,7 +1225,7 @@ details summary{cursor:pointer;color:var(--gold2)}
     if (b.dataset.a) $("gx-amt").value = b.dataset.a;
     gxRun();
   });
-  ["gx-amt", "gx-custom"].forEach(function(id){ var t; $(id).addEventListener("input", function(){ clearTimeout(t); t = setTimeout(gxRun, 350); }); });
+  ["gx-amt"].forEach(function(id){ var t; $(id).addEventListener("input", function(){ clearTimeout(t); t = setTimeout(gxRun, 350); }); });
 
   /* ---------- live TradingView quotes on the real site ---------- */
   function tryTV(wrap, name, cfg, h, done){
@@ -1102,12 +1262,12 @@ details summary{cursor:pointer;color:var(--gold2)}
     {proName:"FX_IDC:USDTRY", title:"Dolar/TL"}, {proName:"FX_IDC:XAUTRYG", title:"Gram altın ₺"}, {proName:"TVC:US10Y", title:"ABD 10Y"},
     {proName:"TVC:GOLD", title:"Altın"}, {proName:"TVC:USOIL", title:"Petrol"}, {proName:"BITSTAMP:BTCUSD", title:"Bitcoin"},
     {proName:"NASDAQ:NVDA", title:"Nvidia"}, {proName:"NASDAQ:AAPL", title:"Apple"}, {proName:"NASDAQ:MSFT", title:"Microsoft"}, {proName:"NASDAQ:TSLA", title:"Tesla"}],
-    showSymbolLogo:true, isTransparent:true, displayMode:"adaptive", colorTheme:"dark", locale:"tr"}, "46px", function(){ document.querySelector(".tape").style.display = "none"; });
+    showSymbolLogo:true, isTransparent:true, displayMode:"adaptive", colorTheme:"dark", locale:"tr"}, "46px", function(){ document.querySelector(".tape").style.display = "none"; $("tape-c").hidden = false; });
   tryTV($("tv-quotes-wrap"), "market-quotes", {width:"100%", height:"100%", symbolsGroups:[
     {name:"Endeksler", symbols:[{name:"FOREXCOM:SPXUSD", displayName:"S&P 500"}, {name:"FOREXCOM:NSXUSD", displayName:"Nasdaq 100"}, {name:"FOREXCOM:DJI", displayName:"Dow Jones"}, {name:"AMEX:IWM", displayName:"Russell 2000 (IWM)"}, {name:"TVC:US10Y", displayName:"ABD 10 yıllık faiz"}]},
     {name:"Döviz ve altın", symbols:[{name:"FX_IDC:USDTRY", displayName:"Dolar/TL"}, {name:"FX_IDC:EURTRY", displayName:"Euro/TL"}, {name:"FX_IDC:XAUTRYG", displayName:"Gram altın (₺)"}, {name:"TVC:GOLD", displayName:"Altın (ons, $)"}, {name:"TVC:USOIL", displayName:"Petrol (WTI)"}]},
     {name:"Dev şirketler", symbols:[{name:"NASDAQ:NVDA", displayName:"Nvidia"}, {name:"NASDAQ:AAPL", displayName:"Apple"}, {name:"NASDAQ:MSFT", displayName:"Microsoft"}, {name:"NASDAQ:AMZN", displayName:"Amazon"}, {name:"NASDAQ:GOOGL", displayName:"Alphabet"}, {name:"NASDAQ:META", displayName:"Meta"}, {name:"NASDAQ:TSLA", displayName:"Tesla"}, {name:"NASDAQ:AVGO", displayName:"Broadcom"}]}],
-    showSymbolLogo:true, isTransparent:true, colorTheme:"dark", locale:"tr"}, "520px");
+    showSymbolLogo:true, isTransparent:true, colorTheme:"dark", locale:"tr"}, "520px", function(){ $("quotes-c").hidden = false; });
 })();
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
