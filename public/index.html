@@ -122,6 +122,9 @@ button{font-family:inherit}
 .cp-r b{font-weight:400;color:var(--white)}
 .cp-r span{font:400 12.5px var(--sans);color:var(--dim);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .cp-r em,.cp-r i{font-style:normal;text-align:right;white-space:nowrap}
+.cp-g,.cp-r.fx{display:grid;grid-template-columns:minmax(0,1fr) 84px 84px 60px;gap:8px;align-items:center}
+.cp-g{padding:14px 0 6px;font:400 10.5px var(--mono);color:var(--dim)}.cp-g span:first-child{color:var(--gold2)}.cp-g span+span{text-align:right}
+.cp-r.fx{padding:12px 0}.cp-r.fx b{font:600 13.5px/1.3 var(--sans)}.cp-r.fx small{font:400 11px var(--mono);color:var(--dim)}.cp-r.fx em+em{color:var(--white)}
 .cp-n{padding:12px 0;border-bottom:1px solid var(--line)}
 .cp-n b{display:block;font:600 14px/1.4 var(--sans);color:var(--white)}
 .cp-n p{margin:5px 0 0;font-size:13px;line-height:1.55;color:var(--text)}
@@ -811,7 +814,7 @@ details summary{cursor:pointer;color:var(--gold2)}
   // ad, boylam, enlem, tür (1: ana şehir), etiket yönü, panel anahtarı
   var cities = [
     {k:"ny", n:"New York · NYSE, Nasdaq", lon:-74.0, lat:40.7, main:1, side:1, tz:"America/New_York", h:"09:30–16:00", t:"New York borsası", x:"NYSE ve Nasdaq"},
-    {k:"bist", n:"İstanbul · BIST", lon:28.98, lat:41.0, main:1, side:1, tz:"Europe/Istanbul", h:"10:00–18:00", t:"Borsa İstanbul", x:"En değerli 20 şirket"},
+    {k:"tr", n:"İstanbul · BIST", lon:28.98, lat:41.0, main:1, side:1, tz:"Europe/Istanbul", t:"İstanbul: döviz ve altın", x:"1 birimin TL karşılığı"},
     {k:"sv", n:"San Francisco · Silikon Vadisi", lon:-122.4, lat:37.8, main:1, side:-1, tz:"America/Los_Angeles", h:"06:30–13:00", t:"Silikon Vadisi", x:"Merkezi bölgede olan teknoloji şirketleri"},
     {k:"was", n:"Washington", lon:-77.0, lat:38.9, side:-1, tz:"America/New_York", t:"Washington", x:"Fed ve ABD ekonomisi"},
     {k:"^VIX", n:"Chicago", lon:-87.6, lat:41.9, side:-1, tz:"America/Chicago", h:"08:30–15:00", x:"Cboe · opsiyon ve vadeli işlemler"},
@@ -923,7 +926,7 @@ details summary{cursor:pointer;color:var(--gold2)}
     function free(b){ return !placed.some(function(q){ return b[0] < q[2] && b[2] > q[0] && b[1] < q[3] && b[3] > q[1]; }); }
     // ana şehirler ve seçili şehir önce yerleşir; küçük adlar yalnızca boş yere yazılır
     vis.slice().sort(function(a, b){ return (b.on - a.on) || ((b.c.main || 0) - (a.c.main || 0)); }).forEach(function(v){
-      var c = v.c, big = c.main || v.on, txt = mob && c.main ? c.n.split(" · ")[c.k === "bist" ? 1 : 0] : c.n;
+      var c = v.c, big = c.main || v.on, txt = mob && c.main ? c.n.split(" · ")[c.k === "tr" ? 1 : 0] : c.n;
       ctx.font = (big ? "11px" : "10px") + " JetBrains Mono, monospace";
       var tw = ctx.measureText(txt).width + (big ? 14 : 0), off = big ? (mob ? 12 : 22) : 8, ly = v.y - (big ? (mob ? 18 : 26) : 0);
       var bx = c.side > 0 ? v.x + off : v.x - off - tw; bx = Math.max(8, Math.min(VW - tw - 8, bx));
@@ -1019,6 +1022,10 @@ details summary{cursor:pointer;color:var(--gold2)}
   var SIGN = {USD:"$", TRY:"₺"};
   function chgHTML(c, tag){ return "<" + tag + ' class="' + cls(c) + '">' + (c == null ? "—" : pct(c)) + "</" + tag + ">"; }
   function rowHTML(q){ return '<div class="cp-r"><b>' + esc(q.s.replace("-", ".")) + '</b><span title="' + esc(q.n) + '">' + esc(q.n) + "</span><em>" + num(q.p, 2) + " " + (SIGN[q.cur] || "") + "</em>" + chgHTML(q.c, "i") + "</div>"; }
+  function fxHTML(q){
+    var sg = {USD:"1 $", EUR:"1 €", GBP:"1 £"}[q.s], d = q.p >= 10000 ? 0 : 2;
+    return '<div class="cp-r fx"><b>' + esc(q.n) + (sg ? " <small>" + sg + "</small>" : "") + "</b><em>" + (q.a ? num(q.a, d) + " ₺" : "—") + "</em><em>" + num(q.p, d) + " ₺</em>" + chgHTML(q.c, "i") + "</div>";
+  }
   function newsHTML(p){
     var l = ((DATA && DATA.news) || []).filter(function(n){ return pillarOf(n) === p; });
     return l.map(function(n){ return '<div class="cp-n"><b>' + esc(n.title) + "</b><p>" + esc(n.summary || "") + "</p></div>"; }).join("") || '<div class="cp-m">Bugün bu başlıkta öne çıkan haber yok.</div>';
@@ -1028,7 +1035,7 @@ details summary{cursor:pointer;color:var(--gold2)}
     return "Son fiyat: " + new Date(t * 1000).toLocaleString("tr-TR", {timeZone:tz, day:"numeric", month:"short", hour:"2-digit", minute:"2-digit"}) + " (yerel saat). ";
   }
   function drawCity(){
-    var c = active, g = groupOf(c), q = g && quotes[g], all = (q && q.items) || [], isIdx = function(x){ return x.s.charAt(0) === "^" || /^XU\d/.test(x.s); };
+    var c = active, g = groupOf(c), q = g && quotes[g], all = (q && q.items) || [], isIdx = function(x){ return x.s.charAt(0) === "^"; };
     var now = new Date().toLocaleTimeString("tr-TR", {timeZone:c.tz, hour:"2-digit", minute:"2-digit"});
     $("cp-name").textContent = c.t || c.n;
     $("cp-sub").textContent = c.x + " · yerel saat " + now + (c.h ? " · normal seans " + c.h : "");
@@ -1038,7 +1045,7 @@ details summary{cursor:pointer;color:var(--gold2)}
     var idx = c.main ? all.filter(isIdx) : [];
     $("cp-i").hidden = !idx.length;
     $("cp-i").innerHTML = idx.map(function(x){ return "<div><span>" + esc(x.n) + "</span><b>" + num(x.p, x.p >= 10000 ? 0 : 2) + "</b>" + chgHTML(x.c, "small") + "</div>"; }).join("");
-    var body, foot = "Kaynak: Yahoo Finance, gecikmeli olabilir. Yatırım tavsiyesi değildir.", asof = "Haberler: " + ((DATA && DATA.asOfLabel) || "");
+    var body, foot = "Kaynak: " + ((q && q.src) || "Yahoo Finance") + ", gecikmeli olabilir. Yatırım tavsiyesi değildir.", asof = "Haberler: " + ((DATA && DATA.asOfLabel) || "");
     if (c.k === "was"){ body = newsHTML("Ekonomi"); foot = asof; }
     else if (view === "haber"){ body = newsHTML(c.k === "sv" ? "Silikon Vadisi" : "Wall Street"); foot = asof; }
     else if (!q) body = '<div class="cp-m">Fiyatlar yükleniyor…</div>';
@@ -1047,11 +1054,15 @@ details summary{cursor:pointer;color:var(--gold2)}
       var o = all.filter(function(x){ return x.s === c.k; })[0];
       body = o ? '<div class="cp-big"><div class="cp-n" style="border:0;padding:0"><b>' + esc(o.n) + '</b></div><div class="big">' + num(o.p, 2) + "</div>" + chgHTML(o.c, "span") + ' <span style="color:var(--dim)">önceki kapanışa göre</span></div>' : '<div class="cp-m">Bu endeksin fiyatı şu an alınamadı.</div>';
       if (o) foot = stamp([o], c.tz) + foot;
+    } else if (c.k === "tr"){
+      var fx = /^(USD|EUR|GBP)$/, part = function(t, l){ return l.length ? '<div class="cp-g"><span>' + t + "</span><span>Alış</span><span>Satış</span><span>Günlük</span></div>" + l.map(fxHTML).join("") : ""; };
+      body = part("Döviz", all.filter(function(x){ return fx.test(x.s); })) + (part("Altın", all.filter(function(x){ return !fx.test(x.s); })) || '<div class="cp-m">Altın fiyatları şu an alınamadı.</div>');
+      foot = stamp(all, c.tz) + "Kuyumcu ve banka fiyatları farklı olabilir. " + foot;
     } else {
       var l = all.filter(function(x){ return !isIdx(x); });
       if (c.k === "ny") l = l.filter(function(x){ return /nasdaq/i.test(x.x || "") === (view === "Nasdaq"); });
       body = l.map(rowHTML).join("") || '<div class="cp-m">Bu borsanın fiyatları şu an alınamadı.</div>';
-      foot = stamp(l, c.tz) + (c.k === "bist" ? "Sıralama: 29 Kasım 2026 piyasa değeri. " : "") + foot;
+      foot = stamp(l, c.tz) + foot;
     }
     $("cp-b").innerHTML = body; $("cp-f").textContent = foot;
   }
