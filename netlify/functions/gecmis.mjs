@@ -1,49 +1,38 @@
-// Piyasa Amerika · "Geçmişe dönüş" hesaplayıcısı için aylık geçmiş fiyatlar
-// GET /api/gecmis?s=AAPL  ->  { symbol, source, points: [["2016-01", 23.71], ...] }
-// Fiyatlar bölünmelere ve temettülere göre düzeltilmiş aylık kapanışlardır (temettüler yeniden yatırılmış kabul edilir).
-const SYM = /^[A-Z0-9.^=-]{1,15}$/;
-const UA = "Mozilla/5.0 (compatible; PiyasaAmerika/1.0)";
+// Piyasa Amerika · "10 yıl önce yatırsaydım?" için açık lisanslı aylık geçmiş veriler
+// GET /api/gecmis -> { sp: [["1990-01", fiyat, temettülü endeks], ...], au: [["1990-01", ons fiyatı $], ...] }
+// S&P 500: Robert Shiller verisi, altın: Dünya Bankası. İkisi de github.com/datasets, PDDL (kamu malı) lisansı.
+const SP = "https://raw.githubusercontent.com/datasets/s-and-p-500/main/data/data.csv";
+const AU = "https://raw.githubusercontent.com/datasets/gold-prices/main/data/monthly.csv";
+const ILK = "1990-01";
 
-async function fromYahoo(s) {
-  const u = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(s)}?range=max&interval=1mo&events=div%2Csplit`;
-  const r = await fetch(u, { headers: { "user-agent": UA } });
-  if (!r.ok) throw new Error("yahoo " + r.status);
-  const j = await r.json();
-  const res = j && j.chart && j.chart.result && j.chart.result[0];
-  if (!res || !res.timestamp) throw new Error("yahoo boş");
-  const adj = (res.indicators.adjclose && res.indicators.adjclose[0] && res.indicators.adjclose[0].adjclose) || res.indicators.quote[0].close;
-  const pts = [];
-  res.timestamp.forEach((t, i) => {
-    const c = adj[i];
-    if (c == null || !isFinite(c)) return;
-    const d = new Date(t * 1000).toISOString().slice(0, 7);
-    if (pts.length && pts[pts.length - 1][0] === d) pts[pts.length - 1][1] = +c.toFixed(4);
-    else pts.push([d, +c.toFixed(4)]);
-  });
-  return { source: "Yahoo Finance", name: res.meta && (res.meta.longName || res.meta.shortName), points: pts };
+async function satirlar(url) {
+  const r = await fetch(url, { signal: AbortSignal.timeout(8000) });
+  if (!r.ok) throw new Error(url + " " + r.status);
+  return (await r.text()).trim().split(/\r?\n/).slice(1).map((l) => l.split(","));
 }
-
-async function fromStooq(s) {
-  const code = s.includes("-USD") ? s.replace("-USD", "usd").toLowerCase() : s.toLowerCase().replace(".", "-") + ".us";
-  const r = await fetch(`https://stooq.com/q/d/l/?s=${encodeURIComponent(code)}&i=m`, { headers: { "user-agent": UA } });
-  if (!r.ok) throw new Error("stooq " + r.status);
-  const rows = (await r.text()).trim().split("\n").slice(1).map((l) => l.split(","));
-  const pts = rows.filter((x) => x.length >= 5 && isFinite(+x[4])).map((x) => [x[0].slice(0, 7), +(+x[4]).toFixed(4)]);
-  if (!pts.length) throw new Error("stooq boş");
-  return { source: "Stooq", points: pts };
-}
-
-export default async (req) => {
-  const s = String(new URL(req.url).searchParams.get("s") || "").toUpperCase().trim();
-  if (!SYM.test(s)) return Response.json({ error: "Geçersiz sembol" }, { status: 400 });
-  let data = null;
-  for (const f of [fromYahoo, fromStooq]) {
-    try { data = await f(s); break; } catch (e) { /* sıradaki kaynağı dene */ }
+export async function veri() {
+  const [s, a] = await Promise.all([satirlar(SP), satirlar(AU)]);
+  let tr = 100, once = null, tem = 0;
+  const sp = [];
+  for (const r of s) {
+    const ay = r[0].slice(0, 7), p = +r[1];
+    if (ay < ILK || !(p > 0)) continue;
+    if (+r[2] > 0) tem = +r[2]; // yıllık temettü; son aylarda yayımlanmadıysa son değer kullanılır
+    if (once) tr *= (p + tem / 12) / once;
+    once = p; sp.push([ay, +p.toFixed(2), +tr.toFixed(3)]);
   }
-  if (!data) return Response.json({ error: "Bu sembol için geçmiş fiyat bulunamadı" }, { status: 404, headers: { "cache-control": "public, max-age=300" } });
-  return Response.json({ symbol: s, ...data }, {
-    headers: { "cache-control": "public, max-age=3600", "netlify-cdn-cache-control": "public, s-maxage=21600, stale-while-revalidate=86400" }
-  });
+  const au = a.map((r) => [r[0].slice(0, 7), +r[1]]).filter((r) => r[0] >= ILK && r[1] > 0);
+  if (!sp.length || !au.length) throw new Error("gecmis boş");
+  return { sp, au };
+}
+
+export default async () => {
+  try {
+    return Response.json(await veri(), { headers: { "cache-control": "public, max-age=3600", "netlify-cdn-cache-control": "public, s-maxage=86400, stale-while-revalidate=604800" } });
+  } catch (e) {
+    console.warn("gecmis:", String(e?.message || e));
+    return Response.json({ error: "Geçmiş veri alınamadı" }, { status: 502, headers: { "cache-control": "no-store" } });
+  }
 };
 
 export const config = { path: "/api/gecmis" };
