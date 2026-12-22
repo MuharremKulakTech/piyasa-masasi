@@ -126,19 +126,12 @@ button{font-family:inherit}
 .cp-m{padding:22px 0;color:var(--dim);font-size:13px}
 .cp-f{padding:9px 16px;border-top:1px solid var(--line);font:400 10.5px/1.5 var(--mono);color:var(--dim)}
 
-.mk2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:12px}
+.src-l{margin-top:8px;font:400 11px var(--mono)}.src-l a{color:var(--dim);text-decoration:underline}
 .big{font:300 64px/1 var(--sans);color:var(--white);letter-spacing:-1px;font-variant-numeric:tabular-nums}
 .big small{font:400 13px var(--mono);color:var(--dim);margin-left:8px;letter-spacing:0}
-.spark{width:100%;height:84px;display:block;margin-top:8px}
 .seg-bar{display:flex;height:6px;border-radius:3px;overflow:hidden;gap:3px;margin:8px 0 6px}
 .seg-bar i{display:block;height:100%}
 .seg-l{display:flex;justify-content:space-between;font:400 10.5px var(--mono);color:var(--dim)}
-.rows .r{display:grid;grid-template-columns:minmax(0,1fr) 90px 70px;gap:10px;align-items:center;padding:7px 0;border-top:1px solid var(--line)}
-.rows .r b{display:block;font:600 13px var(--sans);color:var(--white)}
-.rows .r small{display:block;font:400 10.5px var(--mono);color:var(--faint);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.rows .bar{height:3px;background:var(--line2);border-radius:2px;overflow:hidden}
-.rows .bar i{display:block;height:100%;border-radius:2px}
-.rows .v{text-align:right;font:400 12px var(--mono);font-variant-numeric:tabular-nums}
 
 /* grid */
 .grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:12px}
@@ -157,10 +150,6 @@ button{font-family:inherit}
 .loop .center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;pointer-events:none}
 .loop .center b{font:400 18px var(--mono);color:var(--white)}
 .loop .center span{font:400 10.5px var(--mono);color:var(--dim);margin-top:4px}
-.heat{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;flex:1}
-@media (max-width:1100px){.heat{grid-template-columns:repeat(5,minmax(0,1fr))}}
-.heat div{border-radius:3px;display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:38px;font:400 10px var(--mono);color:#0A0F19;cursor:default}
-.heat div b{font:600 10.5px var(--mono)}
 .moon{display:grid;grid-template-columns:150px minmax(0,1fr);gap:18px;align-items:center}
 .kr{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:12px}
 .ctbl td.r{color:var(--faint);width:34px}
@@ -179,11 +168,6 @@ button{font-family:inherit}
 .tl div{display:grid;grid-template-columns:62px minmax(0,1fr);gap:8px;border-top:1px solid var(--line);padding:4px 0}
 .tl div i{font-style:normal;color:var(--gold2)}
 .tl div span{color:var(--text)}
-.vs{display:flex;gap:14px;align-items:flex-end;flex:1;padding-top:8px}
-.vs .col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;gap:6px;height:150px}
-.vs .col i{display:block;border-radius:4px 4px 0 0}
-.vs .col b{font:400 11px var(--mono);text-align:center}
-.vs .col span{font:400 10.5px var(--mono);color:var(--dim);text-align:center}
 .calc{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .calc label{font:400 10.5px var(--mono);color:var(--dim);display:flex;flex-direction:column;gap:4px}
 .calc input{width:100%;background:#0F1726;border:1px solid var(--line2);border-radius:6px;color:var(--white);font:400 14px var(--mono);padding:8px}
@@ -220,19 +204,6 @@ button{font-family:inherit}
 .story p{margin:0;color:var(--text);font-size:13.5px;line-height:1.6}
 .story .n{font:400 11px var(--mono);color:var(--gold2)}
 .tv{height:560px;overflow:hidden}
-.own{position:absolute;inset:0;padding:12px;display:flex;flex-direction:column;gap:10px;background:var(--panel);overflow:auto}
-.own-note{font:400 11px var(--mono);color:var(--faint);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.own-map{display:flex;flex-wrap:wrap;gap:6px}
-.own-sec{flex:none;display:flex;flex-direction:column;gap:3px;border:1px solid var(--line);border-radius:6px;padding:4px}
-.own-sec>span{font:400 10.5px var(--mono);color:var(--dim);padding:2px 4px}
-.own-tiles{display:grid;grid-auto-columns:104px;grid-auto-flow:column;gap:3px}
-.own-tiles div{border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;height:96px;font:400 11px var(--mono);color:#F4F1EA;text-align:center;padding:4px}
-.own-tiles div b{font:600 14px var(--mono)}
-.own-tiles div small{font-size:9.5px;opacity:.8;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-.own-scale{display:flex;align-items:center;gap:6px;font:400 10px var(--mono);color:var(--dim)}
-.own-scale i{display:block;width:120px;height:8px;border-radius:4px;background:linear-gradient(90deg,#B3263A,#5A2430,#1A2333,#1E5B40,#20A866)}
-.tv.tv-own{height:auto}.tv.tv-own .own{position:static}.tv.tv-own .tv-fallback{display:none}
-@media (max-width:680px){.own-sec{width:100%}.own-tiles{grid-auto-flow:row;grid-template-columns:repeat(auto-fill,minmax(76px,1fr))}.own-tiles div{height:66px}}
 .tv-fallback{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;font:400 12px var(--mono);color:var(--faint)}
 .tbl{width:100%;border-collapse:collapse;font-size:13px}
 .tbl th{font:400 10.5px var(--mono);color:var(--faint);text-align:left;padding:8px 10px;border-bottom:1px solid var(--line2);font-weight:400}
@@ -285,7 +256,7 @@ details summary{cursor:pointer;color:var(--gold2)}
 .mnav{display:none}
 
 @media (max-width:1100px){
-  .mk2,.kr{grid-template-columns:minmax(0,1fr)}
+  .kr{grid-template-columns:minmax(0,1fr)}
   .g-head{grid-template-columns:minmax(0,1fr)}
   .pil:nth-child(n+2){display:none}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -378,8 +349,7 @@ details summary{cursor:pointer;color:var(--gold2)}
     <div class="kr">
       <div class="panel" data-hot>
         <div class="ph"><h3>Bitcoin</h3><span>7/24 işlem görür</span></div>
-        <div class="pb"><div class="moon"><canvas id="moon" width="300" height="300" aria-hidden="true"></canvas><div id="btc"></div></div>
-          <div style="font:400 11px var(--mono);color:var(--dim);margin-top:12px" id="btc-note"></div></div>
+        <div class="pb"><div class="moon"><canvas id="moon" width="300" height="300" aria-hidden="true"></canvas><div id="btc"></div></div></div>
       </div>
       <div class="panel tbl-wrap" data-hot>
         <table class="tbl ctbl"><thead><tr><th>#</th><th>Kripto para</th><th class="m">Fiyat ($)</th><th class="m">24 saat</th><th class="m">Piyasa değeri</th></tr></thead><tbody id="top10"></tbody></table>
@@ -425,21 +395,6 @@ details summary{cursor:pointer;color:var(--gold2)}
     <div class="sec-h"><h2 id="h-mk">Piyasalar</h2><span>endeksler, makro ve canlı paneller</span></div>
     <div class="live-wrap panel" id="tv-quotes-wrap" style="border-width:0;margin-bottom:12px"><div style="height:520px"></div></div>
     <div class="tv-c" id="quotes-c" style="margin:-6px 0 12px" hidden><a href="https://tr.tradingview.com/" target="_blank" rel="noopener nofollow">Piyasa verisi: TradingView</a></div>
-    <div class="mk2">
-      <div class="panel" data-hot>
-        <div class="ph"><h2 id="lead-name">S&amp;P 500</h2><span class="pill" id="lead-chg">—</span></div>
-        <div class="pb">
-          <div class="big" id="lead-val">0</div>
-          <div style="font:400 11px var(--mono);color:var(--dim);margin-top:6px" id="lead-note"></div>
-          <svg class="spark" id="spark" viewBox="0 0 300 84" preserveAspectRatio="none" aria-hidden="true"></svg>
-        </div>
-      </div>
-      <div class="panel" data-hot>
-        <div class="ph"><h2>Endeksler ve makro</h2><span>değer · değişim</span></div>
-        <div class="pb rows" id="rows"></div>
-      </div>
-    </div>
-
   <div class="grid" aria-label="Paneller">
     <div class="panel tile" data-hot>
       <div class="ph"><h3>Piyasa durumu</h3><span id="st-count">canlı</span></div>
@@ -449,22 +404,13 @@ details summary{cursor:pointer;color:var(--gold2)}
       <div class="ph"><h3>Gün döngüsü</h3><span>New York saati</span></div>
       <div class="pb"><div class="loop" id="loop"></div></div>
     </div>
-    <div class="panel tile" data-hot>
-      <div class="ph"><h3>Haber akışı</h3><span id="term-n">—</span></div>
-      <div class="pb"><div class="term" id="term"></div></div>
-    </div>
-    <div class="panel tile" data-hot>
-      <div class="ph"><h3>Son seansın uçları</h3><span>dev şirketler</span></div>
-      <div class="pb"><div class="big" style="font-size:44px" id="ext-big">—</div><div style="font:400 10.5px var(--mono);color:var(--dim)" id="ext-sub"></div><div class="vs" id="vs"></div></div>
-    </div>
-
-    <div class="panel tile span2" data-hot>
-      <div class="ph"><h3>Dev şirketler ızgarası</h3><span>günlük değişim</span></div>
-      <div class="pb"><div class="heat" id="heat"></div></div>
-    </div>
     <div class="panel tile span2" data-hot>
       <div class="ph"><h3>Takvim</h3><span>önümüzdeki günler</span></div>
       <div class="pb"><div class="tl" id="cal"></div></div>
+    </div>
+    <div class="panel tile span2" data-hot>
+      <div class="ph"><h3>Haber akışı</h3><span id="term-n">—</span></div>
+      <div class="pb"><div class="term" id="term"></div></div>
     </div>
 
     <div class="panel tile span2" data-hot id="dinle">
@@ -481,7 +427,7 @@ details summary{cursor:pointer;color:var(--gold2)}
         <audio id="p-audio" preload="none"></audio>
       </div>
     </div>
-    <div class="panel tile span2" data-hot id="hesap">
+    <div class="panel tile" style="grid-column:1/-1" data-hot id="hesap">
       <div class="ph"><h3>Kur etkisi hesaplayıcı</h3><span>örnek değerler · kendi rakamını gir</span></div>
       <div class="pb">
         <div class="calc">
@@ -514,7 +460,7 @@ details summary{cursor:pointer;color:var(--gold2)}
 
   <section class="sec" id="sirketler" aria-labelledby="h-co">
     <div class="sec-h"><h2 id="h-co">Dev şirketlerde gündem</h2><span id="co-asof"></span></div>
-    <div class="panel tbl-wrap"><table class="tbl"><thead><tr><th>Kod</th><th>Şirket</th><th>Fiyat</th><th>Değişim</th><th>Gündem</th></tr></thead><tbody id="co"></tbody></table></div>
+    <div class="panel tbl-wrap"><table class="tbl"><thead><tr><th>Kod</th><th>Şirket</th><th>Gündem</th></tr></thead><tbody id="co"></tbody></table></div>
   </section>
 
   <section class="sec two" aria-label="Abonelik">
@@ -564,7 +510,6 @@ details summary{cursor:pointer;color:var(--gold2)}
 </div>
 <nav class="mnav" aria-label="Alt menü"><a href="#top">Genel</a><a href="#haberler">Haberler</a><a href="#kripto">Kripto</a><a href="#piyasalar">Piyasa</a><a href="#abone">Abone</a></nav>
 
-<script id="snapshot" type="application/json">{"date": "2026-12-19", "asOfLabel": "19 Ara 2026 Cumartesi · 08:15 (ABD Doğu) · hafta sonu özeti", "headline": "Wall Street haftayı üç günlük ralliyle kapattı; kuantum hisseleri JPMorgan haberiyle uçtu", "summary": "S&P 500 Cuma %1,5 yükselerek 7.301'e çıktı; 2025 Nisan'ından beri en iyi üç günü yaşadı ve haftayı +%3,3 ile kapattı (Nasdaq +%5,5). JPMorgan'ın 'kuantuma dayanıklı şifreleme' takvimiyle Quantinuum %16, D-Wave %12 yükseldi; Anthropic 2 trilyon $'ı aştı. Micron ve Nike ise bilanço sonrası %6+ düştü. Hafta sonu Bitcoin ~%5 toparlanarak 47 bin $'a çıktı. Gelecek hafta kısa: Çarşamba PCE enflasyonu ve büyüme verisi var, Fed'in Ocak'ta faiz artırma ihtimali hâlâ ~%80'in üzerinde.", "indices": [{"chg": 1.46, "name": "S&P 500", "note": "18 Ara kapanış · hafta +%3,3 · yıl başından +%6,7", "value": 7301.33}, {"chg": 1.92, "name": "Nasdaq Bileşik", "note": "18 Ara kapanış · hafta +%5,5", "value": 24888.18}, {"chg": 1.23, "name": "Dow Jones", "note": "18 Ara kapanış · hafta +%1,2", "value": 49574.63}, {"chg": 0.72, "name": "Russell 2000", "note": "18 Ara kapanış · hafta +%1,5", "value": 2687.17}], "macro": [{"name": "10 yıllık tahvil", "note": "18 Ara kapanış · %5 sınırının hemen altında", "value": "%4,98"}, {"chg": -0.56, "name": "Petrol (WTI)", "note": "18 Ara · Hürmüz'de tanker saldırıları haberleri", "value": "$81,05"}, {"chg": -1.59, "name": "Altın", "note": "18 Ara · güçlü dolar baskısı", "value": "$3.675"}, {"chg": -14.67, "name": "VIX (korku endeksi)", "note": "18 Ara · sakinleşme", "value": "17,39"}], "crypto": [{"chg": 4.95, "name": "Bitcoin", "note": "19 Ara sabah · ETF çıkışları 6 gün sonra durdu", "price": 47041, "symbol": "BTC"}, {"chg": 9.67, "name": "Ethereum", "note": "19 Ara sabah", "price": 1566.51, "symbol": "ETH"}, {"chg": 8.21, "name": "Solana", "note": "19 Ara sabah", "price": 60.18, "symbol": "SOL"}], "calendar": [{"day": "Cumartesi 19 – Pazar 20 Ara", "items": ["ABD borsaları kapalı; kripto 7/24 işlem görüyor", "Fiyatlar 18 Aralık Cuma kapanışıdır"]}, {"day": "Pazartesi 21 Ara", "items": ["Açılış öncesi: Nasdaq-100 değişikliği (Anthropic, GM, Hilton, Kimberly-Clark, Medline giriyor; CoreWeave, DexCom, Microchip, Alnylam, Old Dominion çıkıyor) ve S&P 500 dönemsel güncellemesi", "08:30: Chicago Fed ulusal aktivite endeksi"]}, {"day": "Salı 22 Ara", "items": ["Açılış öncesi: Paychex bilançosu", "10:00: Tüketici güveni (Aralık) · Richmond Fed endeksi", "GlobalFoundries temettüsü"]}, {"day": "Çarşamba 23 Ara", "items": ["08:30: 3. çeyrek büyümesi (3. tahmin), Kasım PCE enflasyonu (Fed'in baktığı gösterge), dayanıklı mal siparişleri", "10:00: Yeni konut satışları"]}, {"day": "Perşembe 24 – Cuma 25 Ara", "items": ["24 Ara 08:30: Haftalık işsizlik başvuruları · borsa 13:00'te kapanıyor", "25 Ara: Noel, borsalar kapalı"]}, {"day": "İleride", "items": ["31 Ara: Rigetti'nin Hindistan sistemi kabul tarihi", "5 Oca: Anthropic'te yeni kilit açılımı", "12 Oca: GE Vernova temettü hak kesim", "14 Oca: JPMorgan bilançosu", "26-27 Oca: Fed toplantısı (faiz artışı ihtimali ~%84) · ~26-27 Oca: Corning bilançosu", "4 Şub: IREN bilançosu"]}], "sources": [{"title": "Closing Look — Friday, December 18, 2026", "url": "https://closinglook.substack.com/p/friday-december-18-2026"}, {"title": "AP — How major US stock indexes fared Friday 12/18/2026", "url": "https://krmg.com/2026/12/18/how-major-us-stock-indexes-fared-friday-12-18-2026/"}, {"title": "TokenPost — Quantinuum shares climb 16.24% as JPMorgan sets encryption target", "url": "https://www.tokenpost.com/news/investing/78622"}, {"title": "Motley Fool — Why D-Wave Quantum stock popped today", "url": "https://www.fool.com/investing/2026/12/18/why-d-wave-quantum-stock-popped-today/"}, {"title": "GuruFocus — Jefferies raises Quantinuum price target", "url": "https://www.gurufocus.com/news/9264297/why-quantinuum-qnt-stock-is-up-today-jefferies-raises-price-target"}, {"title": "CNBC — QBTS quote", "url": "https://www.cnbc.com/quotes/QBTS"}, {"title": "stockanalysis.com — IREN", "url": "https://stockanalysis.com/stocks/iren/"}, {"title": "stockanalysis.com — VOO", "url": "https://stockanalysis.com/etf/voo/"}, {"title": "stockanalysis.com — JPM", "url": "https://stockanalysis.com/stocks/jpm/"}, {"title": "stockanalysis.com — GLW", "url": "https://stockanalysis.com/stocks/glw/"}, {"title": "stockanalysis.com — SPY holdings", "url": "https://stockanalysis.com/etf/spy/holdings/"}, {"title": "stockanalysis.com — Largest US companies", "url": "https://stockanalysis.com/list/largest-us-companies/"}, {"title": "stockanalysis.com — DIS", "url": "https://stockanalysis.com/stocks/dis/"}, {"title": "stockanalysis.com — MRVL", "url": "https://stockanalysis.com/stocks/mrvl/"}, {"title": "stockanalysis.com — GEV", "url": "https://stockanalysis.com/stocks/gev/"}, {"title": "stockanalysis.com — NBIS", "url": "https://stockanalysis.com/stocks/nbis/"}, {"title": "stockanalysis.com — SOXL holdings (Micron)", "url": "https://stockanalysis.com/etf/soxl/holdings/"}, {"title": "nasdaq.com — Prediction: SpaceX will be the most-watched stock of 2027", "url": "https://www.nasdaq.com/articles/prediction-spacex-will-be-most-watched-stock-2027-and-elon-musk-only-part-reason"}, {"title": "nasdaq.com — My 3 favorite AI semiconductor stocks for 2027", "url": "https://www.nasdaq.com/articles/my-3-favorite-ai-semiconductor-stocks-2027"}, {"title": "nasdaq.com — Quantum names form bullish cup-with-handles", "url": "https://www.nasdaq.com/articles/quantum-names-form-bullish-cup-handles-stocks-watch"}, {"title": "investingLive — Cerebras raises 2026 outlook", "url": "https://investinglive.com/stocks/cerebras-raises-2026-outlook-sees-revenue-tripling-in-2027-as-26bn-backlog-builds/"}, {"title": "MarketAlleys Daily Brief — Dec 19, 2026", "url": "https://marketalleys.com/post/marketalleys-daily-brief-2026-12-19"}, {"title": "CryptoTicker — Bitcoin tops $47,000 as ETF outflows end", "url": "https://cryptoticker.io/en/bitcoin-price-tops-47000-as-etf-outflows-end-and-shorts-liquidated"}, {"title": "MLQ — Week ahead: PCE, Q3 GDP, Paychex", "url": "https://mlq.ai/news/week-ahead-pce-inflation-q3-gdp-and-paychex-in-a-christmas-shortened-week/"}, {"title": "Schaeffer's — The week ahead", "url": "https://www.schaeffersresearch.com/content/news/2026/12/17/the-week-ahead-inflation-gdp-data-close-out-christmas-week"}], "news": [{"title": "Kuantum hisseleri JPMorgan'ın şifreleme takvimiyle uçtu", "summary": "Reuters'ın haberine göre JPMorgan CEO'su Jamie Dimon, bankanın sistemlerinin bir kısmını 1 Temmuz 2027'ye kadar 'kuantuma dayanıklı şifrelemeye' hazırlamayı hedeflediğini diğer banka yöneticilerine anlattı. Quantinuum %16,2 (67,70 $), D-Wave %11,8 (10,42 $), Rigetti ~%13, IonQ ~%9-11 yükseldi.", "impact": "up", "sector": "Kuantum", "tickers": ["QNT", "QBTS", "RGTI", "IONQ", "JPM"]}, {"title": "S&P 500 üç günde ~%6 toparlandı, haftayı +%3,3 ile kapattı", "summary": "Cuma S&P 500 %1,46 artışla 7.301,33'e, Nasdaq %1,92 artışla 24.888'e çıktı; 11 sektörün hepsi yükseldi. Endeks, hafta başında rekorunun ~%12 altına inmişken artık ~%6,6 altında. Korku endeksi VIX %15 düştü.", "impact": "up", "sector": "Makro", "tickers": ["SPY", "VOO"]}, {"title": "Anthropic %12,8 yükseldi, piyasa değeri 2 trilyon $'ı aştı", "summary": "Anthropic rekor kapanışla 155,07 $'a çıktı; ~2,07 trilyon $ değerle Meta ve Broadcom'u geçti. Pazartesi açılıştan önce Nasdaq-100'e giriyor (GM, Hilton, Kimberly-Clark, Medline da giriyor; CoreWeave, DexCom gibi isimler çıkıyor).", "impact": "up", "sector": "Yapay zekâ", "tickers": ["ANT"]}, {"title": "Micron rekor çeyreğe rağmen %6 düştü; Nike de bilanço sonrası sert geriledi", "summary": "Micron'un gelecek çeyrek tahmini, çok yükselmiş beklentiyi karşılamadı ve hisse %6,2 düştü; Sandisk de %4,4 geriledi. Nike'ın hisse başı kârı (0,37 $) beklentinin (0,39 $) altında kaldı, hisse %6,65 düştü.", "impact": "down", "sector": "Çip", "tickers": ["MU", "NKE"]}, {"title": "Japonya faizi %1,5'e çıkardı; ABD'de Ocak'ta faiz artışı ihtimali ~%84", "summary": "Japonya Merkez Bankası faizi 31 yılın zirvesine çıkardı ve daha fazla artış sinyali verdi. ABD'de vadeli piyasalar 27 Ocak Fed toplantısında artış ihtimalini ~%84 fiyatlıyor; 10 yıllık tahvil faizi %4,98. Michigan tüketici güveni 56,4 ile beklentiyi aştı.", "impact": "neutral", "sector": "Makro", "tickers": ["SPY"]}, {"title": "Bitcoin hafta sonu 47 bin $'ı geri aldı", "summary": "Bitcoin 24 saatte ~%5, Ethereum ~%10, Solana ~%8 yükseldi. ABD'deki spot Bitcoin ETF'leri 6 günlük çıkış serisini küçük bir girişle bitirdi; açığa satanların pozisyonları zorla kapatıldı (short squeeze).", "impact": "up", "sector": "Kripto", "tickers": ["BTCUSD", "IREN"]}, {"title": "SpaceX: S&P 500 kararı yaklaşıyor, müşteri yoğunlaşması dikkat çekiyor", "summary": "nasdaq.com'daki bir analiz yazısına göre SpaceX'in S&P 500'e alınma kararı yakında; 3. çeyrek raporunda tek bir müşteri (Bloomberg'e göre Anthropic) gelirin %34,5'ini oluşturuyor. Hisse Cuma +%1 (154 $).", "impact": "neutral", "sector": "Uzay", "tickers": ["SPCX"]}, {"title": "Hürmüz'de tanker saldırıları sürüyor; petrol ise hafif düştü", "summary": "İran'ın 24 saatte en az sekiz tankeri hedef aldığı bildirildi; Avrupa güvenli deniz yolu çağrısı yaptı. WTI yine de günü %0,6 düşüşle 81,05 $'dan kapattı.", "impact": "neutral", "sector": "Enerji", "tickers": ["XOM"]}, {"title": "Trump hisse işlemleri: bu hafta yeni beyan bulunamadı", "summary": "Bu hafta yayımlanmış yeni bir OGE 278-T (hisse işlem) beyanına rastlanmadı. Son büyük beyanlar 2026'nın ilk çeyreğindeki binlerce işlemi kapsıyordu.", "impact": "neutral", "sector": "Makro", "tickers": []}], "bigcaps": [{"ticker": "TSLA", "name": "Tesla", "price": "$393,33 (18 Ara kapanış)", "chg": 4.6, "note": "Haber akışı yok; yapay zekâ rallisiyle birlikte ~%4,6 yükseldi. AB'de 'destekli sürüş' onayı ve Kaliforniya'da sürücüsüz test başvurusu bu haftanın haberleri."}, {"ticker": "SPCX", "name": "SpaceX", "price": "$154,00 (18 Ara kapanış)", "chg": 1.04, "note": "S&P 500'e alınma kararı yaklaşıyor. Son çeyrek raporuna göre tek bir müşteri (Bloomberg'e göre Anthropic) gelirin %34,5'ini oluşturuyor; bu yoğunlaşma bir risk."}, {"ticker": "MSFT", "name": "Microsoft", "price": "$452,15 (18 Ara kapanış)", "chg": 2.95, "note": ""}, {"ticker": "AAPL", "name": "Apple", "price": "$337,76 (18 Ara kapanış)", "chg": 2.75, "note": ""}, {"ticker": "NVDA", "name": "Nvidia", "price": "$141,22 (18 Ara kapanış)", "chg": 2.5, "note": "Rallinin üçüncü gününde +%2,5."}, {"ticker": "AMZN", "name": "Amazon", "price": "$264,38 (18 Ara kapanış)", "chg": 1.91, "note": ""}, {"ticker": "GOOGL", "name": "Alphabet", "price": "$282,49 (18 Ara kapanış)", "chg": 0.92, "note": ""}, {"ticker": "META", "name": "Meta", "price": "$712,46 (18 Ara kapanış)", "chg": 1.23, "note": "Anthropic piyasa değerinde Meta'yı geçti."}, {"ticker": "AVGO", "name": "Broadcom", "price": "$391,05 (18 Ara kapanış)", "chg": 0.51, "note": ""}, {"ticker": "NFLX", "name": "Netflix", "price": "$61,53 (18 Ara kapanış)", "chg": 1.74, "note": ""}, {"ticker": "BRK.B", "name": "Berkshire Hathaway", "price": "$576,17 (18 Ara kapanış)", "chg": 1.69, "note": ""}, {"ticker": "V", "name": "Visa", "price": "$428,21 (18 Ara kapanış)", "chg": 1.08, "note": ""}, {"ticker": "LLY", "name": "Eli Lilly", "price": "$1.315,00 (18 Ara kapanış)", "chg": -0.75, "note": ""}, {"ticker": "WMT", "name": "Walmart", "price": "$121,78 (18 Ara kapanış)", "chg": 1.38, "note": ""}, {"ticker": "COST", "name": "Costco", "price": "$1.041,02 (18 Ara kapanış)", "chg": 2.09, "note": ""}, {"ticker": "XOM", "name": "Exxon Mobil", "price": "$154,31 (18 Ara kapanış)", "chg": 2.78, "note": "İran'ın Hürmüz'de tankerlere saldırdığı haberleri enerji hisselerini destekledi, ama WTI günü hafif düşüşle kapattı."}, {"ticker": "AMD", "name": "AMD", "price": "$512,84 (18 Ara kapanış)", "chg": 1.12, "note": ""}, {"ticker": "ORCL", "name": "Oracle", "price": "$120,46 (18 Ara kapanış)", "chg": 0.37, "note": ""}, {"ticker": "PLTR", "name": "Palantir", "price": "$204,26 (18 Ara kapanış)", "chg": 4.86, "note": ""}, {"ticker": "DIS", "name": "Disney", "price": "$129,12 (18 Ara kapanış)", "chg": 2.18, "note": ""}], "audio": [{"en": "Wall Street closed the week with a three-day rally, and quantum stocks soared on news from JPMorgan.", "tr": "Wall Street haftayı üç günlük ralliyle kapattı; kuantum hisseleri JPMorgan haberiyle uçtu"}, {"en": "Story one. Quantum stocks soared on JPMorgan's encryption timeline.", "tr": "Birinci haber. Kuantum hisseleri JPMorgan'ın şifreleme takvimiyle uçtu."}, {"en": "According to Reuters, JPMorgan CEO Jamie Dimon told other bank executives that the bank aims to prepare part of its systems for quantum-resistant encryption by July 1st, 2027.", "tr": "Reuters'ın haberine göre JPMorgan CEO'su Jamie Dimon, bankanın sistemlerinin bir kısmını 1 Temmuz 2027'ye kadar 'kuantuma dayanıklı şifrelemeye' hazırlamayı hedeflediğini diğer banka yöneticilerine anlattı."}, {"en": "Quantinuum rose 16.2 percent to 67 dollars and 70 cents, D-Wave gained 11.8 percent, Rigetti about 13 percent, and IonQ roughly 9 to 11 percent.", "tr": "Quantinuum %16,2 (67,70 $), D-Wave %11,8 (10,42 $), Rigetti ~%13, IonQ ~%9-11 yükseldi."}, {"en": "Story two. The S&P 500 recovered about 6 percent in three days and finished the week up 3.3 percent.", "tr": "İkinci haber. S&P 500 üç günde ~%6 toparlandı, haftayı +%3,3 ile kapattı."}, {"en": "On Friday, the S&P 500 rose 1.46 percent to 7,301, and the Nasdaq gained 1.92 percent to 24,888. All 11 sectors moved higher.", "tr": "Cuma S&P 500 %1,46 artışla 7.301,33'e, Nasdaq %1,92 artışla 24.888'e çıktı; 11 sektörün hepsi yükseldi."}, {"en": "Early in the week the index was about 12 percent below its record; now it is about 6.6 percent below. The VIX fear index fell 15 percent.", "tr": "Endeks, hafta başında rekorunun ~%12 altına inmişken artık ~%6,6 altında. Korku endeksi VIX %15 düştü."}, {"en": "Story three. Anthropic rose 12.8 percent, and its market value topped 2 trillion dollars.", "tr": "Üçüncü haber. Anthropic %12,8 yükseldi, piyasa değeri 2 trilyon $'ı aştı."}, {"en": "Anthropic closed at a record 155 dollars, passing Meta and Broadcom with a value of about 2.07 trillion dollars.", "tr": "Anthropic rekor kapanışla 155,07 $'a çıktı; ~2,07 trilyon $ değerle Meta ve Broadcom'u geçti."}, {"en": "It joins the Nasdaq 100 before Monday's open, along with GM, Hilton, Kimberly-Clark and Medline, while names such as CoreWeave and DexCom leave the index.", "tr": "Pazartesi açılıştan önce Nasdaq-100'e giriyor (GM, Hilton, Kimberly-Clark, Medline da giriyor; CoreWeave, DexCom gibi isimler çıkıyor)."}, {"en": "Story four. Micron fell 6 percent despite a record quarter, and Nike also dropped sharply after earnings.", "tr": "Dördüncü haber. Micron rekor çeyreğe rağmen %6 düştü; Nike de bilanço sonrası sert geriledi."}, {"en": "Micron's outlook for next quarter missed very high expectations, and the stock fell 6.2 percent. Sandisk slipped 4.4 percent.", "tr": "Micron'un gelecek çeyrek tahmini, çok yükselmiş beklentiyi karşılamadı ve hisse %6,2 düştü; Sandisk de %4,4 geriledi."}, {"en": "Nike earned 37 cents per share, below the expected 39 cents, and the stock fell 6.65 percent.", "tr": "Nike'ın hisse başı kârı (0,37 $) beklentinin (0,39 $) altında kaldı, hisse %6,65 düştü."}, {"en": "Story five. Japan raised rates to 1.5 percent, and markets see about an 84 percent chance of a US rate hike in January.", "tr": "Beşinci haber. Japonya faizi %1,5'e çıkardı; ABD'de Ocak'ta faiz artışı ihtimali ~%84."}, {"en": "The Bank of Japan lifted rates to a 31-year high and signaled more increases.", "tr": "Japonya Merkez Bankası faizi 31 yılın zirvesine çıkardı ve daha fazla artış sinyali verdi."}, {"en": "US futures price roughly an 84 percent chance of a hike at the January 27th Fed meeting. The 10-year Treasury yield is 4.98 percent, and Michigan consumer sentiment beat expectations at 56.4.", "tr": "ABD'de vadeli piyasalar 27 Ocak Fed toplantısında artış ihtimalini ~%84 fiyatlıyor; 10 yıllık tahvil faizi %4,98. Michigan tüketici güveni 56,4 ile beklentiyi aştı."}, {"en": "This is not investment advice.", "tr": "Yatırım tavsiyesi değildir."}]}</script>
 <script src="https://cdn.jsdelivr.net/npm/d3-array@3"></script>
 <script src="https://cdn.jsdelivr.net/npm/d3-geo@3"></script>
 <script src="https://cdn.jsdelivr.net/npm/topojson-client@3"></script>
@@ -641,52 +586,21 @@ details summary{cursor:pointer;color:var(--gold2)}
 
   /* ---------- data ---------- */
   var DATA = null;
-  var SNAP = null;
-  try { SNAP = JSON.parse($("snapshot").textContent); } catch(e){}
   function getJSON(path){ return fetch("/data/" + path + "?t=" + Math.floor(Date.now() / 300000)).then(function(r){ if (!r.ok) throw 0; return r.json(); }); }
 
   function render(d){
     DATA = d;
     renderPillars(d);
     $("news-asof").textContent = d.asOfLabel || "";
-    var idx = d.indices || [], mac = d.macro || [], news = d.news || [], big = d.bigcaps || [], cr = d.crypto || [];
-    // tape
-    var items = idx.map(function(x){ return [x.name, num(x.value, 2), x.chg]; })
-      .concat(mac.map(function(x){ return [x.name, x.value, x.chg]; }))
-      .concat(cr.map(function(x){ return [x.symbol || x.name, x.price != null ? "$" + num(x.price, x.price > 1000 ? 0 : 2) : "—", x.chg]; }))
-      .concat(big.map(function(x){ return [x.ticker, String(x.price || "").split(" ")[0] || "", x.chg]; }));
-    var t = items.map(function(i){ return '<span><i>' + esc(i[0]) + "</i>" + esc(i[1]) + (i[2] != null ? ' <span class="' + cls(i[2]) + '">' + pct(i[2]) + "</span>" : "") + "</span>"; }).join("");
+    var news = d.news || [], big = (d.bigcaps || []).filter(function(b){ return b.note; });
+    // TradingView şeridi gelene kadar başlıklar akar
+    var t = news.map(function(n){ return "<span>" + esc(n.title) + "</span>"; }).join("");
     $("tape").innerHTML = t + t;
-    // lead
-    var L = idx[0];
-    if (L){ $("lead-name").textContent = L.name; $("lead-chg").textContent = pct(L.chg); $("lead-chg").style.color = L.chg >= 0 ? "var(--up)" : "var(--down)"; $("lead-note").textContent = L.note || ""; countUp($("lead-val"), L.value); }
-    drawSpark(idx);
-    // rows
-    var rws = idx.slice(1).concat(mac), maxc = Math.max.apply(null, rws.map(function(r){ return Math.abs(r.chg || 0); }).concat([1]));
-    $("rows").innerHTML = rws.map(function(r){
-      var v = typeof r.value === "number" ? num(r.value, 2) : r.value;
-      var w = r.chg == null ? 0 : Math.max(4, Math.abs(r.chg) / maxc * 100);
-      return '<div class="r"><div><b>' + esc(r.name) + "</b><small>" + esc(r.note || "") + '</small></div><div class="bar"><i style="width:' + w + "%;background:" + (r.chg >= 0 ? "var(--up)" : "var(--down)") + '"></i></div><div class="v"><div>' + esc(v) + '</div><div class="' + cls(r.chg) + '">' + (r.chg == null ? "" : pct(r.chg)) + "</div></div></div>";
-    }).join("");
     // terminal
     $("term-n").textContent = news.length + " haber";
     termLines = news.map(function(n){ return [(n.impact === "up" ? "▲" : n.impact === "down" ? "▼" : "•") + " " + (n.sector || "gündem").toLowerCase(), n.title]; });
     termIdx = 0; termBuf = []; startTerm();
-    // extremes
-    var withChg = big.filter(function(b){ return b.chg != null; }).sort(function(a, b){ return b.chg - a.chg; });
-    if (withChg.length){
-      var hi = withChg[0], lo = withChg[withChg.length - 1], mx = Math.max(Math.abs(hi.chg), Math.abs(lo.chg), 1);
-      $("ext-big").innerHTML = '<span class="up">' + pct(hi.chg, 1) + "</span>";
-      $("ext-sub").textContent = hi.name + " en çok yükselen · " + lo.name + " en çok düşen";
-      $("vs").innerHTML = [hi, lo].map(function(b){ var hgt = Math.max(8, Math.abs(b.chg) / mx * 100); return '<div class="col"><b class="' + cls(b.chg) + '">' + pct(b.chg, 1) + '</b><i style="height:' + hgt + "%;background:" + (b.chg >= 0 ? "var(--gold)" : "#4A6A9A") + '"></i><span>' + esc(b.ticker) + "</span></div>"; }).join("");
-    }
     renderCrypto();
-    // heat grid
-    $("heat").innerHTML = big.slice(0, 20).map(function(b){
-      var c = b.chg, a = c == null ? 0 : Math.min(1, Math.abs(c) / 5);
-      var bg = c == null ? "#1A2333" : c >= 0 ? "rgba(61,214,140," + (0.25 + a * 0.75) + ")" : "rgba(255,107,107," + (0.25 + a * 0.75) + ")";
-      return '<div style="background:' + bg + ';color:' + (a > 0.45 ? "#06110B" : "#D9E0EA") + '" title="' + esc(b.name + " " + pct(c)) + '"><b>' + esc(b.ticker) + "</b>" + (c == null ? "—" : pct(c, 1)) + "</div>";
-    }).join("");
     // calendar
     var cl = []; (d.calendar || []).forEach(function(c){ (c.items || []).forEach(function(it){ cl.push([c.day, it]); }); });
     $("cal").innerHTML = cl.slice(0, 9).map(function(c){ return "<div><i>" + esc(shortDay(c[0])) + "</i><span>" + esc(c[1]) + "</span></div>"; }).join("") || '<div><i>—</i><span>Takvim yok</span></div>';
@@ -696,14 +610,13 @@ details summary{cursor:pointer;color:var(--gold2)}
       return '<button class="chip" type="button" data-f="' + esc(s) + '" aria-pressed="' + (s === "Tümü") + '">' + esc(s) + " · " + c + "</button>"; }).join("");
     filter = "Tümü"; renderNews();
     // companies
+    $("sirketler").hidden = !big.length;
     $("co-asof").textContent = d.asOfLabel || "";
-    $("co").innerHTML = big.map(function(b){ return '<tr><td class="m" style="color:var(--white)">' + esc(b.ticker) + "</td><td>" + esc(b.name) + '</td><td class="m">' + esc(b.price || "—") + '</td><td class="m ' + cls(b.chg) + '">' + pct(b.chg) + "</td><td>" + esc(b.note || "") + "</td></tr>"; }).join("");
+    $("co").innerHTML = big.map(function(b){ return '<tr><td class="m" style="color:var(--white)">' + esc(b.ticker) + "</td><td>" + esc(b.name) + "</td><td>" + esc(b.note) + "</td></tr>"; }).join("");
     // sources
     $("src").innerHTML = (d.sources || []).map(function(s){ return '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener nofollow">' + esc(s.title) + "</a></li>"; }).join("");
     loadAudio(d);
-    if (tvOK === false) renderOwn();
     minuteTick();
-    setOrbit(d);
   }
   var PILLARS = [["Wall Street", "#E0A93F"], ["Silikon Vadisi", "#7FA7D9"], ["Ekonomi", "#3DD68C"]];
   var TECH = /yapay|çip|cip|kuantum|uzay|yazılım|teknoloji|yarı iletken|robot|siber|bulut/i, ECON = /makro|ekonomi|fed|enflasyon|enerji|emtia|faiz|istihdam|dolar|tahvil|petrol/i;
@@ -723,12 +636,11 @@ details summary{cursor:pointer;color:var(--gold2)}
   function money(x){ if (x == null) return "—"; if (x >= 1e12) return "$" + num(x / 1e12, 2) + " trilyon"; if (x >= 1e9) return "$" + num(x / 1e9, 1) + " milyar"; return "$" + num(x / 1e6, 0) + " milyon"; }
   function price(x){ return x == null ? "—" : num(x, x >= 1000 ? 0 : x >= 1 ? 2 : 4); }
   function renderCrypto(){
-    var list = (CRYPTO && CRYPTO.coins) || [], rp = (DATA && DATA.crypto) || [];
-    var b = list.filter(function(c){ return /^btc$/i.test(c.symbol); })[0], rb = rp.filter(function(c){ return /btc/i.test(c.symbol || c.name); })[0];
-    var bp = b ? b.price : rb && rb.price, bc = b ? b.chg : rb && rb.chg;
+    var list = (CRYPTO && CRYPTO.coins) || [];
+    var b = list.filter(function(c){ return /^btc$/i.test(c.symbol); })[0];
+    var bp = b && b.price, bc = b && b.chg;
     $("btc").innerHTML = '<div style="font:300 44px/1 var(--sans);color:var(--white)">$' + price(bp) + "</div>" + (bc != null ? '<div class="mono ' + cls(bc) + '" style="font-size:13px;margin-top:6px">' + pct(bc) + " · 24 saat</div>" : "") +
       (b && b.mcap ? '<div class="mono" style="font-size:11px;color:var(--dim);margin-top:8px">Piyasa değeri ' + esc(money(b.mcap)) + "</div>" : "");
-    $("btc-note").textContent = rb && rb.note ? "Gündem: " + rb.note : "";
     $("kr-asof").innerHTML = CRYPTO ? '<a href="https://www.coingecko.com/" target="_blank" rel="noopener" style="font-size:13.5px;color:var(--text)">Powered by CoinGecko</a>' : "";
     $("top10").innerHTML = list.slice(0, 10).map(function(c, i){
       return '<tr><td class="m r">' + (i + 1) + '</td><td class="n"><b>' + esc(c.name) + "</b><span>" + esc(String(c.symbol).toUpperCase()) + '</span></td><td class="m">' + price(c.price) + '</td><td class="m ' + cls(c.chg) + '">' + (c.chg == null ? "—" : pct(c.chg)) + '</td><td class="m" style="color:var(--dim)">' + esc(money(c.mcap)) + "</td></tr>";
@@ -744,6 +656,7 @@ details summary{cursor:pointer;color:var(--gold2)}
   function shortDay(s){ var m = String(s).match(/\d{1,2}\s*\S{3}/); return m ? m[0].replace(/\s+/, " ") : String(s).split(" ")[0]; }
 
   var filter = "Tümü";
+  function srcLink(n){ return /^https:\/\//.test(n.url || "") ? '<p class="src-l"><a href="' + esc(n.url) + '" target="_blank" rel="noopener nofollow">Kaynak: ' + esc(n.source || "haberi aç") + "</a></p>" : ""; }
   function renderNews(){
     var news = (DATA && DATA.news) || [];
     $("news").innerHTML = news.map(function(n, i){
@@ -751,25 +664,10 @@ details summary{cursor:pointer;color:var(--gold2)}
       var pl = pillarOf(n), pc = PILLARS.filter(function(p){ return p[0] === pl; })[0];
       var tg = '<span class="tag" style="color:' + pc[1] + ';background:rgba(255,255,255,.05)">' + esc(pl) + "</span>" + (n.impact === "up" ? '<span class="tag u">olumlu</span>' : n.impact === "down" ? '<span class="tag d">olumsuz</span>' : '<span class="tag">nötr</span>') + (n.sector ? '<span class="tag">' + esc(n.sector) + "</span>" : "");
       (n.tickers || []).slice(0, 5).forEach(function(t){ tg += '<span class="tag t">' + esc(t) + "</span>"; });
-      return '<article class="panel story" data-hot><span class="n">' + String(i + 1).padStart(2, "0") + '</span><div class="tg">' + tg + "</div><h3>" + esc(n.title) + "</h3><p>" + esc(n.summary) + "</p></article>";
+      return '<article class="panel story" data-hot><span class="n">' + String(i + 1).padStart(2, "0") + '</span><div class="tg">' + tg + "</div><h3>" + esc(n.title) + "</h3><p>" + esc(n.summary) + "</p>" + srcLink(n) + "</article>";
     }).join("") || '<p style="color:var(--dim)">Bu konuda haber yok.</p>';
   }
   $("filt").addEventListener("click", function(e){ var b = e.target.closest("[data-f]"); if (!b) return; filter = b.dataset.f; Array.prototype.forEach.call(this.children, function(x){ x.setAttribute("aria-pressed", x.dataset.f === filter); }); renderNews(); });
-
-  function countUp(el, target){
-    if (RM){ el.textContent = num(target, 2); return; }
-    var t0 = performance.now(), D = 1400;
-    (function f(t){ var p = Math.min(1, (t - t0) / D), e = 1 - Math.pow(1 - p, 3); el.textContent = num(target * e, 2); if (p < 1) requestAnimationFrame(f); })(t0);
-  }
-  function drawSpark(idx){
-    // change of each index, drawn as a smooth bar profile (no invented time series)
-    var s = $("spark"), vals = idx.map(function(x){ return x.chg || 0; });
-    if (!vals.length){ s.innerHTML = ""; return; }
-    var mx = Math.max.apply(null, vals.map(Math.abs).concat([0.5])), W = 300, H = 84, mid = 52, bw = W / vals.length;
-    var out = '<line x1="0" y1="' + mid + '" x2="300" y2="' + mid + '" stroke="#243048"/>';
-    vals.forEach(function(v, i){ var hh = Math.abs(v) / mx * 40, y = v >= 0 ? mid - hh : mid; out += '<rect x="' + (i * bw + bw * 0.25) + '" y="' + y + '" width="' + (bw * 0.5) + '" height="' + Math.max(1, hh) + '" rx="2" fill="' + (v >= 0 ? "#3DD68C" : "#FF6B6B") + '" opacity=".8"/><text x="' + (i * bw + bw / 2) + '" y="' + (H - 2) + '" text-anchor="middle" fill="#5C6880" font-size="9" font-family="JetBrains Mono,monospace">' + esc(String(idx[i].name).split(" ")[0]) + "</text>"; });
-    s.innerHTML = out;
-  }
 
   /* ---------- terminal ---------- */
   var termLines = [], termIdx = 0, termBuf = [], termTimer = null;
@@ -822,13 +720,6 @@ details summary{cursor:pointer;color:var(--gold2)}
     {k:"tyo", n:"Tokyo", lon:139.7, lat:35.7, side:1, tz:"Asia/Tokyo", h:"09:00–15:30", x:"Tokyo Borsası", q:[["FOREXCOM:JP225","Japonya 225"],["AMEX:EWJ","Japonya hisse fonu (ABD'de işlem görür)"]]},
     {k:"syd", n:"Sidney", lon:151.2, lat:-33.87, side:-1, tz:"Australia/Sydney", h:"10:00–16:00", x:"Avustralya Borsası", q:[["OANDA:AU200AUD","Avustralya 200"],["AMEX:EWA","Avustralya hisse fonu (ABD'de işlem görür)"]]}
   ];
-  var orbit = [];
-  function setOrbit(d){
-    var idx = d.indices || [], cr = d.crypto || [], mac = d.macro || [];
-    orbit = idx.slice(0, 3).map(function(x){ return x.name + " " + pct(x.chg, 1); })
-      .concat(cr.slice(0, 1).map(function(x){ return "Bitcoin " + pct(x.chg, 1); }))
-      .concat(mac.filter(function(x){ return x.chg != null; }).slice(0, 2).map(function(x){ return x.name.split(" ")[0] + " " + pct(x.chg, 1); }));
-  }
   function size(){ var r = cv.getBoundingClientRect(); DPR = Math.min(2, window.devicePixelRatio || 1); W = r.width; H = r.height; cv.width = W * DPR; cv.height = H * DPR; }
   window.addEventListener("resize", function(){ size(); kick(); });
   var stars = []; for (var si = 0; si < 220; si++) stars.push([Math.random(), Math.random(), Math.random() * 1.1 + 0.2, Math.random()]);
@@ -877,8 +768,6 @@ details summary{cursor:pointer;color:var(--gold2)}
       ctx.strokeStyle = back ? "rgba(140,152,172,.18)" : "rgba(200,210,225,.45)"; ctx.lineWidth = 1; ctx.stroke();
     }
     drawOrbit(true);
-    var sats = orbit.map(function(txt, i){ var a = (el * 0.12 + i / Math.max(1, orbit.length) * Math.PI * 2) % (Math.PI * 2); return [a, txt, i]; });
-    sats.forEach(function(s){ if (s[0] > Math.PI){ var p = orbitPt(s[0]); ctx.fillStyle = "rgba(140,152,172,.5)"; ctx.beginPath(); ctx.arc(p[0], p[1], 3, 0, 7); ctx.fill(); } });
     // atmosphere
     var g = ctx.createRadialGradient(cx, cy, R * 0.9, cx, cy, R * 1.25); g.addColorStop(0, "rgba(90,150,230,.35)"); g.addColorStop(1, "rgba(90,150,230,0)");
     ctx.fillStyle = g; ctx.beginPath(); ctx.arc(cx, cy, R * 1.25, 0, 7); ctx.fill();
@@ -928,9 +817,8 @@ details summary{cursor:pointer;color:var(--gold2)}
       } else { ctx.fillStyle = "rgba(217,224,234,.8)"; ctx.fillText(txt, bx, ly + 3.5); }
     });
     hits = vis;
-    // orbit front half + labels
+    // orbit front half
     drawOrbit(false);
-    sats.forEach(function(s){ if (s[0] <= Math.PI){ var p = orbitPt(s[0]); ctx.fillStyle = "#F4F1EA"; ctx.beginPath(); ctx.arc(p[0], p[1], 3.5, 0, 7); ctx.fill(); ctx.strokeStyle = "rgba(244,241,234,.5)"; ctx.beginPath(); ctx.arc(p[0], p[1], 7, 0, 7); ctx.stroke(); ctx.font = "11px JetBrains Mono, monospace"; var sw = ctx.measureText(s[1]).width + 14; var sx = Math.max(8, Math.min(VW - sw - 8, p[0] + 10)); if (p[0] < VW && free([sx, p[1] - 8, sx + sw, p[1] + 12])) pill(sx, p[1] + 2, s[1], false); } });
     if (!RM || target) kick();
   }
   function startGlobe(){
@@ -1031,7 +919,7 @@ details summary{cursor:pointer;color:var(--gold2)}
   }
   function newsHTML(p){
     var l = ((DATA && DATA.news) || []).filter(function(n){ return pillarOf(n) === p; });
-    return l.map(function(n){ return '<div class="cp-n"><b>' + esc(n.title) + "</b><p>" + esc(n.summary || "") + "</p></div>"; }).join("") || '<div class="cp-m">Bugün bu başlıkta öne çıkan haber yok.</div>';
+    return l.map(function(n){ return '<div class="cp-n"><b>' + esc(n.title) + "</b><p>" + esc(n.summary || "") + "</p>" + srcLink(n) + "</div>"; }).join("") || '<div class="cp-m">Bugün bu başlıkta öne çıkan haber yok.</div>';
   }
   var TVC = '<a href="https://tr.tradingview.com/" target="_blank" rel="noopener nofollow">Piyasa verisi: TradingView</a>';
   function drawCity(){
@@ -1074,45 +962,19 @@ details summary{cursor:pointer;color:var(--gold2)}
     el.firstChild.appendChild(s);
     setTimeout(function(){ if (tvOK !== false && !el.querySelector("iframe")) tvFail(); else if (el.querySelector("iframe")) tvOK = true; }, 7000);
   }
-  var SECTOR = {TSLA:"Otomotiv", SPCX:"Uzay", MSFT:"Yazılım", AAPL:"Teknoloji donanımı", NVDA:"Yarı iletken", AMD:"Yarı iletken", AVGO:"Yarı iletken", AMZN:"Tüketici ve e-ticaret", GOOGL:"İletişim ve medya", META:"İletişim ve medya", NFLX:"İletişim ve medya", DIS:"İletişim ve medya", "BRK.B":"Finans", V:"Finans", JPM:"Finans", LLY:"Sağlık", WMT:"Perakende", COST:"Perakende", XOM:"Enerji", ORCL:"Yazılım", PLTR:"Yazılım"};
-  var ownView = "hisse";
   function tvFail(){
     if (tvOK === true) return;
     tvOK = false;
-    $("heat-tabs").innerHTML = '<button class="chip" type="button" data-o="hisse" aria-pressed="' + (ownView === "hisse") + '">Dev şirketler</button><button class="chip" type="button" data-o="kripto" aria-pressed="' + (ownView === "kripto") + '">Kripto</button>';
-    renderOwn();
-  }
-  function heatColor(c){
-    if (c == null) return "#1A2333";
-    var a = Math.min(1, Math.abs(c) / 3);
-    var from = [26, 35, 51], to = c >= 0 ? [32, 168, 102] : [179, 38, 58];
-    return "rgb(" + from.map(function(f, i){ return Math.round(f + (to[i] - f) * (0.25 + 0.75 * a)); }).join(",") + ")";
-  }
-  function renderOwn(){
-    var d = DATA || {}, groups = {}, order = [];
-    var items = ownView === "kripto"
-      ? (d.crypto || []).map(function(c){ return {t:c.symbol || c.name, n:c.name, c:c.chg, s:"Kripto · 24 saat"}; })
-      : (d.bigcaps || []).map(function(b){ return {t:b.ticker, n:b.name, c:b.chg, s:SECTOR[b.ticker] || "Diğer"}; });
-    items.forEach(function(it){ if (!groups[it.s]){ groups[it.s] = []; order.push(it.s); } groups[it.s].push(it); });
-    order.sort(function(a, b){ return groups[b].length - groups[a].length; });
-    var map = order.map(function(g){
-      return '<div class="own-sec" style="flex:' + groups[g].length + ' 1 ' + (groups[g].length * 80) + 'px"><span>' + esc(g) + '</span><div class="own-tiles">' +
-        groups[g].map(function(it){ return '<div style="background:' + heatColor(it.c) + '" title="' + esc(it.n + " " + pct(it.c)) + '"><b>' + esc(it.t) + "</b>" + (it.c == null ? "—" : pct(it.c, 1)) + "<small>" + esc(it.n) + "</small></div>"; }).join("") + "</div></div>";
-    }).join("");
-    $("w-heat").parentNode.classList.add("tv-own");
-    $("w-heat").innerHTML = '<div class="own"><div class="own-note"><span>' + (ownView === "kripto" ? "Kripto paralar · 24 saatlik değişim" : "20 dev ABD şirketi · sektöre göre · son kapanış değişimi") + " · " + esc(d.asOfLabel || "") + '</span><span class="own-scale">−%3 <i></i> +%3</span></div><div class="own-map">' + (map || '<span style="color:var(--dim)">Veri yok.</span>') + '</div><div class="own-note"><span>Kutular eşit boyutta; renk günlük değişimi gösterir. Canlı TradingView haritası sitede otomatik açılır.</span></div></div>';
+    renderHeat();
   }
   var heatKey = "SPX500";
   function renderHeat(){
-    if (tvOK === false){ renderOwn(); return; }
-    $("w-heat").parentNode.classList.remove("tv-own");
+    if (tvOK === false){ $("w-heat").innerHTML = '<div class="cp-m">Isı haritası TradingView\'den yüklenemedi. Reklam engelleyici kullanıyorsan bu site için kapatıp yeniden dene.</div>'; return; }
     if (heatKey === "CRYPTO") tv($("w-heat"), "crypto-coins-heatmap", {dataSource:"Crypto", blockSize:"market_cap_calc", blockColor:"24h_close_change|5", locale:"tr", symbolUrl:"", colorTheme:"dark", hasTopBar:false, isDataSetEnabled:false, isZoomEnabled:true, hasSymbolTooltip:true, isMonoSize:false, isTransparent:true, width:"100%", height:"100%"});
     else tv($("w-heat"), "stock-heatmap", {exchanges:[], dataSource:heatKey, grouping:"sector", blockSize:"market_cap_basic", blockColor:"change", locale:"tr", symbolUrl:"", colorTheme:"dark", hasTopBar:false, isDataSetEnabled:false, isZoomEnabled:true, hasSymbolTooltip:true, isMonoSize:false, isTransparent:true, width:"100%", height:"100%"});
     Array.prototype.forEach.call($("heat-tabs").children, function(b){ b.setAttribute("aria-pressed", b.dataset.h === heatKey); });
   }
   $("heat-tabs").addEventListener("click", function(e){
-    var o = e.target.closest("[data-o]");
-    if (o){ ownView = o.dataset.o; Array.prototype.forEach.call(this.children, function(x){ x.setAttribute("aria-pressed", x.dataset.o === ownView); }); renderOwn(); return; }
     var b = e.target.closest("[data-h]"); if (!b) return; heatKey = b.dataset.h; renderHeat();
   });
   if ("IntersectionObserver" in window){ var hio = new IntersectionObserver(function(es){ if (es[0].isIntersecting){ renderHeat(); hio.disconnect(); } }, {rootMargin:"400px"}); hio.observe($("w-heat")); } else renderHeat();
@@ -1252,8 +1114,9 @@ details summary{cursor:pointer;color:var(--gold2)}
   /* ---------- boot ---------- */
   setInterval(clock, 100); clock();
   setInterval(minuteTick, 15000);
-  if (SNAP) render(SNAP);
-  getJSON("latest.json").then(function(d){ if (d && d.date && (!SNAP || d.date > SNAP.date)) render(d); }).catch(function(){});
+  function loadData(){ return getJSON("latest.json").then(function(d){ if (d && d.date && (!DATA || d.date !== DATA.date || d.asOfLabel !== DATA.asOfLabel)) render(d); }); }
+  loadData().catch(function(){ $("news").innerHTML = '<p style="color:var(--dim)">Haberler şu an yüklenemedi. Sayfayı yenileyip yeniden dene.</p>'; $("pillars").innerHTML = ""; });
+  setInterval(function(){ if (!document.hidden) loadData().catch(function(){}); }, 900000);
   startGlobe();
   renderCrypto(); liveCrypto(); setInterval(function(){ if (!document.hidden) liveCrypto(); }, 120000);
   gxRun();
