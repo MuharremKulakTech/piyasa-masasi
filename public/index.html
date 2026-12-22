@@ -814,7 +814,7 @@ details summary{cursor:pointer;color:var(--gold2)}
   // ad, boylam, enlem, tür (1: ana şehir), etiket yönü, panel anahtarı
   var cities = [
     {k:"ny", n:"New York · NYSE, Nasdaq", lon:-74.0, lat:40.7, main:1, side:1, tz:"America/New_York", h:"09:30–16:00", t:"New York borsası", x:"NYSE ve Nasdaq"},
-    {k:"tr", n:"İstanbul · BIST", lon:28.98, lat:41.0, main:1, side:1, tz:"Europe/Istanbul", t:"İstanbul: döviz ve altın", x:"1 birimin TL karşılığı"},
+    {k:"tr", n:"İstanbul · Döviz ve altın", lon:28.98, lat:41.0, main:1, side:1, tz:"Europe/Istanbul", t:"İstanbul: döviz ve altın", x:"1 birimin TL karşılığı"},
     {k:"sv", n:"San Francisco · Silikon Vadisi", lon:-122.4, lat:37.8, main:1, side:-1, tz:"America/Los_Angeles", h:"06:30–13:00", t:"Silikon Vadisi", x:"Merkezi bölgede olan teknoloji şirketleri"},
     {k:"was", n:"Washington", lon:-77.0, lat:38.9, side:-1, tz:"America/New_York", t:"Washington", x:"Fed ve ABD ekonomisi"},
     {k:"^VIX", n:"Chicago", lon:-87.6, lat:41.9, side:-1, tz:"America/Chicago", h:"08:30–15:00", x:"Cboe · opsiyon ve vadeli işlemler"},
@@ -926,7 +926,7 @@ details summary{cursor:pointer;color:var(--gold2)}
     function free(b){ return !placed.some(function(q){ return b[0] < q[2] && b[2] > q[0] && b[1] < q[3] && b[3] > q[1]; }); }
     // ana şehirler ve seçili şehir önce yerleşir; küçük adlar yalnızca boş yere yazılır
     vis.slice().sort(function(a, b){ return (b.on - a.on) || ((b.c.main || 0) - (a.c.main || 0)); }).forEach(function(v){
-      var c = v.c, big = c.main || v.on, txt = mob && c.main ? c.n.split(" · ")[c.k === "tr" ? 1 : 0] : c.n;
+      var c = v.c, big = c.main || v.on, txt = mob && c.main ? c.n.split(" · ")[0] : c.n;
       ctx.font = (big ? "11px" : "10px") + " JetBrains Mono, monospace";
       var tw = ctx.measureText(txt).width + (big ? 14 : 0), off = big ? (mob ? 12 : 22) : 8, ly = v.y - (big ? (mob ? 18 : 26) : 0);
       var bx = c.side > 0 ? v.x + off : v.x - off - tw; bx = Math.max(8, Math.min(VW - tw - 8, bx));
