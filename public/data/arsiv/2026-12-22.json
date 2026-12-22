@@ -1,0 +1,274 @@
+{
+ "date": "2026-12-22",
+ "asOfLabel": "22 Ara 2026 Salı · 08:23 (ABD Doğu)",
+ "headline": "Kongre çip ihracatını sıkılaştıran yasayı onayladı, çip hisseleri açılış öncesi geriliyor",
+ "summary": "ABD borsaları pazartesi dördüncü günü de yükselişle kapattı. Bu sabah hava daha temkinli: yapay zekâ çiplerinin Çin'e satışını zorlaştıran yasa Başkan Trump'ın imzasına gitti ve çip hisseleri açılış öncesinde düşüyor. 10 yıllık tahvil faizi yeniden %5'in üzerinde, petrol ise Hürmüz Boğazı'ndaki saldırılarla yükseliyor. Gözler bugünkü tüketici güveninde ve yarınki PCE enflasyonunda.",
+ "news": [
+  {
+   "title": "Çip ihracatı yasası Kongre'den geçti, sıra Trump'ın imzasında",
+   "summary": "Temsilciler Meclisi, gelişmiş yapay zekâ çiplerinin Çin'e satışını sıkılaştıran paketi 331'e 0 oyla kabul etti; Senato da pazar günü oybirliğiyle onaylamıştı. Paket, Ticaret Bakanlığı'nın verdiği ihracat izinlerinde Kongre'nin denetimini artırıyor. Yürürlüğe girmesi için Başkan Trump'ın imzası bekleniyor.",
+   "impact": "down",
+   "sector": "Çip",
+   "tickers": [
+    "NVDA",
+    "AMD"
+   ],
+   "source": "Axios",
+   "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+  },
+  {
+   "title": "Nvidia ve ASML yasa haberiyle geriledi",
+   "summary": "Nvidia hissesi salı sabahı açılış öncesi işlemlerde yaklaşık %5 düştü, çip üretim makineleri yapan Hollandalı ASML de Avrupa'da %3 civarında değer kaybetti. Yeni kurallar yalnız çipleri değil, onları üreten makineleri de kapsıyor. Satış baskısı ABD, Avrupa ve Asya'daki çip hisselerine yayıldı.",
+   "impact": "down",
+   "sector": "Çip",
+   "tickers": [
+    "NVDA",
+    "ASML"
+   ],
+   "source": "Quartz",
+   "url": "https://qz.com/nvidia-asml-stock-congress-chip-export-controls-122226"
+  },
+  {
+   "title": "Wall Street dördüncü günü de artıda kapattı",
+   "summary": "S&P 500 pazartesi yaklaşık %0,7, Nasdaq ise %0,5 yükseldi. Yükselişi Alphabet, Meta ve Microsoft gibi büyük teknoloji şirketleri taşıdı; çip endeksi ise hafif geriledi. Son günlerdeki toparlanmaya rağmen S&P 500 aralık ayını hâlâ ekside geçiriyor.",
+   "impact": "up",
+   "sector": "Borsa",
+   "tickers": [
+    "GOOGL",
+    "META",
+    "MSFT"
+   ],
+   "source": "Reuters (MarketScreener)",
+   "url": "https://www.marketscreener.com/news/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-ce7850d3dd88f223"
+  },
+  {
+   "title": "10 yıllık tahvil faizi yeniden %5'in üstünde",
+   "summary": "ABD'nin 10 yıllık tahvil faizi pazartesi %5,02'ye çıkarak 8 Aralık'tan beri ilk kez %5 seviyesine ulaştı. Bu faiz, konut kredilerinden şirket borçlarına kadar pek çok borçlanma maliyetini etkiler. Yükselmesi, hisse senetleri üzerinde de baskı oluşturabilir.",
+   "impact": "down",
+   "sector": "Makro",
+   "tickers": [],
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-fourth-gain-10-year-back-above-5-percent-december-21-2026"
+  },
+  {
+   "title": "Haftanın asıl verisi yarın: PCE enflasyonu",
+   "summary": "Fed'in yakından izlediği PCE enflasyonunun kasım verisi çarşamba açıklanacak. Econoday'e göre beklenti, yıllık enflasyonun %3,7, gıda ve enerjiyi dışarıda bırakan çekirdek enflasyonun %3,4 olması. Çekirdek oran ekimde %3,3'tü. Bugün de 10:00'da aralık ayı tüketici güveni geliyor.",
+   "impact": "neutral",
+   "sector": "Makro",
+   "tickers": [],
+   "source": "Invezz",
+   "url": "https://invezz.com/news/2026/12/22/nasdaq-100-futures-plunge-290-points-5-things-to-know-before-wall-street-opens/"
+  },
+  {
+   "title": "Hürmüz'deki saldırılar petrolü yukarı itti",
+   "summary": "Brent petrol salı sabahı yaklaşık %1,8 artarak 92 dolar civarına çıktı. Pazartesi bir tanker ile bir yük gemisi vurulup alev aldı; İran, iki tankerin daha mayına çarptığını öne sürdü ancak bu iddia doğrulanmadı. Suudi Arabistan'ın artan ihracatı ise arz endişesini bir ölçüde dengeliyor.",
+   "impact": "neutral",
+   "sector": "Enerji",
+   "tickers": [],
+   "source": "The Company Chronicle",
+   "url": "https://thecompanychronicle.com/story/oil-prices-rise-hormuz-tanker-risk-diesel-december-22-2026"
+  },
+  {
+   "title": "Amazon'un Pennsylvania'da küçük nükleer reaktör planı gündemde",
+   "summary": "Bloomberg'in gördüğü bir belgeye göre Amazon, Vistra'nın Beaver Valley santralinde toplam 960 megavata varan küçük reaktörlere destek vermeyi planlıyor. Reaktörlerin X-Energy tasarımı olması öngörülüyor. Şirketler yorum yapmadı, yani plan henüz resmen duyurulmadı.",
+   "impact": "up",
+   "sector": "Enerji",
+   "tickers": [
+    "AMZN",
+    "VST",
+    "XE"
+   ],
+   "source": "Bloomberg (Energy Connects)",
+   "url": "https://www.energyconnects.com/news/utilities/2026/december/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania/"
+  },
+  {
+   "title": "SpaceX, Starship'in iki parçasını da geri almayı deniyor",
+   "summary": "Starship pazartesi 16. test uçuşuna çıktı; dev itici roket fırlatma kulesinin kollarıyla yakalandı, üst kademe ise yörüngeye girip 24 Starlink uydusu bıraktı. Üst kademenin bugün öğleden sonra dönmesi planlanıyor. Başarılırsa bir yörünge roketinin iki parçası da ilk kez aynı uçuşta geri kazanılmış olacak.",
+   "impact": "neutral",
+   "sector": "Uzay",
+   "tickers": [
+    "SPCX"
+   ],
+   "source": "Teslarati",
+   "url": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/"
+  },
+  {
+   "title": "Capital One, Cars.com'u 993 milyon dolara alıyor",
+   "summary": "Banka ve kredi kartı şirketi Capital One, araç alım satım sitesi Cars.com'u hisse başına 17 dolar nakit ödeyerek satın almak üzere anlaştı. Cars.com yönetim kurulu anlaşmayı oybirliğiyle onayladı. İşlemin, resmî izinler ve hissedar katılımı sağlanırsa 2027'nin ilk çeyreğinde tamamlanması bekleniyor.",
+   "impact": "up",
+   "sector": "Finans",
+   "tickers": [
+    "COF",
+    "CARS"
+   ],
+   "source": "SEC (şirket duyurusu)",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm"
+  }
+ ],
+ "bigcaps": [
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "note": "Çip ihracatı yasasının Kongre'den geçmesi üzerine açılış öncesinde yaklaşık %5 geriledi."
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "note": "Pazartesi %2,7 yükseldi. Yeni yapay zekâ modeli Gemini Helium'a gelen olumlu tepkiler hisseyi destekledi."
+  },
+  {
+   "ticker": "AMZN",
+   "name": "Amazon",
+   "note": "Vistra'nın Pennsylvania'daki santralinde küçük nükleer reaktörlere destek planı basına yansıdı; şirket yorum yapmadı."
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "note": "Pazartesi %2'den fazla yükseldi, ancak salı sabahı çip hisselerindeki genel düşüşe katıldı."
+  },
+  {
+   "ticker": "GM",
+   "name": "General Motors",
+   "note": "Nasdaq-100 endeksindeki ilk gününde yaklaşık %7 yükseldi."
+  },
+  {
+   "ticker": "ANT",
+   "name": "Anthropic",
+   "note": "Nasdaq-100 endeksindeki ilk gününü yaklaşık %4 düşüşle kapattı."
+  }
+ ],
+ "calendar": [
+  {
+   "day": "Salı 22 Ara",
+   "items": [
+    "Açılış öncesi: Paychex bilançosu",
+    "10:00: Tüketici güveni (Aralık) · Richmond Fed endeksi",
+    "13:00: 20 yıllık tahvil ihalesi",
+    "Kapanış sonrası: KB Home bilançosu"
+   ]
+  },
+  {
+   "day": "Çarşamba 23 Ara",
+   "items": [
+    "08:30: PCE enflasyonu (Kasım) · 3. çeyrek büyümesi (son tahmin) · dayanıklı mal siparişleri",
+    "10:00: Yeni konut satışları (Kasım)",
+    "10:30: Haftalık petrol stokları"
+   ]
+  },
+  {
+   "day": "Perşembe 24 Ara",
+   "items": [
+    "08:30: Haftalık işsizlik başvuruları",
+    "13:00: Borsalar erken kapanıyor"
+   ]
+  },
+  {
+   "day": "Cuma 25 Ara",
+   "items": [
+    "Noel: ABD borsaları kapalı"
+   ]
+  },
+  {
+   "day": "Çarşamba 27 Oca",
+   "items": [
+    "Fed faiz kararı"
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "en": "Good morning. Here is the U.S. market news for Tuesday, December twenty-second.",
+   "tr": "Günaydın. 22 Aralık Salı gününün ABD piyasa haberleri."
+  },
+  {
+   "en": "Congress has approved a bill that tightens chip exports, and chip stocks are falling before the opening bell.",
+   "tr": "Kongre çip ihracatını sıkılaştıran yasayı onayladı ve çip hisseleri açılış öncesinde düşüyor."
+  },
+  {
+   "en": "The House passed it with three hundred thirty-one votes in favor and none against. The Senate had already approved it unanimously.",
+   "tr": "Temsilciler Meclisi yasayı 331'e 0 oyla kabul etti. Senato daha önce oybirliğiyle onaylamıştı."
+  },
+  {
+   "en": "The bill makes it harder to sell advanced AI chips to China. It now awaits President Trump's signature.",
+   "tr": "Yasa, gelişmiş yapay zekâ çiplerinin Çin'e satışını zorlaştırıyor. Şimdi Başkan Trump'ın imzası bekleniyor."
+  },
+  {
+   "en": "Nvidia fell about five percent in early trading, and the Dutch chip equipment maker ASML lost about three percent.",
+   "tr": "Nvidia erken işlemlerde yaklaşık %5, Hollandalı çip makinesi üreticisi ASML ise yaklaşık %3 düştü."
+  },
+  {
+   "en": "On Monday, Wall Street closed higher for a fourth straight day. The S&P 500 gained about zero point seven percent.",
+   "tr": "Wall Street pazartesi art arda dördüncü günü de yükselişle kapattı. S&P 500 yaklaşık %0,7 arttı."
+  },
+  {
+   "en": "Alphabet, Meta and Microsoft led the gains.",
+   "tr": "Yükselişe Alphabet, Meta ve Microsoft öncülük etti."
+  },
+  {
+   "en": "The ten-year Treasury yield is back above five percent. That can make borrowing more expensive.",
+   "tr": "10 yıllık tahvil faizi yeniden %5'in üzerinde. Bu, borçlanmayı pahalılaştırabilir."
+  },
+  {
+   "en": "The key report of the week arrives tomorrow: PCE inflation, a measure the Federal Reserve watches closely.",
+   "tr": "Haftanın en önemli verisi yarın geliyor: Fed'in yakından izlediği PCE enflasyonu."
+  },
+  {
+   "en": "Today at ten a.m. Eastern, we will see consumer confidence for December.",
+   "tr": "Bugün ABD Doğu saatiyle 10:00'da aralık ayı tüketici güveni açıklanacak."
+  },
+  {
+   "en": "This is news, not investment advice. Have a good day.",
+   "tr": "Bunlar haberdir, yatırım tavsiyesi değildir. İyi günler."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Axios: Çip ihracatı yasası",
+   "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+  },
+  {
+   "title": "Quartz: Nvidia ve ASML",
+   "url": "https://qz.com/nvidia-asml-stock-congress-chip-export-controls-122226"
+  },
+  {
+   "title": "Reuters / MarketScreener: Pazartesi kapanışı",
+   "url": "https://www.marketscreener.com/news/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-ce7850d3dd88f223"
+  },
+  {
+   "title": "The Company Chronicle: Kapanış ve tahvil faizi",
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-fourth-gain-10-year-back-above-5-percent-december-21-2026"
+  },
+  {
+   "title": "Invezz: Açılış öncesi beş başlık",
+   "url": "https://invezz.com/news/2026/12/22/nasdaq-100-futures-plunge-290-points-5-things-to-know-before-wall-street-opens/"
+  },
+  {
+   "title": "The Company Chronicle: Petrol",
+   "url": "https://thecompanychronicle.com/story/oil-prices-rise-hormuz-tanker-risk-diesel-december-22-2026"
+  },
+  {
+   "title": "Bloomberg / Energy Connects: Amazon ve Vistra",
+   "url": "https://www.energyconnects.com/news/utilities/2026/december/amazon-plans-to-back-vistra-nuclear-project-in-pennsylvania/"
+  },
+  {
+   "title": "Teslarati: Starship 16. uçuş",
+   "url": "https://www.teslarati.com/spacex-starship-flight-16-booster-catch/"
+  },
+  {
+   "title": "SEC: Capital One ve Cars.com duyurusu",
+   "url": "https://www.sec.gov/Archives/edgar/data/0000927628/000119312526504393/d193636dex991.htm"
+  },
+  {
+   "title": "Closing Look: 21 Aralık kapanışı",
+   "url": "https://closinglook.substack.com/p/indexes-rise-as-staples-slide-dec"
+  },
+  {
+   "title": "Investrade: Haftalık takvim",
+   "url": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"
+  },
+  {
+   "title": "Newsquawk: Haftanın gündemi",
+   "url": "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+  }
+ ]
+}
