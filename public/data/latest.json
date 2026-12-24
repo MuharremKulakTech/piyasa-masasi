@@ -1,148 +1,159 @@
 {
- "date": "2026-12-23",
- "asOfLabel": "23 Ara 2026 Çarşamba · 08:33 (ABD Doğu)",
- "headline": "PCE enflasyonu kasımda %3,8'de kaldı, çip yasasında gözler Trump'ın kararında",
- "summary": "Fed'in yakından izlediği PCE enflasyonu kasımda yıllık %3,8 oldu; gıda ve enerji hariç oran %3,4'e çıktı. ABD borsaları salı günü çip hisselerindeki sert düşüşle dört günlük yükselişine ara verdi. Başkan Trump, Çin'e çip satışını kısıtlayan yasayı imzalayıp imzalamayacağını henüz söylemedi. Petrol ise dünkü yükselişin ardından bu sabah geriliyor.",
+ "date": "2026-12-24",
+ "asOfLabel": "24 Ara 2026 Perşembe · 08:24 (ABD Doğu)",
+ "headline": "ABD ile Çin ticaret ateşkesini temmuza uzattı, borsalar bugün 13:00'te kapanıyor",
+ "summary": "ABD ve Çin, 10 Ocak'ta bitecek ticaret ateşkesini 10 Temmuz 2027'ye kadar uzattı; Pekin kararı bu sabah doğruladı. Wall Street çarşamba gününü çip hisselerinin toparlanmasıyla yükselişle kapattı. Petrol, İran gerginliğinin hafiflemesiyle %3'ten fazla geriledi. Bugün Noel arifesi olduğu için borsalar ABD Doğu saatiyle 13:00'te kapanıyor, yarın ise kapalı.",
  "news": [
   {
-   "title": "PCE enflasyonu kasımda %3,8, çekirdek oran %3,4",
-   "summary": "Fiyatlar kasımda bir önceki aya göre %0,1, geçen yılın aynı ayına göre %3,8 arttı. Gıda ve enerjiyi dışarıda bırakan çekirdek enflasyon yıllık %3,4 oldu. Tüketici harcamaları da %0,4 yükseldi. Bu, Fed'in 26-27 Ocak toplantısından önceki son PCE verisi; yüksek enflasyon faizin daha uzun süre yüksek kalmasına yol açabilir.",
-   "impact": "down",
+   "title": "ABD ve Çin ticaret ateşkesini altı ay uzattı",
+   "summary": "Çin Ticaret Bakanlığı, Washington'ın çarşamba günü duyurduğu uzatmayı bu sabah doğruladı. 10 Ocak'ta sona erecek anlaşma artık 10 Temmuz 2027'ye kadar geçerli. İki ülke bu süre boyunca gümrük vergilerini düşük tutmayı ve nadir toprak elementleri gibi ürünlerdeki ihracat engellerini gevşetmeyi kabul ediyor.",
+   "impact": "up",
    "sector": "Makro",
    "tickers": [],
-   "source": "BEA (ABD Ekonomik Analiz Bürosu)",
-   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+   "source": "LaPresse",
+   "url": "https://uk.lapresse.it/world-en/2026/12/24/china-confirms-the-extension-of-the-trade-truce-with-the-us/"
   },
   {
-   "title": "Çip hisseleri Wall Street'in yükselişini durdurdu",
-   "summary": "S&P 500 salı günü yaklaşık %0,4, Nasdaq %1,1 geriledi; Dow Jones neredeyse yerinde saydı. Asıl düşüş çiplerdeydi: Philadelphia çip endeksi %4,6 değer kaybetti. Enerji, temel tüketim ve finans hisseleri ise günü artıda bitirdi.",
-   "impact": "down",
+   "title": "Wall Street çiplerle toparlandı, Dow yeniden 50 binin üzerinde",
+   "summary": "S&P 500 çarşamba günü %0,8, Dow Jones %0,7, Nasdaq %1,1 yükseldi. Salı günkü düşüşün merkezindeki çip hisseleri bu kez yükselişe öncülük etti: Nvidia %4,4, Broadcom %2,8 değer kazandı. Petrolün ucuzlaması havayolu hisselerine de yaradı.",
+   "impact": "up",
    "sector": "Borsa",
    "tickers": [
     "NVDA",
-    "AMD",
-    "MRVL"
+    "AVGO",
+    "AMD"
    ],
-   "source": "The Company Chronicle",
-   "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
+   "source": "AP (BNN Bloomberg)",
+   "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/"
   },
   {
-   "title": "Trump çip yasası için söz vermedi",
-   "summary": "Başkan Trump, Kongre'den oybirliğiyle geçen çip ihracatı yasasını incelediğini söyledi, ancak imzalayacağını belirtmedi. Yasanın çip hisselerini düşürebileceğinden çekindiğini de dile getirdi. Metin, en gelişmiş yapay zekâ çiplerinin Çin'deki şirketlere satışına izin verilmesini yasaklıyor, daha eski modellerde ise Kongre'ye önceden bildirim şartı getiriyor.",
+   "title": "Trump çip yasasında hâlâ kararsız",
+   "summary": "Başkan Trump, Çin'e gelişmiş çip satışını sınırlayan yasanın çip hisselerini sert biçimde düşürebileceğini söyledi; imza konusunda ise söz vermedi. Yasa kendisine resmen iletildikten sonra karar için pazar günleri hariç 10 günü var. Bu süre imzasız geçerse metin normalde yasalaşıyor. Veto ederse yeni Kongre'nin konuyu tekrar ele alması bekleniyor.",
    "impact": "neutral",
    "sector": "Çip",
    "tickers": [
     "NVDA",
     "AMD"
    ],
-   "source": "ABC News",
-   "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+   "source": "24/7 Wall St.",
+   "url": "https://247wallst.com/investing/2026/12/23/trump-says-the-china-chip-bill-could-send-chip-stocks-down-very-substantially"
   },
   {
-   "title": "Çin, nadir toprak elementleriyle karşılık vermeyi tartışıyor",
-   "summary": "Reuters'a konuşan iki kaynağa göre Pekin, çip yasasına karşılık nadir toprak elementlerinin ihracatını daha da kısıtlamayı, hatta tümüyle yasaklamayı değerlendiriyor. Bu madenler elektronikten otomobile pek çok üründe kullanılıyor. Kesin bir karar alınıp alınmadığı doğrulanmadı.",
+   "title": "Petrol, İran gerginliği hafifleyince %3'ten fazla düştü",
+   "summary": "Trump'ın İran'a karşı yakın zamanda askerî adım planlanmadığını söylemesi, petroldeki salı günkü yükselişi sildi. ABD ham petrol stokları da düşüş beklenirken 828 bin varil arttı. Bölgedeki risk ise bitmiş değil: Irak sularında üç tanker çarşamba günü insansız hava araçlarının saldırısına uğradı.",
+   "impact": "down",
+   "sector": "Enerji",
+   "tickers": [],
+   "source": "Reuters (GV Wire)",
+   "url": "https://gvwire.com/2026/12/23/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran/"
+  },
+  {
+   "title": "Yeni konut satışları 2022'den bu yana en düşük düzeyde",
+   "summary": "Kasımda yeni konut satışları bir önceki aya göre %11,1 azalarak yıllık 562 bin adetlik hıza indi. Geçen yılın aynı ayına göre düşüş %25,8. Eldeki evlerin bu hızla satılması yaklaşık 10 ay sürer; dengeli bir piyasada bu süre genellikle 5-6 ay kabul ediliyor.",
    "impact": "down",
    "sector": "Makro",
    "tickers": [],
-   "source": "Reuters (The Standard)",
-   "url": "https://www.thestandard.com.hk/finance/article/352166/China-weighs-broader-rare-earth-export-curbs-in-showdown-over-US-chip-bill-sources-say"
+   "source": "HousingWire",
+   "url": "https://www.housingwire.com/articles/new-home-sales-november-2026-lowest-since-2022/"
   },
   {
-   "title": "S&P, Nvidia'nın kredi notunu bir basamak indirdi",
-   "summary": "S&P Global Ratings, Nvidia'nın kredi notunu AA'dan AA-'ye çekti ve görünümü negatif bıraktı. Gerekçe, yönetim denetimindeki eksikler ve ihracat kurallarıyla ilgili süren soruşturmalar; bu soruşturmalarda henüz bir ihlal tespit edilmedi. Kredi notu hisseyi değil, şirketin borcunu ödeme gücünü ölçer. Kuruluş, Nvidia'nın mali yapısını hâlâ güçlü buluyor.",
-   "impact": "down",
-   "sector": "Çip",
-   "tickers": [
-    "NVDA"
-   ],
-   "source": "Reuters (MarketScreener)",
-   "url": "https://www.marketscreener.com/news/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-ce7959dad980ff21"
-  },
-  {
-   "title": "Tüketici güveni aralıkta sert düştü",
-   "summary": "Conference Board'un tüketici güven endeksi kasımdaki 102,4'ten 92,2'ye indi. Kurum bunu borsadaki kayıplara, yüksek faiz beklentisine, inatçı enflasyona ve iş bulma konusundaki kaygılara bağlıyor. Güvenin azalması, ailelerin harcamalarını kısmasına yol açabilir.",
-   "impact": "down",
-   "sector": "Perakende",
-   "tickers": [],
-   "source": "Conference Board (PR Newswire)",
-   "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
-  },
-  {
-   "title": "Petrol, Trump'ın İran açıklamasıyla geri çekildi",
-   "summary": "Salı günü %3'ten fazla yükselip yaklaşık üç haftanın en yüksek kapanışını yapan petrol, çarşamba sabahı düşüşe geçti. Trump, İran'a karşı yakın zamanda yeni bir askerî adım planlanmadığını söyledi. ABD petrol stoklarının beklenmedik biçimde arttığını gösteren sektör verisi de fiyatları aşağı çekti; resmî stok verisi bugün 10:30'da.",
+   "title": "İşsizlik başvuruları 1969'dan beri görülen en düşük düzeylerde",
+   "summary": "Geçen hafta ilk kez işsizlik maaşına başvuranların sayısı 181 binde kaldı; ekonomistler 190 bin bekliyordu. Rakama temkinli bakmak gerekiyor: En az 17 eyalet siber saldırıya uğradı ve bazıları başvuru sitelerini geçici olarak kapattı. Ekonomistler, sorunlar çözüldükçe sayının artmasını bekliyor.",
    "impact": "neutral",
-   "sector": "Enerji",
+   "sector": "Makro",
    "tickers": [],
-   "source": "Reuters (Arab News)",
-   "url": "https://www.arabnews.com/energy/oil-prices-fall-after-trump-says-no-immediate-plan-on-iran-3017491"
+   "source": "Reuters (WTVB)",
+   "url": "https://wtvbam.com/2026/12/23/us-weekly-jobless-claims-unchanged-at-historically-low-levels/"
   },
   {
-   "title": "OpenAI, finans kurumlarına özel ChatGPT'yi yeniledi",
-   "summary": "OpenAI, bankalar ve yatırım şirketleri için hazırladığı ChatGPT sürümünü GPT-6.3 Astra modeline taşıdı. Yeni sürüm şirket taraması yapabiliyor, bilanço toplantılarının dökümünden kayda geçebiliyor ve Excel, Word, PowerPoint içinde çalışıyor. Hizmet yalnız kurumlara açık.",
+   "title": "Imperial Brands, Altria ve Japan Tobacco'nun teklifine sıcak bakıyor",
+   "summary": "İngiliz tütün şirketi Imperial'ın yönetimi, 38,5 milyar dolarlık ortak satın alma teklifini desteklemeye yakın olduğunu açıkladı. Plana göre ABD'deki işler Japan Tobacco'ya geçecek, geri kalanı Marlboro'nun ABD'deki üreticisi Altria ile birleşecek. Teklif henüz bağlayıcı değil; taraflara 15 Ocak'a kadar süre verildi.",
    "impact": "neutral",
-   "sector": "Yapay zekâ",
-   "tickers": [],
-   "source": "OpenAI",
-   "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+   "sector": "Borsa",
+   "tickers": [
+    "MO"
+   ],
+   "source": "Reuters (WHBL)",
+   "url": "https://whbl.com/2026/12/24/imperial-provisionally-backs-final-38-5-billion-altria-japan-tobacco-offer/"
   },
   {
-   "title": "SpaceX, Starship'in iki parçasını da geri aldı",
-   "summary": "Starship'in üst kademesi salı öğleden sonra Teksas'taki kuleye dönerek yakalandı; itici roket de pazartesi aynı yöntemle geri alınmıştı. Böylece bir yörünge roketinin iki parçası ilk kez aynı uçuşta geri kazanıldı. Roketlerin yeniden kullanılması, uzaya yük taşımanın maliyetini düşürebilir.",
-   "impact": "up",
-   "sector": "Uzay",
+   "title": "Palo Alto Networks, yapay zekâlı güvenlik şirketi Terra'yı alıyor",
+   "summary": "Siber güvenlik şirketi Palo Alto Networks, İsrailli girişim Terra Security'yi satın alacağını doğruladı. Calcalist'e göre anlaşmanın değeri yaklaşık 550 milyon dolar; şirketler tutarı açıklamadı. Terra'nın yazılımı, saldırganları taklit eden yapay zekâ araçlarıyla şirketlerin savunmasını sürekli sınıyor.",
+   "impact": "neutral",
+   "sector": "Teknoloji",
    "tickers": [
-    "SPCX"
+    "PANW"
    ],
-   "source": "Gizmodo",
-   "url": "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204"
+   "source": "Calcalist",
+   "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+  },
+  {
+   "title": "Tesla ilk direksiyonsuz Cybercab'i bir müşteriye teslim etti",
+   "summary": "İki kişilik robotaksi, Teksas'ın Austin kentinde ilk kez şirket dışından bir alıcıya verildi. Direksiyonu ve pedalı olmayan araç yalnız Tesla'nın robotaksi hizmetine açık bölgelerde kullanılabiliyor. ABD'nin karayolu güvenliği kurumu NHTSA ise aracın güvenlik standartlarına uyup uymadığını inceliyor.",
+   "impact": "neutral",
+   "sector": "Teknoloji",
+   "tickers": [
+    "TSLA"
+   ],
+   "source": "TechCrunch",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
   }
  ],
  "bigcaps": [
   {
    "ticker": "NVDA",
    "name": "Nvidia",
-   "note": "Salı günü %4,6 geriledi. Çip yasasının yanında S&P'nin kredi notunu indirmesi de hisseyi zorladı."
+   "note": "Çarşamba günü %4,4 yükselerek salı günkü kaybının büyük bölümünü geri aldı. Trump'ın çip yasasına mesafeli durması etkili oldu."
+  },
+  {
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "note": "Çip hisselerindeki toparlanmayla %2,8 değer kazandı."
   },
   {
    "ticker": "AMD",
    "name": "AMD",
-   "note": "Çin'e çip satışını kısıtlayan yasanın etkisiyle salı günü %5,8 düştü."
+   "note": "Salı günkü sert düşüşün ardından %2,5 yükseldi."
   },
   {
-   "ticker": "CDNS",
-   "name": "Cadence Design",
-   "note": "Çip tasarım yazılımı üreten şirketin hissesi %13,9 düştü. Yeni kuralların bu yazılımları da kapsayabileceği konuşuluyor, ancak bu kesinleşmedi."
+   "ticker": "ANT",
+   "name": "Anthropic",
+   "note": "Çarşamba günü yaklaşık %11 yükseldi. Hisse, hafta başında çip yasası haberinin ardından benzer oranda düşmüştü."
   },
   {
-   "ticker": "SNPS",
-   "name": "Synopsys",
-   "note": "Cadence'in rakibi de benzer kaygılarla %10,7 geriledi."
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "note": "İlk Cybercab'i şirket dışından bir müşteriye teslim etti. Araçla ilgili federal güvenlik incelemesi sürüyor."
   },
   {
-   "ticker": "SPCX",
-   "name": "SpaceX",
-   "note": "Starship'in 16. uçuşunda hem itici roketi hem üst kademeyi kuleyle yakaladı."
+   "ticker": "MO",
+   "name": "Altria",
+   "note": "Japan Tobacco ile birlikte Imperial Brands için verdiği teklifte görüşme süresi 15 Ocak'a uzatıldı."
   }
  ],
  "calendar": [
   {
-   "day": "Çarşamba 23 Ara",
-   "items": [
-    "08:30: PCE enflasyonu (Kasım, açıklandı) · 3. çeyrek büyümesi (son tahmin, açıklandı: %4,3) · dayanıklı mal siparişleri · haftalık işsizlik başvuruları",
-    "10:00: Yeni konut satışları (Kasım)",
-    "10:30: Haftalık petrol stokları"
-   ]
-  },
-  {
    "day": "Perşembe 24 Ara",
    "items": [
-    "13:00: Borsalar erken kapanıyor"
+    "13:00: Borsalar erken kapanıyor (Noel arifesi)"
    ]
   },
   {
    "day": "Cuma 25 Ara",
    "items": [
     "Noel: ABD borsaları kapalı"
+   ]
+  },
+  {
+   "day": "Pazartesi 28 Ara",
+   "items": [
+    "08:30: Mal ticareti ve stoklar, öncü veri (Kasım)"
+   ]
+  },
+  {
+   "day": "Çarşamba 30 Ara",
+   "items": [
+    "14:00: Fed'in 8-9 Aralık toplantısının tutanakları"
    ]
   },
   {
@@ -164,6 +175,18 @@
    ]
   },
   {
+   "day": "Perşembe 14 Oca",
+   "items": [
+    "08:30: Üretici enflasyonu, ÜFE (Aralık)"
+   ]
+  },
+  {
+   "day": "Cuma 15 Oca",
+   "items": [
+    "08:30: Perakende satışlar (Aralık)"
+   ]
+  },
+  {
    "day": "Çarşamba 27 Oca",
    "items": [
     "14:00: Fed faiz kararı"
@@ -172,40 +195,40 @@
  ],
  "audio": [
   {
-   "en": "Good morning. Here is the U.S. market news for Wednesday, December twenty-third.",
-   "tr": "Günaydın. 23 Aralık Çarşamba gününün ABD piyasa haberleri."
+   "en": "Good morning. Here is the U.S. market news for Thursday, December twenty-fourth.",
+   "tr": "Günaydın. 24 Aralık Perşembe gününün ABD piyasa haberleri."
   },
   {
-   "en": "PCE inflation, the measure the Federal Reserve watches closely, came in at three point eight percent for November.",
-   "tr": "Fed'in yakından izlediği PCE enflasyonu kasımda %3,8 oldu."
+   "en": "The United States and China have extended their trade truce by six months, to July tenth, twenty twenty-seven.",
+   "tr": "ABD ve Çin, ticaret ateşkesini altı ay uzatarak 10 Temmuz 2027'ye taşıdı."
   },
   {
-   "en": "Without food and energy, prices rose three point four percent from a year earlier.",
-   "tr": "Gıda ve enerji hariç fiyatlar geçen yıla göre %3,4 arttı."
+   "en": "China's commerce ministry confirmed the extension this morning. The truce was due to end on January tenth.",
+   "tr": "Çin Ticaret Bakanlığı uzatmayı bu sabah doğruladı. Ateşkes 10 Ocak'ta bitecekti."
   },
   {
-   "en": "On Tuesday, chip stocks ended Wall Street's four-day rally. The S&P 500 slipped about zero point four percent, and the Nasdaq lost one point one percent.",
-   "tr": "Salı günü çip hisseleri Wall Street'in dört günlük yükselişini bitirdi. S&P 500 yaklaşık %0,4, Nasdaq ise %1,1 geriledi."
+   "en": "Wall Street rose on Wednesday. The S&P 500 gained zero point eight percent, and the Nasdaq added one point one percent.",
+   "tr": "Wall Street çarşamba günü yükseldi. S&P 500 %0,8, Nasdaq %1,1 değer kazandı."
   },
   {
-   "en": "President Trump has not said whether he will sign the bill that limits chip sales to China.",
-   "tr": "Başkan Trump, Çin'e çip satışını kısıtlayan yasayı imzalayıp imzalamayacağını söylemedi."
+   "en": "Chip stocks led the way. Nvidia climbed four point four percent after Tuesday's drop.",
+   "tr": "Yükselişe çip hisseleri öncülük etti. Nvidia, salı günkü düşüşün ardından %4,4 yükseldi."
   },
   {
-   "en": "He says he is reviewing it, and he worries it could push chip stocks lower.",
-   "tr": "Yasayı incelediğini söylüyor ve çip hisselerini düşürebileceğinden çekiniyor."
+   "en": "President Trump still has not said whether he will sign the bill that limits advanced chip sales to China.",
+   "tr": "Başkan Trump, Çin'e gelişmiş çip satışını sınırlayan yasayı imzalayıp imzalamayacağını hâlâ söylemedi."
   },
   {
-   "en": "Reuters reports that China is considering tighter limits on rare earth exports in response. No decision has been confirmed.",
-   "tr": "Reuters'a göre Çin, karşılık olarak nadir toprak ihracatını daha da kısıtlamayı değerlendiriyor. Doğrulanmış bir karar yok."
+   "en": "Oil fell more than three percent after Trump said there was no immediate plan for military action against Iran.",
+   "tr": "Trump'ın İran'a karşı yakın zamanda askerî adım planlanmadığını söylemesinin ardından petrol %3'ten fazla düştü."
   },
   {
-   "en": "S&P Global Ratings lowered Nvidia's credit rating by one notch, pointing to weak oversight and ongoing export investigations.",
-   "tr": "S&P Global Ratings, denetim eksikleri ve süren ihracat soruşturmaları nedeniyle Nvidia'nın kredi notunu bir basamak indirdi."
+   "en": "New home sales dropped eleven point one percent in November, to the slowest pace since twenty twenty-two.",
+   "tr": "Yeni konut satışları kasımda %11,1 azalarak 2022'den bu yana en yavaş hıza indi."
   },
   {
-   "en": "Still to come today: new home sales at ten a.m. Eastern. Tomorrow, the stock market closes early, at one p.m.",
-   "tr": "Bugün ABD Doğu saatiyle 10:00'da yeni konut satışları açıklanacak. Yarın borsalar 13:00'te erken kapanıyor."
+   "en": "The stock market closes early today, at one p.m. Eastern, and stays closed tomorrow for Christmas.",
+   "tr": "Borsalar bugün ABD Doğu saatiyle 13:00'te erken kapanıyor, yarın da Noel nedeniyle kapalı."
   },
   {
    "en": "This is news, not investment advice. Have a good day.",
@@ -214,60 +237,60 @@
  ],
  "sources": [
   {
-   "title": "BEA: Kasım PCE verisi",
-   "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026"
+   "title": "LaPresse: Ticaret ateşkesi",
+   "url": "https://uk.lapresse.it/world-en/2026/12/24/china-confirms-the-extension-of-the-trade-truce-with-the-us/"
   },
   {
-   "title": "BEA: 3. çeyrek büyümesi",
-   "url": "https://www.bea.gov/data/gdp/gross-domestic-product"
+   "title": "Entrepreneur Asia Pacific: Ateşkesin ayrıntıları",
+   "url": "https://apac.entrepreneur.com/business-news/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions"
   },
   {
-   "title": "The Company Chronicle: Salı kapanışı",
-   "url": "https://thecompanychronicle.com/story/stocks-close-chips-nvidia-cadence-sp500-december-22-2026"
+   "title": "AP / BNN Bloomberg: Çarşamba kapanışı",
+   "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/"
   },
   {
-   "title": "ABC News: Trump ve çip yasası",
-   "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+   "title": "24/7 Wall St.: Trump ve çip yasası",
+   "url": "https://247wallst.com/investing/2026/12/23/trump-says-the-china-chip-bill-could-send-chip-stocks-down-very-substantially"
   },
   {
-   "title": "Reuters / The Standard: Nadir toprak",
-   "url": "https://www.thestandard.com.hk/finance/article/352166/China-weighs-broader-rare-earth-export-curbs-in-showdown-over-US-chip-bill-sources-say"
+   "title": "Reuters / GV Wire: Petrol",
+   "url": "https://gvwire.com/2026/12/23/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran/"
   },
   {
-   "title": "Reuters / MarketScreener: Nvidia kredi notu",
-   "url": "https://www.marketscreener.com/news/s-p-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny-ce7959dad980ff21"
+   "title": "HousingWire: Yeni konut satışları",
+   "url": "https://www.housingwire.com/articles/new-home-sales-november-2026-lowest-since-2022/"
   },
   {
-   "title": "Conference Board: Tüketici güveni",
-   "url": "https://www.prnewswire.com/news-releases/us-consumer-confidence-retreated-in-december-302973651.html"
+   "title": "Reuters / WTVB: İşsizlik başvuruları",
+   "url": "https://wtvbam.com/2026/12/23/us-weekly-jobless-claims-unchanged-at-historically-low-levels/"
   },
   {
-   "title": "Reuters / Arab News: Petrol",
-   "url": "https://www.arabnews.com/energy/oil-prices-fall-after-trump-says-no-immediate-plan-on-iran-3017491"
+   "title": "Reuters / WHBL: Imperial Brands teklifi",
+   "url": "https://whbl.com/2026/12/24/imperial-provisionally-backs-final-38-5-billion-altria-japan-tobacco-offer/"
   },
   {
-   "title": "OpenAI: Finans için ChatGPT",
-   "url": "https://openai.com/index/chatgpt-financial-services-updates/"
+   "title": "Calcalist: Palo Alto ve Terra",
+   "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
   },
   {
-   "title": "Gizmodo: Starship 16. uçuş",
-   "url": "https://gizmodo.com/watch-live-as-spacex-tries-to-complete-the-first-double-starship-catch-today-2000855204"
+   "title": "TechCrunch: Tesla Cybercab",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
   },
   {
-   "title": "AIStockWire: Cadence ve Synopsys",
-   "url": "https://aistockwire.com/blog/cadence-cdns-synopsys-snps-stock-worst-day-chip-export-bill-december-2026"
+   "title": "Motley Fool: Anthropic hissesi",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/"
   },
   {
-   "title": "Invezz: Açılış öncesi beş başlık",
-   "url": "https://invezz.com/news/2026/12/23/dow-futures-surge-ahead-of-pce-data-5-things-to-know-before-wall-street-opens/"
-  },
-  {
-   "title": "The Boston Report: PCE ön bakış",
-   "url": "https://thebostonreport.com/2026/12/22/november-pce-q3-gdp-preview/"
+   "title": "Newsquawk: 24 Aralık sabah özeti",
+   "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---24th-december-2026"
   },
   {
    "title": "Kagels Trading: Ekonomik takvim",
    "url": "https://kagels-trading.com/blog/economic-calendar/"
+  },
+  {
+   "title": "Market Catalysts: Ekonomik takvim",
+   "url": "https://www.marketcatalysts.net/"
   }
  ]
 }
