@@ -1,0 +1,304 @@
+{
+ "date": "2026-12-25",
+ "asOfLabel": "25 Ara 2026 Cuma · 08:23 (ABD Doğu)",
+ "headline": "Trump çip yasasını imzalayacağını söyledi, Wall Street Noel tatiline yükselişle girdi",
+ "summary": "Başkan Trump, gelişmiş çiplerin Çin'e satışını sınırlayan yasayı veto etmeyeceğini açıkladı; Pekin karşılık vereceği uyarısını yaptı. Wall Street perşembe günkü kısa seansı artıda kapatarak üst üste ikinci haftayı yükselişle bitirdi. Konut kredisi faizi ise %7,21'e çıktı. ABD borsaları bugün Noel nedeniyle kapalı, işlemler pazartesi yeniden başlıyor.",
+ "news": [
+  {
+   "title": "Trump çip yasasını imzalayacağını söyledi",
+   "summary": "Günlerdir kararsız görünen Başkan Trump, gelişmiş yapay zekâ çiplerinin Çin'e satışını sınırlayan yasayı veto etmeyeceğini açıkladı. Yasa, Nvidia'nın Blackwell çiplerine yönelik satış yasağını en az 18 ay daha sürdürüyor ve ihraç edilen çiplerin izlenmesini istiyor. İmza henüz atılmadı. Çin ise karşı önlem alacağı uyarısında bulundu.",
+   "impact": "down",
+   "sector": "Çip",
+   "tickers": [
+    "NVDA",
+    "AMD"
+   ],
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+  },
+  {
+   "title": "Wall Street üst üste ikinci haftayı da yükselişle bitirdi",
+   "summary": "Perşembe günkü kısa seansta S&P 500 %0,7, Dow Jones %0,9, Nasdaq %0,6 yükseldi. Yapay zekâ veri merkezleriyle ilgili hisselerin güçlenmesi ve ABD-Çin ticaret ateşkesinin uzaması havayı düzeltti. S&P 500, geçen hafta zirvesinin yaklaşık %12 altına inmişti; şimdi aradaki fark %5'ten az. Borsalar bugün Noel nedeniyle kapalı.",
+   "impact": "up",
+   "sector": "Borsa",
+   "tickers": [
+    "NVDA",
+    "AMD",
+    "AVGO"
+   ],
+   "source": "AP (Springfield News-Sun)",
+   "url": "https://www.springfieldnewssun.com/nation-world/us-stocks-rise-to-the-finish-of-a-second-straight-winning-week/article_1f1104d7-1579-52eb-b4f2-0309bf1adcdf.html"
+  },
+  {
+   "title": "Konut kredisi faizi %7,21'e çıktı",
+   "summary": "Freddie Mac'in haftalık araştırmasına göre 30 yıllık sabit konut kredisi faizi ortalama %7,15'ten %7,21'e yükseldi. Geçen yıl bu zamanlar oran %6,18'di. 15 yıllık kredilerde ortalama %6,59 oldu. Faizin artması aylık taksitleri büyütür ve ev almayı zorlaştırır.",
+   "impact": "down",
+   "sector": "Makro",
+   "tickers": [],
+   "source": "Freddie Mac (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html"
+  },
+  {
+   "title": "Petrol dalgalı haftayı başladığı yere yakın bitirdi",
+   "summary": "ABD ham petrolü haftayı yalnız %0,4 düşüşle kapattı. Trump'ın İran'a karşı hemen askerî adım atılmayacağını söylemesi arz endişesini azalttı. Yine de bölge sakin değil: Perşembe günü Umman açıklarında bir tanker vuruldu, üç denizci yaralandı, iki denizci kayıp. Hürmüz'den geçen petrol, savaş öncesi düzeyin yaklaşık %70'inde.",
+   "impact": "neutral",
+   "sector": "Enerji",
+   "tickers": [],
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+  },
+  {
+   "title": "SoftBank, SB Energy'nin halka arzını durdurdu",
+   "summary": "Bloomberg'in haberine göre SoftBank, Ohio'da 500 milyar dolarlık veri merkezi kampüsü kuran SB Energy'yi borsaya açma planına ara verdi. Şirket, piyasa koşulları uygun olduğunda halka açılmayı hâlâ istediğini ve ilk aşamanın 2028'de hazır olacağını söylüyor. Haber, dev yapay zekâ yatırımlarının nasıl finanse edileceği sorusunu büyüttü.",
+   "impact": "down",
+   "sector": "Yapay zekâ",
+   "tickers": [
+    "NVDA"
+   ],
+   "source": "Billionaires.Africa (Bloomberg'e dayanarak)",
+   "url": "https://www.billionaires.africa/2026/12/25/japanese-billionaire-masayoshi-sons-sb-energy-shelves-ipo-amid-500-billion-ohio-bet/"
+  },
+  {
+   "title": "Hollanda'da mahkeme Meta'nın akıllı gözlüklerinin satışını yasakladı",
+   "summary": "Amsterdam'daki mahkeme, gözlüklerin mahremiyeti yaygın biçimde ihlal edebileceğine karar verdi. Meta, ülkede yaşayanların görüntülerini yapay zekâ eğitiminde de kullanamayacak. Karara uymazsa 18 Ocak'tan itibaren günde 100 bin euro, toplamda en çok 10 milyon euro ceza ödeyecek. Şirket karara katılmadığını ve itiraz edeceğini açıkladı.",
+   "impact": "down",
+   "sector": "Teknoloji",
+   "tickers": [
+    "META"
+   ],
+   "source": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+  },
+  {
+   "title": "New York büyük veri merkezlerine yeni kurallar getirdi",
+   "summary": "Vali Kathy Hochul'un perşembe günü imzaladığı yasa, çok büyük yeni veri merkezlerine izin verilmesini 2027 boyunca durduruyor. Büyük tesisler satış vergisi muafiyetini ve indirimli elektriği de kaybediyor. Amaç, artan elektrik maliyetinin hanelere yansımasını önlemek. Bazı çevre grupları ve vekiller metnin fazla yumuşatıldığını savunuyor.",
+   "impact": "neutral",
+   "sector": "Yapay zekâ",
+   "tickers": [],
+   "source": "WBNG",
+   "url": "https://www.wbng.com/2026/12/24/hochul-signs-compromise-bill-regulating-massive-ai-data-centers-through-2027/"
+  },
+  {
+   "title": "Singapur, Nvidia çipleri soruşturmasında Megaspeed'i suçlayacak",
+   "summary": "Singapur makamları pazartesi günü teknoloji şirketi Megaspeed hakkında iki suçlama yöneltmeye hazırlanıyor. Suçlamalar suç geliriyle ilgili. Soruşturmanın temelinde, Nvidia'nın yapay zekâ çiplerinin ABD kurallarına aykırı biçimde Çin'e aktarıldığı iddiası var. İddialar henüz mahkemede kanıtlanmadı.",
+   "impact": "down",
+   "sector": "Çip",
+   "tickers": [
+    "NVDA"
+   ],
+   "source": "AFP (Malay Mail)",
+   "url": "https://www.malaymail.com/news/singapore/2026/12/24/megaspeed-faces-criminal-proceeds-charges-in-singapore-as-nvidia-chip-scandal-widens/248351"
+  },
+  {
+   "title": "Bayram alışverişi arttı, en hızlı büyüyen alan elektronik",
+   "summary": "Mastercard'a göre ABD'de perakende satışlar 1 Kasım-20 Aralık arasında geçen yıla göre %5,7 arttı. En hızlı büyüyen alan %18,4 ile elektronik ve yazılım oldu; internetten satışlar da %13,7 yükseldi. Bu rakamlar enflasyondan arındırılmadı, yani artışın bir bölümü yükselen fiyatlardan geliyor.",
+   "impact": "up",
+   "sector": "Perakende",
+   "tickers": [
+    "MA"
+   ],
+   "source": "Mastercard",
+   "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html"
+  }
+ ],
+ "bigcaps": [
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "note": "Perşembe günü %0,7 yükseldi. Trump'ın imzalayacağını söylediği yasa, şirketin Çin'e gelişmiş çip satışını sınırlıyor."
+  },
+  {
+   "ticker": "AMD",
+   "name": "AMD",
+   "note": "Çip yasası gündemdeyken perşembe gününü %1,3 düşüşle kapattı."
+  },
+  {
+   "ticker": "META",
+   "name": "Meta",
+   "note": "Hollanda'da akıllı gözlük satışını durduran mahkeme kararına itiraz edeceğini açıkladı."
+  },
+  {
+   "ticker": "DELL",
+   "name": "Dell",
+   "note": "Yapay zekâya yönelik iyimserliğin sürdüğü perşembe seansında yaklaşık %2,5 yükseldi."
+  },
+  {
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "note": "Kripto para borsasının hissesi perşembe günü %3,6 değer kazandı."
+  }
+ ],
+ "calendar": [
+  {
+   "day": "Cuma 25 Ara",
+   "items": [
+    "Noel: ABD borsaları kapalı"
+   ]
+  },
+  {
+   "day": "Pazartesi 28 Ara",
+   "items": [
+    "08:30: Mal ticareti ve stoklar, öncü veri (Kasım)",
+    "10:30: Dallas Fed imalat endeksi (Aralık)"
+   ]
+  },
+  {
+   "day": "Salı 29 Ara",
+   "items": [
+    "09:00: Konut fiyat endeksleri (Ekim)"
+   ]
+  },
+  {
+   "day": "Çarşamba 30 Ara",
+   "items": [
+    "09:45: Chicago PMI (Aralık)",
+    "10:30: Haftalık petrol stokları",
+    "14:00: Fed'in 8-9 Aralık toplantısının tutanakları"
+   ]
+  },
+  {
+   "day": "Perşembe 31 Ara",
+   "items": [
+    "08:30: Haftalık işsizlik başvuruları"
+   ]
+  },
+  {
+   "day": "Cuma 1 Oca",
+   "items": [
+    "Yılbaşı: ABD borsaları kapalı"
+   ]
+  },
+  {
+   "day": "Salı 5 Oca",
+   "items": [
+    "10:00: Açık iş sayısı, JOLTS (Kasım)"
+   ]
+  },
+  {
+   "day": "Cuma 8 Oca",
+   "items": [
+    "08:30: İstihdam raporu (Aralık)"
+   ]
+  },
+  {
+   "day": "Çarşamba 13 Oca",
+   "items": [
+    "08:30: Tüketici enflasyonu, TÜFE (Aralık)"
+   ]
+  },
+  {
+   "day": "Perşembe 14 Oca",
+   "items": [
+    "08:30: Üretici enflasyonu, ÜFE (Aralık)"
+   ]
+  },
+  {
+   "day": "Cuma 15 Oca",
+   "items": [
+    "08:30: Perakende satışlar (Aralık)"
+   ]
+  },
+  {
+   "day": "Çarşamba 27 Oca",
+   "items": [
+    "14:00: Fed faiz kararı"
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "en": "Good morning. Here is the U.S. market news for Friday, December twenty-fifth.",
+   "tr": "Günaydın. 25 Aralık Cuma gününün ABD piyasa haberleri."
+  },
+  {
+   "en": "President Trump says he will sign the bill that limits sales of advanced chips to China.",
+   "tr": "Başkan Trump, Çin'e gelişmiş çip satışını sınırlayan yasayı imzalayacağını söyledi."
+  },
+  {
+   "en": "He has not signed it yet. China has warned that it will respond.",
+   "tr": "Yasa henüz imzalanmadı. Çin karşılık vereceği uyarısını yaptı."
+  },
+  {
+   "en": "Wall Street finished a second straight winning week. The S&P 500 rose zero point seven percent on Thursday.",
+   "tr": "Wall Street üst üste ikinci haftayı da yükselişle bitirdi. S&P 500 perşembe günü %0,7 yükseldi."
+  },
+  {
+   "en": "The Dow gained zero point nine percent, and the Nasdaq added zero point six percent.",
+   "tr": "Dow Jones %0,9, Nasdaq %0,6 değer kazandı."
+  },
+  {
+   "en": "The average thirty-year mortgage rate climbed to seven point two one percent.",
+   "tr": "30 yıllık konut kredisinin ortalama faizi %7,21'e çıktı."
+  },
+  {
+   "en": "U.S. crude oil ended a choppy week down just zero point four percent, even after another tanker was hit off Oman.",
+   "tr": "ABD ham petrolü, Umman açıklarında bir tanker daha vurulmasına rağmen dalgalı haftayı yalnız %0,4 düşüşle bitirdi."
+  },
+  {
+   "en": "SoftBank has reportedly paused plans to list SB Energy, the company behind a huge data center project in Ohio.",
+   "tr": "Habere göre SoftBank, Ohio'daki dev veri merkezi projesini yürüten SB Energy'yi borsaya açma planına ara verdi."
+  },
+  {
+   "en": "U.S. stock markets are closed today for Christmas and reopen on Monday.",
+   "tr": "ABD borsaları bugün Noel nedeniyle kapalı, pazartesi yeniden açılıyor."
+  },
+  {
+   "en": "This is news, not investment advice. Have a good day.",
+   "tr": "Bunlar haberdir, yatırım tavsiyesi değildir. İyi günler."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Al Jazeera: Çip yasası ve Çin'in tepkisi",
+   "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+  },
+  {
+   "title": "Axios: Trump'ın imza açıklaması",
+   "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+  },
+  {
+   "title": "AP / Springfield News-Sun: Perşembe kapanışı",
+   "url": "https://www.springfieldnewssun.com/nation-world/us-stocks-rise-to-the-finish-of-a-second-straight-winning-week/article_1f1104d7-1579-52eb-b4f2-0309bf1adcdf.html"
+  },
+  {
+   "title": "Motley Fool: Perşembe seansı",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
+  },
+  {
+   "title": "Freddie Mac / GlobeNewswire: Konut kredisi faizi",
+   "url": "https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html"
+  },
+  {
+   "title": "The National: Petrol",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+  },
+  {
+   "title": "Billionaires.Africa: SB Energy",
+   "url": "https://www.billionaires.africa/2026/12/25/japanese-billionaire-masayoshi-sons-sb-energy-shelves-ipo-amid-500-billion-ohio-bet/"
+  },
+  {
+   "title": "PBS NewsHour: Meta gözlükleri",
+   "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+  },
+  {
+   "title": "WBNG: New York veri merkezi yasası",
+   "url": "https://www.wbng.com/2026/12/24/hochul-signs-compromise-bill-regulating-massive-ai-data-centers-through-2027/"
+  },
+  {
+   "title": "AFP / Malay Mail: Megaspeed",
+   "url": "https://www.malaymail.com/news/singapore/2026/12/24/megaspeed-faces-criminal-proceeds-charges-in-singapore-as-nvidia-chip-scandal-widens/248351"
+  },
+  {
+   "title": "Mastercard: Bayram satışları",
+   "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html"
+  },
+  {
+   "title": "Finviz: Ekonomik takvim",
+   "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-28"
+  },
+  {
+   "title": "BLS: Ocak veri takvimi",
+   "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+  }
+ ]
+}

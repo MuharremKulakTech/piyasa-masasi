@@ -1,143 +1,134 @@
 {
- "date": "2026-12-24",
- "asOfLabel": "24 Ara 2026 Perşembe · 08:24 (ABD Doğu)",
- "headline": "ABD ile Çin ticaret ateşkesini temmuza uzattı, borsalar bugün 13:00'te kapanıyor",
- "summary": "ABD ve Çin, 10 Ocak'ta bitecek ticaret ateşkesini 10 Temmuz 2027'ye kadar uzattı; Pekin kararı bu sabah doğruladı. Wall Street çarşamba gününü çip hisselerinin toparlanmasıyla yükselişle kapattı. Petrol, İran gerginliğinin hafiflemesiyle %3'ten fazla geriledi. Bugün Noel arifesi olduğu için borsalar ABD Doğu saatiyle 13:00'te kapanıyor, yarın ise kapalı.",
+ "date": "2026-12-25",
+ "asOfLabel": "25 Ara 2026 Cuma · 08:23 (ABD Doğu)",
+ "headline": "Trump çip yasasını imzalayacağını söyledi, Wall Street Noel tatiline yükselişle girdi",
+ "summary": "Başkan Trump, gelişmiş çiplerin Çin'e satışını sınırlayan yasayı veto etmeyeceğini açıkladı; Pekin karşılık vereceği uyarısını yaptı. Wall Street perşembe günkü kısa seansı artıda kapatarak üst üste ikinci haftayı yükselişle bitirdi. Konut kredisi faizi ise %7,21'e çıktı. ABD borsaları bugün Noel nedeniyle kapalı, işlemler pazartesi yeniden başlıyor.",
  "news": [
   {
-   "title": "ABD ve Çin ticaret ateşkesini altı ay uzattı",
-   "summary": "Çin Ticaret Bakanlığı, Washington'ın çarşamba günü duyurduğu uzatmayı bu sabah doğruladı. 10 Ocak'ta sona erecek anlaşma artık 10 Temmuz 2027'ye kadar geçerli. İki ülke bu süre boyunca gümrük vergilerini düşük tutmayı ve nadir toprak elementleri gibi ürünlerdeki ihracat engellerini gevşetmeyi kabul ediyor.",
-   "impact": "up",
-   "sector": "Makro",
-   "tickers": [],
-   "source": "LaPresse",
-   "url": "https://uk.lapresse.it/world-en/2026/12/24/china-confirms-the-extension-of-the-trade-truce-with-the-us/"
-  },
-  {
-   "title": "Wall Street çiplerle toparlandı, Dow yeniden 50 binin üzerinde",
-   "summary": "S&P 500 çarşamba günü %0,8, Dow Jones %0,7, Nasdaq %1,1 yükseldi. Salı günkü düşüşün merkezindeki çip hisseleri bu kez yükselişe öncülük etti: Nvidia %4,4, Broadcom %2,8 değer kazandı. Petrolün ucuzlaması havayolu hisselerine de yaradı.",
-   "impact": "up",
-   "sector": "Borsa",
-   "tickers": [
-    "NVDA",
-    "AVGO",
-    "AMD"
-   ],
-   "source": "AP (BNN Bloomberg)",
-   "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/"
-  },
-  {
-   "title": "Trump çip yasasında hâlâ kararsız",
-   "summary": "Başkan Trump, Çin'e gelişmiş çip satışını sınırlayan yasanın çip hisselerini sert biçimde düşürebileceğini söyledi; imza konusunda ise söz vermedi. Yasa kendisine resmen iletildikten sonra karar için pazar günleri hariç 10 günü var. Bu süre imzasız geçerse metin normalde yasalaşıyor. Veto ederse yeni Kongre'nin konuyu tekrar ele alması bekleniyor.",
-   "impact": "neutral",
+   "title": "Trump çip yasasını imzalayacağını söyledi",
+   "summary": "Günlerdir kararsız görünen Başkan Trump, gelişmiş yapay zekâ çiplerinin Çin'e satışını sınırlayan yasayı veto etmeyeceğini açıkladı. Yasa, Nvidia'nın Blackwell çiplerine yönelik satış yasağını en az 18 ay daha sürdürüyor ve ihraç edilen çiplerin izlenmesini istiyor. İmza henüz atılmadı. Çin ise karşı önlem alacağı uyarısında bulundu.",
+   "impact": "down",
    "sector": "Çip",
    "tickers": [
     "NVDA",
     "AMD"
    ],
-   "source": "24/7 Wall St.",
-   "url": "https://247wallst.com/investing/2026/12/23/trump-says-the-china-chip-bill-could-send-chip-stocks-down-very-substantially"
+   "source": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
   },
   {
-   "title": "Petrol, İran gerginliği hafifleyince %3'ten fazla düştü",
-   "summary": "Trump'ın İran'a karşı yakın zamanda askerî adım planlanmadığını söylemesi, petroldeki salı günkü yükselişi sildi. ABD ham petrol stokları da düşüş beklenirken 828 bin varil arttı. Bölgedeki risk ise bitmiş değil: Irak sularında üç tanker çarşamba günü insansız hava araçlarının saldırısına uğradı.",
-   "impact": "down",
-   "sector": "Enerji",
-   "tickers": [],
-   "source": "Reuters (GV Wire)",
-   "url": "https://gvwire.com/2026/12/23/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran/"
-  },
-  {
-   "title": "Yeni konut satışları 2022'den bu yana en düşük düzeyde",
-   "summary": "Kasımda yeni konut satışları bir önceki aya göre %11,1 azalarak yıllık 562 bin adetlik hıza indi. Geçen yılın aynı ayına göre düşüş %25,8. Eldeki evlerin bu hızla satılması yaklaşık 10 ay sürer; dengeli bir piyasada bu süre genellikle 5-6 ay kabul ediliyor.",
-   "impact": "down",
-   "sector": "Makro",
-   "tickers": [],
-   "source": "HousingWire",
-   "url": "https://www.housingwire.com/articles/new-home-sales-november-2026-lowest-since-2022/"
-  },
-  {
-   "title": "İşsizlik başvuruları 1969'dan beri görülen en düşük düzeylerde",
-   "summary": "Geçen hafta ilk kez işsizlik maaşına başvuranların sayısı 181 binde kaldı; ekonomistler 190 bin bekliyordu. Rakama temkinli bakmak gerekiyor: En az 17 eyalet siber saldırıya uğradı ve bazıları başvuru sitelerini geçici olarak kapattı. Ekonomistler, sorunlar çözüldükçe sayının artmasını bekliyor.",
-   "impact": "neutral",
-   "sector": "Makro",
-   "tickers": [],
-   "source": "Reuters (WTVB)",
-   "url": "https://wtvbam.com/2026/12/23/us-weekly-jobless-claims-unchanged-at-historically-low-levels/"
-  },
-  {
-   "title": "Imperial Brands, Altria ve Japan Tobacco'nun teklifine sıcak bakıyor",
-   "summary": "İngiliz tütün şirketi Imperial'ın yönetimi, 38,5 milyar dolarlık ortak satın alma teklifini desteklemeye yakın olduğunu açıkladı. Plana göre ABD'deki işler Japan Tobacco'ya geçecek, geri kalanı Marlboro'nun ABD'deki üreticisi Altria ile birleşecek. Teklif henüz bağlayıcı değil; taraflara 15 Ocak'a kadar süre verildi.",
-   "impact": "neutral",
+   "title": "Wall Street üst üste ikinci haftayı da yükselişle bitirdi",
+   "summary": "Perşembe günkü kısa seansta S&P 500 %0,7, Dow Jones %0,9, Nasdaq %0,6 yükseldi. Yapay zekâ veri merkezleriyle ilgili hisselerin güçlenmesi ve ABD-Çin ticaret ateşkesinin uzaması havayı düzeltti. S&P 500, geçen hafta zirvesinin yaklaşık %12 altına inmişti; şimdi aradaki fark %5'ten az. Borsalar bugün Noel nedeniyle kapalı.",
+   "impact": "up",
    "sector": "Borsa",
    "tickers": [
-    "MO"
+    "NVDA",
+    "AMD",
+    "AVGO"
    ],
-   "source": "Reuters (WHBL)",
-   "url": "https://whbl.com/2026/12/24/imperial-provisionally-backs-final-38-5-billion-altria-japan-tobacco-offer/"
+   "source": "AP (Springfield News-Sun)",
+   "url": "https://www.springfieldnewssun.com/nation-world/us-stocks-rise-to-the-finish-of-a-second-straight-winning-week/article_1f1104d7-1579-52eb-b4f2-0309bf1adcdf.html"
   },
   {
-   "title": "Palo Alto Networks, yapay zekâlı güvenlik şirketi Terra'yı alıyor",
-   "summary": "Siber güvenlik şirketi Palo Alto Networks, İsrailli girişim Terra Security'yi satın alacağını doğruladı. Calcalist'e göre anlaşmanın değeri yaklaşık 550 milyon dolar; şirketler tutarı açıklamadı. Terra'nın yazılımı, saldırganları taklit eden yapay zekâ araçlarıyla şirketlerin savunmasını sürekli sınıyor.",
-   "impact": "neutral",
-   "sector": "Teknoloji",
-   "tickers": [
-    "PANW"
-   ],
-   "source": "Calcalist",
-   "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+   "title": "Konut kredisi faizi %7,21'e çıktı",
+   "summary": "Freddie Mac'in haftalık araştırmasına göre 30 yıllık sabit konut kredisi faizi ortalama %7,15'ten %7,21'e yükseldi. Geçen yıl bu zamanlar oran %6,18'di. 15 yıllık kredilerde ortalama %6,59 oldu. Faizin artması aylık taksitleri büyütür ve ev almayı zorlaştırır.",
+   "impact": "down",
+   "sector": "Makro",
+   "tickers": [],
+   "source": "Freddie Mac (GlobeNewswire)",
+   "url": "https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html"
   },
   {
-   "title": "Tesla ilk direksiyonsuz Cybercab'i bir müşteriye teslim etti",
-   "summary": "İki kişilik robotaksi, Teksas'ın Austin kentinde ilk kez şirket dışından bir alıcıya verildi. Direksiyonu ve pedalı olmayan araç yalnız Tesla'nın robotaksi hizmetine açık bölgelerde kullanılabiliyor. ABD'nin karayolu güvenliği kurumu NHTSA ise aracın güvenlik standartlarına uyup uymadığını inceliyor.",
+   "title": "Petrol dalgalı haftayı başladığı yere yakın bitirdi",
+   "summary": "ABD ham petrolü haftayı yalnız %0,4 düşüşle kapattı. Trump'ın İran'a karşı hemen askerî adım atılmayacağını söylemesi arz endişesini azalttı. Yine de bölge sakin değil: Perşembe günü Umman açıklarında bir tanker vuruldu, üç denizci yaralandı, iki denizci kayıp. Hürmüz'den geçen petrol, savaş öncesi düzeyin yaklaşık %70'inde.",
    "impact": "neutral",
+   "sector": "Enerji",
+   "tickers": [],
+   "source": "The National",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
+  },
+  {
+   "title": "SoftBank, SB Energy'nin halka arzını durdurdu",
+   "summary": "Bloomberg'in haberine göre SoftBank, Ohio'da 500 milyar dolarlık veri merkezi kampüsü kuran SB Energy'yi borsaya açma planına ara verdi. Şirket, piyasa koşulları uygun olduğunda halka açılmayı hâlâ istediğini ve ilk aşamanın 2028'de hazır olacağını söylüyor. Haber, dev yapay zekâ yatırımlarının nasıl finanse edileceği sorusunu büyüttü.",
+   "impact": "down",
+   "sector": "Yapay zekâ",
+   "tickers": [
+    "NVDA"
+   ],
+   "source": "Billionaires.Africa (Bloomberg'e dayanarak)",
+   "url": "https://www.billionaires.africa/2026/12/25/japanese-billionaire-masayoshi-sons-sb-energy-shelves-ipo-amid-500-billion-ohio-bet/"
+  },
+  {
+   "title": "Hollanda'da mahkeme Meta'nın akıllı gözlüklerinin satışını yasakladı",
+   "summary": "Amsterdam'daki mahkeme, gözlüklerin mahremiyeti yaygın biçimde ihlal edebileceğine karar verdi. Meta, ülkede yaşayanların görüntülerini yapay zekâ eğitiminde de kullanamayacak. Karara uymazsa 18 Ocak'tan itibaren günde 100 bin euro, toplamda en çok 10 milyon euro ceza ödeyecek. Şirket karara katılmadığını ve itiraz edeceğini açıkladı.",
+   "impact": "down",
    "sector": "Teknoloji",
    "tickers": [
-    "TSLA"
+    "META"
    ],
-   "source": "TechCrunch",
-   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+   "source": "PBS NewsHour",
+   "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
+  },
+  {
+   "title": "New York büyük veri merkezlerine yeni kurallar getirdi",
+   "summary": "Vali Kathy Hochul'un perşembe günü imzaladığı yasa, çok büyük yeni veri merkezlerine izin verilmesini 2027 boyunca durduruyor. Büyük tesisler satış vergisi muafiyetini ve indirimli elektriği de kaybediyor. Amaç, artan elektrik maliyetinin hanelere yansımasını önlemek. Bazı çevre grupları ve vekiller metnin fazla yumuşatıldığını savunuyor.",
+   "impact": "neutral",
+   "sector": "Yapay zekâ",
+   "tickers": [],
+   "source": "WBNG",
+   "url": "https://www.wbng.com/2026/12/24/hochul-signs-compromise-bill-regulating-massive-ai-data-centers-through-2027/"
+  },
+  {
+   "title": "Singapur, Nvidia çipleri soruşturmasında Megaspeed'i suçlayacak",
+   "summary": "Singapur makamları pazartesi günü teknoloji şirketi Megaspeed hakkında iki suçlama yöneltmeye hazırlanıyor. Suçlamalar suç geliriyle ilgili. Soruşturmanın temelinde, Nvidia'nın yapay zekâ çiplerinin ABD kurallarına aykırı biçimde Çin'e aktarıldığı iddiası var. İddialar henüz mahkemede kanıtlanmadı.",
+   "impact": "down",
+   "sector": "Çip",
+   "tickers": [
+    "NVDA"
+   ],
+   "source": "AFP (Malay Mail)",
+   "url": "https://www.malaymail.com/news/singapore/2026/12/24/megaspeed-faces-criminal-proceeds-charges-in-singapore-as-nvidia-chip-scandal-widens/248351"
+  },
+  {
+   "title": "Bayram alışverişi arttı, en hızlı büyüyen alan elektronik",
+   "summary": "Mastercard'a göre ABD'de perakende satışlar 1 Kasım-20 Aralık arasında geçen yıla göre %5,7 arttı. En hızlı büyüyen alan %18,4 ile elektronik ve yazılım oldu; internetten satışlar da %13,7 yükseldi. Bu rakamlar enflasyondan arındırılmadı, yani artışın bir bölümü yükselen fiyatlardan geliyor.",
+   "impact": "up",
+   "sector": "Perakende",
+   "tickers": [
+    "MA"
+   ],
+   "source": "Mastercard",
+   "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html"
   }
  ],
  "bigcaps": [
   {
    "ticker": "NVDA",
    "name": "Nvidia",
-   "note": "Çarşamba günü %4,4 yükselerek salı günkü kaybının büyük bölümünü geri aldı. Trump'ın çip yasasına mesafeli durması etkili oldu."
-  },
-  {
-   "ticker": "AVGO",
-   "name": "Broadcom",
-   "note": "Çip hisselerindeki toparlanmayla %2,8 değer kazandı."
+   "note": "Perşembe günü %0,7 yükseldi. Trump'ın imzalayacağını söylediği yasa, şirketin Çin'e gelişmiş çip satışını sınırlıyor."
   },
   {
    "ticker": "AMD",
    "name": "AMD",
-   "note": "Salı günkü sert düşüşün ardından %2,5 yükseldi."
+   "note": "Çip yasası gündemdeyken perşembe gününü %1,3 düşüşle kapattı."
   },
   {
-   "ticker": "ANT",
-   "name": "Anthropic",
-   "note": "Çarşamba günü yaklaşık %11 yükseldi. Hisse, hafta başında çip yasası haberinin ardından benzer oranda düşmüştü."
+   "ticker": "META",
+   "name": "Meta",
+   "note": "Hollanda'da akıllı gözlük satışını durduran mahkeme kararına itiraz edeceğini açıkladı."
   },
   {
-   "ticker": "TSLA",
-   "name": "Tesla",
-   "note": "İlk Cybercab'i şirket dışından bir müşteriye teslim etti. Araçla ilgili federal güvenlik incelemesi sürüyor."
+   "ticker": "DELL",
+   "name": "Dell",
+   "note": "Yapay zekâya yönelik iyimserliğin sürdüğü perşembe seansında yaklaşık %2,5 yükseldi."
   },
   {
-   "ticker": "MO",
-   "name": "Altria",
-   "note": "Japan Tobacco ile birlikte Imperial Brands için verdiği teklifte görüşme süresi 15 Ocak'a uzatıldı."
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "note": "Kripto para borsasının hissesi perşembe günü %3,6 değer kazandı."
   }
  ],
  "calendar": [
-  {
-   "day": "Perşembe 24 Ara",
-   "items": [
-    "13:00: Borsalar erken kapanıyor (Noel arifesi)"
-   ]
-  },
   {
    "day": "Cuma 25 Ara",
    "items": [
@@ -147,19 +138,40 @@
   {
    "day": "Pazartesi 28 Ara",
    "items": [
-    "08:30: Mal ticareti ve stoklar, öncü veri (Kasım)"
+    "08:30: Mal ticareti ve stoklar, öncü veri (Kasım)",
+    "10:30: Dallas Fed imalat endeksi (Aralık)"
+   ]
+  },
+  {
+   "day": "Salı 29 Ara",
+   "items": [
+    "09:00: Konut fiyat endeksleri (Ekim)"
    ]
   },
   {
    "day": "Çarşamba 30 Ara",
    "items": [
+    "09:45: Chicago PMI (Aralık)",
+    "10:30: Haftalık petrol stokları",
     "14:00: Fed'in 8-9 Aralık toplantısının tutanakları"
+   ]
+  },
+  {
+   "day": "Perşembe 31 Ara",
+   "items": [
+    "08:30: Haftalık işsizlik başvuruları"
    ]
   },
   {
    "day": "Cuma 1 Oca",
    "items": [
     "Yılbaşı: ABD borsaları kapalı"
+   ]
+  },
+  {
+   "day": "Salı 5 Oca",
+   "items": [
+    "10:00: Açık iş sayısı, JOLTS (Kasım)"
    ]
   },
   {
@@ -195,40 +207,40 @@
  ],
  "audio": [
   {
-   "en": "Good morning. Here is the U.S. market news for Thursday, December twenty-fourth.",
-   "tr": "Günaydın. 24 Aralık Perşembe gününün ABD piyasa haberleri."
+   "en": "Good morning. Here is the U.S. market news for Friday, December twenty-fifth.",
+   "tr": "Günaydın. 25 Aralık Cuma gününün ABD piyasa haberleri."
   },
   {
-   "en": "The United States and China have extended their trade truce by six months, to July tenth, twenty twenty-seven.",
-   "tr": "ABD ve Çin, ticaret ateşkesini altı ay uzatarak 10 Temmuz 2027'ye taşıdı."
+   "en": "President Trump says he will sign the bill that limits sales of advanced chips to China.",
+   "tr": "Başkan Trump, Çin'e gelişmiş çip satışını sınırlayan yasayı imzalayacağını söyledi."
   },
   {
-   "en": "China's commerce ministry confirmed the extension this morning. The truce was due to end on January tenth.",
-   "tr": "Çin Ticaret Bakanlığı uzatmayı bu sabah doğruladı. Ateşkes 10 Ocak'ta bitecekti."
+   "en": "He has not signed it yet. China has warned that it will respond.",
+   "tr": "Yasa henüz imzalanmadı. Çin karşılık vereceği uyarısını yaptı."
   },
   {
-   "en": "Wall Street rose on Wednesday. The S&P 500 gained zero point eight percent, and the Nasdaq added one point one percent.",
-   "tr": "Wall Street çarşamba günü yükseldi. S&P 500 %0,8, Nasdaq %1,1 değer kazandı."
+   "en": "Wall Street finished a second straight winning week. The S&P 500 rose zero point seven percent on Thursday.",
+   "tr": "Wall Street üst üste ikinci haftayı da yükselişle bitirdi. S&P 500 perşembe günü %0,7 yükseldi."
   },
   {
-   "en": "Chip stocks led the way. Nvidia climbed four point four percent after Tuesday's drop.",
-   "tr": "Yükselişe çip hisseleri öncülük etti. Nvidia, salı günkü düşüşün ardından %4,4 yükseldi."
+   "en": "The Dow gained zero point nine percent, and the Nasdaq added zero point six percent.",
+   "tr": "Dow Jones %0,9, Nasdaq %0,6 değer kazandı."
   },
   {
-   "en": "President Trump still has not said whether he will sign the bill that limits advanced chip sales to China.",
-   "tr": "Başkan Trump, Çin'e gelişmiş çip satışını sınırlayan yasayı imzalayıp imzalamayacağını hâlâ söylemedi."
+   "en": "The average thirty-year mortgage rate climbed to seven point two one percent.",
+   "tr": "30 yıllık konut kredisinin ortalama faizi %7,21'e çıktı."
   },
   {
-   "en": "Oil fell more than three percent after Trump said there was no immediate plan for military action against Iran.",
-   "tr": "Trump'ın İran'a karşı yakın zamanda askerî adım planlanmadığını söylemesinin ardından petrol %3'ten fazla düştü."
+   "en": "U.S. crude oil ended a choppy week down just zero point four percent, even after another tanker was hit off Oman.",
+   "tr": "ABD ham petrolü, Umman açıklarında bir tanker daha vurulmasına rağmen dalgalı haftayı yalnız %0,4 düşüşle bitirdi."
   },
   {
-   "en": "New home sales dropped eleven point one percent in November, to the slowest pace since twenty twenty-two.",
-   "tr": "Yeni konut satışları kasımda %11,1 azalarak 2022'den bu yana en yavaş hıza indi."
+   "en": "SoftBank has reportedly paused plans to list SB Energy, the company behind a huge data center project in Ohio.",
+   "tr": "Habere göre SoftBank, Ohio'daki dev veri merkezi projesini yürüten SB Energy'yi borsaya açma planına ara verdi."
   },
   {
-   "en": "The stock market closes early today, at one p.m. Eastern, and stays closed tomorrow for Christmas.",
-   "tr": "Borsalar bugün ABD Doğu saatiyle 13:00'te erken kapanıyor, yarın da Noel nedeniyle kapalı."
+   "en": "U.S. stock markets are closed today for Christmas and reopen on Monday.",
+   "tr": "ABD borsaları bugün Noel nedeniyle kapalı, pazartesi yeniden açılıyor."
   },
   {
    "en": "This is news, not investment advice. Have a good day.",
@@ -237,60 +249,56 @@
  ],
  "sources": [
   {
-   "title": "LaPresse: Ticaret ateşkesi",
-   "url": "https://uk.lapresse.it/world-en/2026/12/24/china-confirms-the-extension-of-the-trade-truce-with-the-us/"
+   "title": "Al Jazeera: Çip yasası ve Çin'in tepkisi",
+   "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
   },
   {
-   "title": "Entrepreneur Asia Pacific: Ateşkesin ayrıntıları",
-   "url": "https://apac.entrepreneur.com/business-news/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions"
+   "title": "Axios: Trump'ın imza açıklaması",
+   "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
   },
   {
-   "title": "AP / BNN Bloomberg: Çarşamba kapanışı",
-   "url": "https://www.bnnbloomberg.ca/markets/dow-jones/2026/12/23/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/"
+   "title": "AP / Springfield News-Sun: Perşembe kapanışı",
+   "url": "https://www.springfieldnewssun.com/nation-world/us-stocks-rise-to-the-finish-of-a-second-straight-winning-week/article_1f1104d7-1579-52eb-b4f2-0309bf1adcdf.html"
   },
   {
-   "title": "24/7 Wall St.: Trump ve çip yasası",
-   "url": "https://247wallst.com/investing/2026/12/23/trump-says-the-china-chip-bill-could-send-chip-stocks-down-very-substantially"
+   "title": "Motley Fool: Perşembe seansı",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-stocks-keep-climbing-as-easing-trade-tensions-fuel-a-santa-claus-rally/"
   },
   {
-   "title": "Reuters / GV Wire: Petrol",
-   "url": "https://gvwire.com/2026/12/23/oil-prices-settle-3-lower-after-trump-rules-out-immediate-military-action-against-iran/"
+   "title": "Freddie Mac / GlobeNewswire: Konut kredisi faizi",
+   "url": "https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html"
   },
   {
-   "title": "HousingWire: Yeni konut satışları",
-   "url": "https://www.housingwire.com/articles/new-home-sales-november-2026-lowest-since-2022/"
+   "title": "The National: Petrol",
+   "url": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/"
   },
   {
-   "title": "Reuters / WTVB: İşsizlik başvuruları",
-   "url": "https://wtvbam.com/2026/12/23/us-weekly-jobless-claims-unchanged-at-historically-low-levels/"
+   "title": "Billionaires.Africa: SB Energy",
+   "url": "https://www.billionaires.africa/2026/12/25/japanese-billionaire-masayoshi-sons-sb-energy-shelves-ipo-amid-500-billion-ohio-bet/"
   },
   {
-   "title": "Reuters / WHBL: Imperial Brands teklifi",
-   "url": "https://whbl.com/2026/12/24/imperial-provisionally-backs-final-38-5-billion-altria-japan-tobacco-offer/"
+   "title": "PBS NewsHour: Meta gözlükleri",
+   "url": "https://www.pbs.org/newshour/world/dutch-court-orders-immediate-ban-on-sale-of-meta-glasses-in-the-netherlands-over-privacy-concerns"
   },
   {
-   "title": "Calcalist: Palo Alto ve Terra",
-   "url": "https://www.calcalistech.com/ctechnews/article/cn64e4wv6"
+   "title": "WBNG: New York veri merkezi yasası",
+   "url": "https://www.wbng.com/2026/12/24/hochul-signs-compromise-bill-regulating-massive-ai-data-centers-through-2027/"
   },
   {
-   "title": "TechCrunch: Tesla Cybercab",
-   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/"
+   "title": "AFP / Malay Mail: Megaspeed",
+   "url": "https://www.malaymail.com/news/singapore/2026/12/24/megaspeed-faces-criminal-proceeds-charges-in-singapore-as-nvidia-chip-scandal-widens/248351"
   },
   {
-   "title": "Motley Fool: Anthropic hissesi",
-   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/23/stock-market-today-dec-23-anthropic-rises-on-bullish-sentiment-from-wall-street-analysts/"
+   "title": "Mastercard: Bayram satışları",
+   "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/december/holiday-retail-2026-spending-pulse.html"
   },
   {
-   "title": "Newsquawk: 24 Aralık sabah özeti",
-   "url": "https://www.newsquawk.com/headlines/daily-us-opening-news---24th-december-2026"
+   "title": "Finviz: Ekonomik takvim",
+   "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-28"
   },
   {
-   "title": "Kagels Trading: Ekonomik takvim",
-   "url": "https://kagels-trading.com/blog/economic-calendar/"
-  },
-  {
-   "title": "Market Catalysts: Ekonomik takvim",
-   "url": "https://www.marketcatalysts.net/"
+   "title": "BLS: Ocak veri takvimi",
+   "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
   }
  ]
 }
