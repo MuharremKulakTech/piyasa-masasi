@@ -1,137 +1,144 @@
 {
- "date": "2026-12-28",
- "asOfLabel": "28 Ara 2026 Pazartesi · 08:24 (ABD Doğu)",
- "headline": "ABD'nin Küba saldırısı ve çip yasası, Wall Street'te yılın son haftasını gergin başlatıyor",
- "summary": "ABD gece Havana'da askerî hedefleri vurdu. Trump, çip ihracatı yasasını imzalamayacağını ama yürürlüğe girmesine izin vereceğini açıkladı. İki haber vadeli işlemleri aşağı çekti; en çok çip hisseleri geriledi. Petrol ise neredeyse yerinde sayıyor.",
+ "date": "2026-12-29",
+ "asOfLabel": "29 Ara 2026 Salı · 08:23 (ABD Doğu)",
+ "headline": "Tahvil faizi yeniden %5'i aştı, Wall Street güne temkinli hazırlanıyor",
+ "summary": "10 yıllık tahvil faizi yükselirken vadeli işlemler sabah erken saatlerde hafif ekside. Küba, ABD ile diplomatik ilişkilerini kesti; İran'ın doğrudan görüşmeyi reddetmesi petrolü yukarı itti. Yatırımcılar yarın yayımlanacak Fed tutanaklarını bekliyor.",
  "news": [
   {
-   "title": "ABD, Küba'da askerî hedefleri vurdu",
-   "summary": "F-35 savaş uçakları gece 02.00'de Havana'da askerî bir tesisi ve tersaneyi hedef aldı. Trump, amacın Küba'nın insansız hava aracı ve füze programını yok etmek olduğunu söylüyor. Küba saldırıyı hukuka aykırı buluyor ve karşılık vereceğini belirtiyor. CBS'e konuşan yetkililere göre operasyon sınırlıydı, yeni bir saldırı planlanmıyor.",
-   "impact": "down",
-   "sector": "Savunma",
-   "tickers": [],
-   "source": "Al Jazeera",
-   "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
-  },
-  {
-   "title": "Trump çip yasasını imzalamıyor ama yürürlüğe girmesine izin veriyor",
-   "summary": "Perşembe günü imzalayacağını söyleyen Trump fikir değiştirdi. Yasa imzasız olarak 1 Ocak'ta yürürlüğe girecek ve en güçlü yapay zekâ çiplerinin Çin'e satışına izin verilmesini yasaklayacak. Pekin karşılık vereceğini açıklamıştı. Açılış öncesinde Nvidia yaklaşık %2,5, Micron %3,3 geriledi.",
-   "impact": "down",
-   "sector": "Çip",
-   "tickers": [
-    "NVDA",
-    "MU",
-    "AMD",
-    "INTC"
-   ],
-   "source": "Stock Analysis",
-   "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/"
-  },
-  {
-   "title": "Wall Street yılın son haftasına satışla hazırlanıyor",
-   "summary": "Sabah erken saatlerde S&P 500 vadeli işlemleri yaklaşık %0,6, Nasdaq 100 vadeli işlemleri yaklaşık %1 ekside. Baskının iki nedeni var: Küba saldırısı ve çip yasası. Oysa üç ana endeks de perşembe gününü artıda kapatmıştı. Tatil haftasında işlem hacmi düşük olduğundan fiyat hareketleri sertleşebilir.",
+   "title": "Wall Street haftaya hafif düşüşle başladı",
+   "summary": "S&P 500 pazartesi günü %0,16, Nasdaq %0,38 geriledi. Küba saldırısı ve çip yasası sabah sert satış getirdi, ancak kayıpların çoğu gün içinde silindi. Çip hisseleri de günü hafif artıda bitirdi. Kruvaziyer şirketleri gerilerken nadir toprak üreticileri yükseldi. Tatil haftası nedeniyle işlem hacmi ortalamanın altında kaldı.",
    "impact": "down",
    "sector": "Borsa",
-   "tickers": [],
-   "source": "Reuters (WHTC)",
-   "url": "https://whtc.com/2026/12/28/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite/"
-  },
-  {
-   "title": "Hazine bugün 139 milyar dolarlık tahvil satıyor",
-   "summary": "ABD Hazinesi 2 ve 5 yıl vadeli tahvil ihaleleri düzenliyor. 10 yıllık tahvil faizi %5 dolayında; bu oran konut kredisinden şirket borcuna kadar pek çok faizi etkiliyor. Vadeli işlemler, Fed'in ocakta faizi yeniden artırmasına yaklaşık %85 olasılık veriyor. Aralık toplantısının tutanakları çarşamba günü çıkacak.",
-   "impact": "neutral",
-   "sector": "Makro",
-   "tickers": [],
-   "source": "FinancialMarkets.com",
-   "url": "https://www.financialmarkets.com/article/the-treasury-sells-139-billion-of-two--and-five-year-notes-today-the-morning-bro"
-  },
-  {
-   "title": "Petrol iki zıt haber arasında yerinde sayıyor",
-   "summary": "Reuters'a konuşan üst düzey bir İranlı yetkili, ABD Başkan Yardımcısı Vance'in doğrudan görüşme önerdiğini, Tahran'ın henüz yanıt vermediğini söyledi. Öte yandan pazar günü Umman açıklarında bir tanker daha vuruldu. Brent petrolün varili sabah 90 dolar civarında, neredeyse değişmeden işlem gördü.",
-   "impact": "neutral",
-   "sector": "Enerji",
-   "tickers": [],
-   "source": "Reuters (Business Recorder)",
-   "url": "https://www.brecorder.com/news/40455589/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks"
-  },
-  {
-   "title": "Nadir toprak şirketleri Çin beklentisiyle yükseliyor",
-   "summary": "Çin'in, çip yasasına nadir toprak ihracatını daha da kısarak yanıt vermeyi değerlendirdiği bildirilmişti. Bu metaller mıknatıs ve elektronik üretiminde kullanılıyor. Pekin ayrıca kota aşımı gibi ihlaller için ceza ölçütleri yayımladı. ABD'li üreticilerden USA Rare Earth ve Critical Metals açılış öncesinde bir ara %10'dan fazla yükseldi.",
-   "impact": "up",
-   "sector": "Borsa",
    "tickers": [
+    "CCL",
+    "RCL",
     "USAR",
     "CRML"
    ],
-   "source": "TradingKey",
-   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262362912-china-tightens-rare-earth-oversight-us-miners-surge-tradingkey"
+   "source": "Free Malaysia Today",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite"
   },
   {
-   "title": "SK hynix yeni nesil yapay zekâ belleğinde öne geçti",
-   "summary": "Güney Koreli üretici, HBM4E adlı belleğin seri üretimine planladığından erken başladığını duyurdu. Bu bellekler yapay zekâ çiplerine çok hızlı veri taşıyor. Samsung'un hedefinin mart olduğu bildiriliyor. İlk ürünler müşteri testlerine gidecek; büyük teslimatların ne zaman başlayacağı açıklanmadı.",
+   "title": "Tahvil faizi yeniden %5'in üstünde, bugün yeni ihale var",
+   "summary": "ABD'nin 10 yıllık tahvil faizi salı sabahı %5,10'a yaklaştı. Pazartesi günkü 2 ve 5 yıllık ihalelerde faiz beklenenden yüksek çıktı; bu, talebin zayıf kaldığını gösteriyor. Hazine bugün 44 milyar dolarlık 7 yıllık tahvil satacak. Fed'in aralık toplantısının tutanakları ise yarın yayımlanacak.",
+   "impact": "down",
+   "sector": "Makro",
+   "tickers": [],
+   "source": "WOL",
+   "url": "https://www.wol.com/2026/12/29/treasury-yields-rise-as-investors-await-fed-minutes/"
+  },
+  {
+   "title": "Küba, ABD ile diplomatik ilişkilerini kesti",
+   "summary": "Havana, pazartesi günkü hava saldırısının ardından bu kararı aldı ve saldırıyı uluslararası hukukun ihlali saydı. Trump operasyonu “birinci aşama” diye niteledi ve devamının gelebileceğini söyledi; bir ABD yetkilisi ise yeni saldırı planlanmadığını belirtti. Kongre'de Demokratlar ve bazı Cumhuriyetçiler operasyonu eleştirdi, bazı Cumhuriyetçiler destekledi.",
+   "impact": "down",
+   "sector": "Savunma",
+   "tickers": [],
+   "source": "NBC New York",
+   "url": "https://www.nbcnewyork.com/news/national-international/live-updates-us-launches-strike-against-cuba/6589034/?cardId=1%3A1%3A11694084"
+  },
+  {
+   "title": "İran doğrudan görüşmeyi reddetti, petrol yükseldi",
+   "summary": "Tahran, ABD'nin önerisinin yaptırımları ve deniz ablukasını ilk aşamada kapsam dışı bıraktığını söyleyerek teklifi geri çevirdi. Umman açıklarında pazartesi günü iki tanker daha vuruldu. Brent petrol salı sabahı %1'den fazla artarak 91 dolar civarına çıktı. Petrolün pahalanması akaryakıt ve taşıma maliyetlerini artırabilir.",
    "impact": "up",
+   "sector": "Enerji",
+   "tickers": [],
+   "source": "Quartz",
+   "url": "https://qz.com/oil-prices-iran-rejects-us-direct-talks-122926"
+  },
+  {
+   "title": "Haber: OpenAI dördüncü çeyrekte kendi hedeflerinin altında kaldı",
+   "summary": "Financial Times'a dayandırılan haberlere göre şirket son çeyrekte 13,5 milyar dolar nakit harcadı ve gelir artışı yaz aylarından bu yana yavaşladı. OpenAI'a bilgi işlem gücü sağlayan CoreWeave, Nebius ve Oracle pazartesi açılış öncesinde %3 ile %5 arasında geriledi. Haber, büyük yapay zekâ harcamalarının nasıl karşılanacağı sorusunu yeniden gündeme getirdi.",
+   "impact": "down",
    "sector": "Yapay zekâ",
    "tickers": [
-    "NVDA",
-    "MU"
+    "CRWV",
+    "NBIS",
+    "ORCL"
    ],
-   "source": "Tom's Hardware",
-   "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
+   "source": "FinanceFeeds",
+   "url": "https://financefeeds.com/coreweave-stock-falls-openai-misses-q4-targets/"
   },
   {
-   "title": "Coinbase'deki hırsızlık, bir çeyreğin faaliyet kârını aşıyor",
-   "summary": "Blok zinciri analizcilerinin yaklaşık 86 milyon dolarlık tahmini, şirketin eylülde biten çeyrekteki 61,7 milyon dolarlık faaliyet kârından fazla. Yine de tutar, şirketin nakdinin yaklaşık %1'i. Coinbase kesin rakamı doğrulamadı; müşteri parasının etkilenmediğini ve çalınanı geri almaya çalıştığını söylüyor.",
+   "title": "Pentagon, Çinli bellek üreticisi CXMT'yi listesinden çıkarıyor",
+   "summary": "CXMT, Çin ordusuyla bağlantılı sayılan şirketler listesinden çıkıyor. Karar, bir temyiz mahkemesinin başka bir Çinli şirketin davasında Pentagon'un yöntemini kusurlu bulmasının ardından geldi. Pentagon, şirketi yeniden listeye alma hakkını saklı tutuyor. CXMT, Çin'in en büyük DRAM bellek üreticisi; DRAM bilgisayar ve telefonlarda kullanılan çalışma belleği.",
+   "impact": "neutral",
+   "sector": "Çip",
+   "tickers": [
+    "MU"
+   ],
+   "source": "International Business Times UK",
+   "url": "https://www.ibtimes.co.uk/pentagon-remove-cxmt-military-companies-list-1841451"
+  },
+  {
+   "title": "Tesla teslimat raporu öncesinde geriledi",
+   "summary": "Hisse pazartesi günü %3'e yakın değer kaybetti. Analistler dördüncü çeyrek için ortalama 479.600 teslimat bekliyor; 2023'teki yıllık rekora ulaşmak için yaklaşık 483.900 araç gerekiyor. Tesla ayrıca boş bir Cybercab'in 15 Aralık'ta bariyere çarpmasının ardından Austin'in iki banliyösünde yolculukları durdurdu.",
+   "impact": "down",
+   "sector": "Teknoloji",
+   "tickers": [
+    "TSLA"
+   ],
+   "source": "International Business Times Australia",
+   "url": "https://www.ibtimes.com.au/tesla-shares-fall-deliveries-robotaxi-setback-1882131"
+  },
+  {
+   "title": "IonQ orta ölçekli şirketler endeksine giriyor",
+   "summary": "Kuantum bilgisayar şirketi IonQ, 4 Ocak'ta S&P MidCap 400 endeksine katılacak. Aynı gün Flex'ten ayrılan Axiom Solutions da S&P 500'e girecek. Endeksi izleyen fonlar yeni üyelerin hisselerini portföylerine eklemek zorunda olduğu için bu değişiklikler işlem hacmini artırabilir.",
+   "impact": "up",
+   "sector": "Kuantum",
+   "tickers": [
+    "IONQ",
+    "AXM",
+    "FLEX"
+   ],
+   "source": "StockTitan",
+   "url": "https://www.stocktitan.net/news/AXM/flex-set-to-join-s-p-500-ion-q-to-join-s-p-mid-cap-400-others-to-o964a0yecpr1.html"
+  },
+  {
+   "title": "Coinbase saldırganı aylarca prova yapmış",
+   "summary": "Blok zinciri analiz şirketi BitOK'a göre saldırgan, 25 Aralık'taki hırsızlıktan önce Mayıs 2025'ten itibaren 340 deneme işlemi yaptı. BitOK kaybı 87,6 milyon dolar olarak tahmin ediyor; Coinbase bu rakamı doğrulamadı. Şirket hatanın giderildiğini ve müşteri parasının etkilenmediğini söylüyor. Açığın ayrıntıları diğer borsalarla da paylaşıldı.",
    "impact": "down",
    "sector": "Kripto",
    "tickers": [
     "COIN"
    ],
-   "source": "CoinDesk",
-   "url": "https://www.coindesk.com/markets/2026/12/28/coinbase-s-estimated-usd86-million-christmas-theft-topped-its-quarterly-operating-earnings"
+   "source": "crypto.news",
+   "url": "https://crypto.news/coinbase-hacker-probed-crypto-exchanges-19-months/"
   }
  ],
  "bigcaps": [
   {
    "ticker": "NVDA",
    "name": "Nvidia",
-   "note": "Çip yasası 1 Ocak'ta yürürlüğe girince en güçlü çiplerinin Çin'e satışı için izin verilemeyecek. Hisse açılış öncesinde yaklaşık %2,5 geriledi."
-  },
-  {
-   "ticker": "MU",
-   "name": "Micron",
-   "note": "Çip yasası haberinin ardından açılış öncesinde büyük çip şirketleri arasında en çok gerileyenlerden biri oldu. Rakibi SK hynix de yeni nesil belleğin üretimine başladığını duyurdu."
+   "note": "Pazartesi sabahı çip yasası haberiyle geriledi, ancak kaybını geri alarak günü neredeyse değişmeden kapattı."
   },
   {
    "ticker": "TSLA",
    "name": "Tesla",
-   "note": "Dördüncü çeyrek teslimat raporu 2 Ocak'ta bekleniyor. 2023'teki yıllık rekorun aşılması için bu çeyrekte yaklaşık 484 binden fazla araç teslim edilmesi gerekiyor."
+   "note": "Dördüncü çeyrek teslimat raporunun 2 Ocak'ta yayımlanması bekleniyor. Cybercab yolculukları Austin'in iki banliyösünde durduruldu."
+  },
+  {
+   "ticker": "ORCL",
+   "name": "Oracle",
+   "note": "OpenAI'ın iç hedeflerinin altında kaldığı haberi, şirkete bilgi işlem gücü sağlayan Oracle'ı da etkiledi. Hisse pazartesi açılış öncesinde yaklaşık %3 geriledi."
+  },
+  {
+   "ticker": "INTC",
+   "name": "Intel",
+   "note": "Salı sabahı açılış öncesinde yaklaşık %1 geriledi. Aynı saatlerde AMD ve Broadcom da hafif ekside işlem gördü."
   },
   {
    "ticker": "COIN",
    "name": "Coinbase",
-   "note": "25 Aralık'taki hırsızlıktan sonraki ilk işlem günü. Hisse açılış öncesinde %4'ten fazla geriledi."
-  },
-  {
-   "ticker": "RCL",
-   "name": "Royal Caribbean",
-   "note": "Küba saldırısı Karayipler'de seyahatin aksayacağı kaygısını doğurdu. Kruvaziyer ve havayolu hisseleri açılış öncesinde geriledi."
+   "note": "Hırsızlığın ardından gelen ilk işlem gününde hisse %3'ten fazla düştü. Bitcoin'in gerilemesi diğer kripto bağlantılı hisseleri de aşağı çekti."
   }
  ],
  "calendar": [
   {
-   "day": "Pazartesi 28 Ara",
-   "items": [
-    "08:30: Mal ticareti ve stoklar, öncü veri (Kasım)",
-    "10:30: Dallas Fed imalat endeksi (Aralık)",
-    "11:30: 2 yıllık tahvil ihalesi",
-    "13:00: 5 yıllık tahvil ihalesi"
-   ]
-  },
-  {
    "day": "Salı 29 Ara",
    "items": [
     "09:00: Konut fiyat endeksleri (Ekim)",
-    "13:00: 7 yıllık tahvil ihalesi"
+    "10:30: Dallas Fed hizmet endeksi (Aralık)",
+    "13:00: 7 yıllık tahvil ihalesi (44 milyar dolar)"
    ]
   },
   {
@@ -161,6 +168,12 @@
    "day": "Cumartesi 2 Oca",
    "items": [
     "Tesla'nın 4. çeyrek teslimat raporu bekleniyor (tarih kesinleşmedi)"
+   ]
+  },
+  {
+   "day": "Pazartesi 4 Oca",
+   "items": [
+    "Açılıştan önce: IonQ, S&P MidCap 400 endeksine; Axiom Solutions, S&P 500'e giriyor"
    ]
   },
   {
@@ -216,110 +229,102 @@
  ],
  "audio": [
   {
-   "en": "Good morning. Here is the U.S. market summary for Monday, December twenty-eighth.",
-   "tr": "Günaydın. 28 Aralık Pazartesi gününün ABD piyasa özeti."
+   "en": "Good morning. Here is the U.S. market summary for Tuesday, December twenty-ninth.",
+   "tr": "Günaydın. 29 Aralık Salı gününün ABD piyasa özeti."
   },
   {
-   "en": "The United States struck military targets in Havana, Cuba, overnight. Officials say the operation was limited.",
-   "tr": "ABD gece Küba'nın başkenti Havana'da askerî hedefleri vurdu. Yetkililer operasyonun sınırlı olduğunu söylüyor."
+   "en": "Bond yields are rising again, and stock futures are slightly lower.",
+   "tr": "Tahvil faizleri yeniden yükseliyor, vadeli işlemler hafif ekside."
   },
   {
-   "en": "Cuba calls the strike illegal and says it will respond.",
-   "tr": "Küba saldırıyı hukuka aykırı buluyor ve karşılık vereceğini söylüyor."
+   "en": "Wall Street slipped on Monday. The S&P 500 lost about zero point two percent.",
+   "tr": "Wall Street pazartesi günü hafif geriledi. S&P 500 yaklaşık %0,2 düştü."
   },
   {
-   "en": "President Trump will not sign the chip export bill, but he will let it become law on January first.",
-   "tr": "Başkan Trump çip ihracatı yasasını imzalamayacak ama 1 Ocak'ta yürürlüğe girmesine izin verecek."
+   "en": "Chip stocks fell early in the day but closed slightly higher.",
+   "tr": "Çip hisseleri günün başında düştü ama günü hafif artıda kapattı."
   },
   {
-   "en": "The law blocks sales of the most powerful A.I. chips to China. Nvidia and Micron fell before the open.",
-   "tr": "Yasa, en güçlü yapay zekâ çiplerinin Çin'e satışını engelliyor. Nvidia ve Micron açılış öncesinde geriledi."
+   "en": "The ten-year Treasury yield is close to five point one percent.",
+   "tr": "10 yıllık tahvil faizi %5,1'e yakın."
   },
   {
-   "en": "Stock futures are lower this morning. Nasdaq 100 futures are down about one percent.",
-   "tr": "Vadeli işlemler bu sabah ekside. Nasdaq 100 vadeli işlemleri yaklaşık %1 düşüyor."
+   "en": "The Treasury sells forty-four billion dollars of seven-year notes today. Fed minutes come out tomorrow.",
+   "tr": "Hazine bugün 44 milyar dolarlık 7 yıllık tahvil satıyor. Fed tutanakları yarın yayımlanıyor."
   },
   {
-   "en": "The Treasury is selling one hundred thirty-nine billion dollars of notes today. The ten-year yield is around five percent.",
-   "tr": "Hazine bugün 139 milyar dolarlık tahvil satıyor. 10 yıllık tahvil faizi %5 dolayında."
+   "en": "Cuba has cut diplomatic ties with the United States after Monday's air strike.",
+   "tr": "Küba, pazartesi günkü hava saldırısının ardından ABD ile diplomatik ilişkilerini kesti."
   },
   {
-   "en": "Oil is little changed. Brent crude is around ninety dollars a barrel.",
-   "tr": "Petrol pek değişmedi. Brent petrolün varili 90 dolar civarında."
+   "en": "Iran rejected direct talks with Washington. Brent crude rose to about ninety-one dollars a barrel.",
+   "tr": "İran, Washington ile doğrudan görüşmeyi reddetti. Brent petrolün varili 91 dolar civarına çıktı."
   },
   {
-   "en": "An Iranian official says Washington has offered direct talks. Tehran has not answered yet.",
-   "tr": "İranlı bir yetkili, Washington'ın doğrudan görüşme önerdiğini söylüyor. Tahran henüz yanıt vermedi."
+   "en": "OpenAI reportedly missed its own targets for the fourth quarter.",
+   "tr": "Habere göre OpenAI, dördüncü çeyrekte kendi hedeflerinin altında kaldı."
   },
   {
-   "en": "The minutes of the Fed's December meeting come out on Wednesday.",
-   "tr": "Fed'in aralık toplantısının tutanakları çarşamba günü yayımlanıyor."
+   "en": "Shares of its suppliers CoreWeave, Nebius and Oracle fell before the open on Monday.",
+   "tr": "Tedarikçileri CoreWeave, Nebius ve Oracle'ın hisseleri pazartesi açılış öncesinde geriledi."
   },
   {
-   "en": "This is news, not investment advice. Have a good day.",
-   "tr": "Bunlar haberdir, yatırım tavsiyesi değildir. İyi günler."
+   "en": "That is the summary for today. This is news, not investment advice.",
+   "tr": "Bugünün özeti bu kadar. Bu bir haberdir, yatırım tavsiyesi değildir."
   }
  ],
  "sources": [
   {
-   "title": "Al Jazeera: ABD, Küba'da askerî hedefleri vurdu",
-   "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba"
+   "title": "Free Malaysia Today: Wall Street haftaya hafif düşüşle başladı",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/29/wall-street-ends-lower-as-cuba-attack-dampens-risk-appetite"
   },
   {
-   "title": "Stock Analysis: Trump çip yasasını imzalamıyor ama yürürlüğe girmesine izin veriyor",
-   "url": "https://stockanalysis.com/news/chip-stocks-fall-premarket-chip-bill-law/"
+   "title": "WOL: Tahvil faizi yeniden %5'in üstünde, bugün yeni ihale var",
+   "url": "https://www.wol.com/2026/12/29/treasury-yields-rise-as-investors-await-fed-minutes/"
   },
   {
-   "title": "Reuters (WHTC): Wall Street yılın son haftasına satışla hazırlanıyor",
-   "url": "https://whtc.com/2026/12/28/us-stock-futures-fall-as-cuba-strikes-looming-chip-curbs-sap-risk-appetite/"
+   "title": "NBC New York: Küba, ABD ile diplomatik ilişkilerini kesti",
+   "url": "https://www.nbcnewyork.com/news/national-international/live-updates-us-launches-strike-against-cuba/6589034/?cardId=1%3A1%3A11694084"
   },
   {
-   "title": "FinancialMarkets.com: Hazine bugün 139 milyar dolarlık tahvil satıyor",
-   "url": "https://www.financialmarkets.com/article/the-treasury-sells-139-billion-of-two--and-five-year-notes-today-the-morning-bro"
+   "title": "Quartz: İran doğrudan görüşmeyi reddetti, petrol yükseldi",
+   "url": "https://qz.com/oil-prices-iran-rejects-us-direct-talks-122926"
   },
   {
-   "title": "Reuters (Business Recorder): Petrol iki zıt haber arasında yerinde sayıyor",
-   "url": "https://www.brecorder.com/news/40455589/brent-futures-edge-lower-as-hopes-of-us-iran-talks-offset-tanker-attacks"
+   "title": "FinanceFeeds: Haber: OpenAI dördüncü çeyrekte kendi hedeflerinin altında kaldı",
+   "url": "https://financefeeds.com/coreweave-stock-falls-openai-misses-q4-targets/"
   },
   {
-   "title": "TradingKey: Nadir toprak şirketleri Çin beklentisiyle yükseliyor",
-   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262362912-china-tightens-rare-earth-oversight-us-miners-surge-tradingkey"
+   "title": "International Business Times UK: Pentagon, Çinli bellek üreticisi CXMT'yi listesinden çıkarıyor",
+   "url": "https://www.ibtimes.co.uk/pentagon-remove-cxmt-military-companies-list-1841451"
   },
   {
-   "title": "Tom's Hardware: SK hynix yeni nesil yapay zekâ belleğinde öne geçti",
-   "url": "https://www.tomshardware.com/pc-components/dram/sk-hynix-starts-hbm4e-mass-production-months-ahead-of-samsungs-reported-march-target-32gb-stacks-use-eight-dram-dies-instead-of-12-as-ai-chipmakers-chase-supply"
+   "title": "International Business Times Australia: Tesla teslimat raporu öncesinde geriledi",
+   "url": "https://www.ibtimes.com.au/tesla-shares-fall-deliveries-robotaxi-setback-1882131"
   },
   {
-   "title": "CoinDesk: Coinbase'deki hırsızlık, bir çeyreğin faaliyet kârını aşıyor",
-   "url": "https://www.coindesk.com/markets/2026/12/28/coinbase-s-estimated-usd86-million-christmas-theft-topped-its-quarterly-operating-earnings"
+   "title": "StockTitan: IonQ orta ölçekli şirketler endeksine giriyor",
+   "url": "https://www.stocktitan.net/news/AXM/flex-set-to-join-s-p-500-ion-q-to-join-s-p-mid-cap-400-others-to-o964a0yecpr1.html"
   },
   {
-   "title": "ABC News: Trump'ın çip yasası kararı",
-   "url": "https://abcnews.com/Politics/trump-sign-chip-export-control-bill-become-law/story?id=139199507"
+   "title": "crypto.news: Coinbase saldırganı aylarca prova yapmış",
+   "url": "https://crypto.news/coinbase-hacker-probed-crypto-exchanges-19-months/"
   },
   {
-   "title": "Investing.com: Açılış öncesi hareket eden hisseler",
-   "url": "https://investing.com/news/stock-market-news/premarket-movers--nvidia-micron-fall-usa-rare-earth-jumps-5104498"
+   "title": "WTAQ (Reuters): Vadeli işlemler ve açılış öncesi hareketler",
+   "url": "https://wtaq.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/"
   },
   {
-   "title": "TradingKey: Haftanın takvimi ve Tesla teslimatları",
-   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262362136-week-ahead-fed-minutes-tesla-deliveries-spacex-launches-year-end-options-roll-tradingkey"
+   "title": "Eurasia Business News: Pazartesi seansının özeti",
+   "url": "https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-28-2026-cuba-strike-and-chip-bill-send-dow-and-nasdaq-lower/"
+  },
+  {
+   "title": "Axios: Kongre'den Küba saldırısına tepkiler",
+   "url": "https://www.axios.com/2026/12/28/trump-cuba-strikes-congress-reactions"
   },
   {
    "title": "Finviz: Ekonomik takvim",
    "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-28"
-  },
-  {
-   "title": "Admiral Markets: Ocak bilanço tarihleri",
-   "url": "https://admiralmarkets.com/analytics/traders-blog/earnings-season-january-2027"
-  },
-  {
-   "title": "Admiral Markets: 4-8 Ocak takvimi",
-   "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
-  },
-  {
-   "title": "BLS: Ocak veri takvimi",
-   "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
   }
  ]
 }
