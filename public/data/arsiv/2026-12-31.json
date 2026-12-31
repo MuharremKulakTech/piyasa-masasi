@@ -1,0 +1,339 @@
+{
+ "date": "2026-12-31",
+ "asOfLabel": "31 Ara 2026 Perşembe · 08:24 (ABD Doğu)",
+ "headline": "Yılın son işlem gününde petrol sıçradı, vadeli işlemler ekside",
+ "summary": "Wall Street çarşamba günü üçüncü kez üst üste düştü; Fed tutanakları yeni faiz artışlarına işaret etti. Perşembe sabahı petrol, ABD'nin İran'a yeni saldırıları değerlendirdiği haberiyle yaklaşık %6 yükseldi. ABD, ithal rafine bakıra yarından itibaren %15 gümrük vergisi uygulayacak. Vadeli işlemler açılış öncesinde yaklaşık %0,4 ekside.",
+ "news": [
+  {
+   "title": "Wall Street üçüncü günü de düşüşle kapattı",
+   "summary": "S&P 500 çarşamba günü yaklaşık %0,8, Dow Jones yaklaşık %1 geriledi. On bir sektörün hepsi ekside kaldı; Nvidia %2,5 düştü. Fed tutanaklarının yeni faiz artışlarına işaret etmesi satışlarda etkili oldu. S&P 500 yılın son gününe yine de %7 civarında yıllık kazançla giriyor.",
+   "impact": "down",
+   "sector": "Borsa",
+   "tickers": [
+    "NVDA",
+    "META",
+    "MU"
+   ],
+   "source": "Eurasia Business News",
+   "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+  },
+  {
+   "title": "Fed tutanakları: Üyelerin neredeyse tamamı yeni faiz artışı bekliyor",
+   "summary": "Fed'in 8-9 Aralık toplantısının tutanaklarına göre üyelerin neredeyse tamamı faizin biraz daha yükselmesini uygun görüyor. Birkaç üye yarım puanlık artışa da sıcak baktı, ancak çeyrek puanlık artışı destekledi. Üyeler, enflasyon %2 hedefine doğru ikna edici biçimde inmezse daha büyük adımların gündeme gelebileceğini belirtti.",
+   "impact": "down",
+   "sector": "Makro",
+   "tickers": [],
+   "source": "CEO Economy",
+   "url": "https://ceoeconomy.com/article/fed-minutes-show-nearly-all-officials-back-more-rate-hikes-some-weighe"
+  },
+  {
+   "title": "Petrol, İran haberiyle yaklaşık %6 sıçradı",
+   "summary": "New York Times, Başkan Trump'ın İran'a yeni saldırıları değerlendirdiğini yazdı; henüz verilmiş bir karar yok. Brent petrol perşembe sabahı 89 doların üzerine çıktı. Husilerin Suudi Arabistan'a saldırıları ve yılbaşı öncesinin düşük işlem hacmi de hareketi büyüttü. Petrol, 2021'den bu yana en büyük yıllık artışına gidiyor.",
+   "impact": "up",
+   "sector": "Enerji",
+   "tickers": [],
+   "source": "Business Recorder (Reuters)",
+   "url": "https://www.brecorder.com/news/40456135/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes"
+  },
+  {
+   "title": "ABD ithal rafine bakıra %15 gümrük vergisi getiriyor",
+   "summary": "Vergi 1 Ocak'ta başlıyor ve bir yıl sonra %30'a çıkacak. Cevher, konsantre ve hurda kapsam dışında. ABD'de üretim yapan bakır şirketleri açılış öncesinde yükseldi; Freeport-McMoRan %13'e yakın artıda. Vergi, bakır kullanan sanayi için maliyetin artması anlamına gelebilir.",
+   "impact": "up",
+   "sector": "Makro",
+   "tickers": [
+    "FCX",
+    "SCCO",
+    "HBM",
+    "TECK"
+   ],
+   "source": "Investing.com",
+   "url": "https://uk.investing.com/news/stock-market-news/premarket-movers-copper-miners-cybersecurity-stocks-rally-in-2026-final-session-5056197"
+  },
+  {
+   "title": "10 yıllık tahvil faizi yılı %5'in üzerinde bitirmeye hazırlanıyor",
+   "summary": "ABD'nin 10 yıllık tahvil faizi, petroldeki sıçramayla birlikte perşembe sabahı %5,14 civarına çıktı. Yıl bu düzeyde kapanırsa 2001'den beri ilk kez bir yıl %5'in üzerinde bitmiş olacak. Bu faiz konut kredilerini ve şirketlerin borçlanma maliyetini de etkiliyor.",
+   "impact": "down",
+   "sector": "Makro",
+   "tickers": [],
+   "source": "Quartz",
+   "url": "https://qz.com/treasury-10-year-yield-end-2026-above-5-123126"
+  },
+  {
+   "title": "Haber: FBI, Google'daki kod hırsızlığını araştırıyor",
+   "summary": "Financial Times'a göre Google, iki Gemini modelinin kodunun çalınmasını FBI'a bildirdi. FBI soruşturmayı ne doğruladı ne de yalanladı. Saldırganın, modelin asıl değerli parçası olan eğitilmiş ağırlıkları da alıp almadığı bilinmiyor; Google bu konuda bilgi vermedi. Kamuya açıklanmış bir şüpheli yok.",
+   "impact": "down",
+   "sector": "Yapay zekâ",
+   "tickers": [
+    "GOOGL"
+   ],
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft"
+  },
+  {
+   "title": "Çin'e çip satışını sınırlayan yasa yarın başlıyor",
+   "summary": "Yasa, Nvidia'nın Blackwell sınıfı çiplerinin Çinli alıcılara satışını yasaklıyor. H200 gibi daha alt düzey çipler için izin gerekecek. Çinli kullanıcıların bu çiplere bulut üzerinden erişimine dair kurallar 60 gün içinde yazılacak. Pekin daha önce kararlı karşı adımlar atacağı uyarısını yapmıştı.",
+   "impact": "down",
+   "sector": "Çip",
+   "tickers": [
+    "NVDA",
+    "AMD"
+   ],
+   "source": "H2S Media",
+   "url": "https://news.how2shout.com/chip-export-law-restricted-covered-chips/"
+  },
+  {
+   "title": "SpaceX ve Tesla, Anthropic'in yapay zekâsına yeniden erişiyor",
+   "summary": "New York Times, SpaceX çalışanlarının Grok'u eğitmek için Anthropic'in Claude modelini kullandığını yazdı. Elon Musk haberin anlatımına itiraz etti ve kısa kesintinin veri sahipliğiyle ilgili ayrı bir anlaşmazlıktan kaynaklandığını söyledi. Musk'a göre sorun birkaç günde çözüldü ve Tesla uzun vadeli bir anlaşma imzaladı.",
+   "impact": "neutral",
+   "sector": "Yapay zekâ",
+   "tickers": [
+    "TSLA",
+    "SPCX"
+   ],
+   "source": "Rolling Out",
+   "url": "https://rollingout.com/2026/12/30/spacex-regains-anthropic-ai-access"
+  },
+  {
+   "title": "Şirket birleşmeleri 2026'da 5,2 trilyon dolara ulaştı",
+   "summary": "LSEG verisine göre dünyada birleşme ve satın almaların toplam değeri bu yıl %15 arttı. Artışın büyük bölümü dev anlaşmalardan geldi; en hareketli alan teknoloji oldu. SpaceX'in xAI'ı 250 milyar dolara alması kayıtlardaki en büyük anlaşma. Bankacılar 2027'de de hareketli bir yıl bekliyor.",
+   "impact": "up",
+   "sector": "Finans",
+   "tickers": [
+    "SPCX",
+    "CRWD",
+    "MRVL"
+   ],
+   "source": "The Daily Record (Reuters)",
+   "url": "https://thedailyrecord.com/2026/12/31/megadeals-mergers-acquisitions-2027/"
+  }
+ ],
+ "bigcaps": [
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "note": "Çarşamba günü yaklaşık %2,5 düştü. Blackwell çiplerinin Çin'e satışını yasaklayan yasa yarın yürürlüğe giriyor."
+  },
+  {
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "note": "Financial Times'a göre FBI, iki Gemini modelinin kodunun çalınmasını araştırıyor. Hisse çarşamba günü %1,2 geriledi."
+  },
+  {
+   "ticker": "META",
+   "name": "Meta",
+   "note": "Çarşamba günü %2,3 düşerek büyük teknoloji hisseleri arasında en çok gerileyenlerden biri oldu."
+  },
+  {
+   "ticker": "FCX",
+   "name": "Freeport-McMoRan",
+   "note": "İthal rafine bakıra gümrük vergisi kararının ardından açılış öncesinde %13'e yakın yükseldi."
+  },
+  {
+   "ticker": "CRWD",
+   "name": "CrowdStrike",
+   "note": "Büyük şirketlerdeki güvenlik olaylarının ardından siber güvenlik hisseleri yükseliyor; CrowdStrike açılış öncesinde yaklaşık %3 artıda."
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "note": "Dördüncü çeyrek teslimat raporu 2 Ocak'ta bekleniyor. Şirketin derlediği analist ortalaması yaklaşık 482 bin araç; bu, 2023'teki yıllık rekorun çok az altında bir yıla işaret ediyor."
+  }
+ ],
+ "calendar": [
+  {
+   "day": "Perşembe 31 Ara",
+   "items": [
+    "08:30: Haftalık işsizlik başvuruları",
+    "10:30: Haftalık doğal gaz stokları",
+    "14:00: Tahvil piyasası erken kapanıyor",
+    "16:00: Borsada yılın son kapanışı"
+   ]
+  },
+  {
+   "day": "Cuma 1 Oca",
+   "items": [
+    "Yılbaşı: ABD borsaları kapalı",
+    "Çip ihracatı yasası ve bakır vergisi yürürlüğe giriyor"
+   ]
+  },
+  {
+   "day": "Cumartesi 2 Oca",
+   "items": [
+    "Tesla'nın 4. çeyrek teslimat raporu bekleniyor (tarih kesinleşmedi)"
+   ]
+  },
+  {
+   "day": "Pazartesi 4 Oca",
+   "items": [
+    "10:00: İnşaat harcamaları (Kasım)"
+   ]
+  },
+  {
+   "day": "Salı 5 Oca",
+   "items": [
+    "10:00: ISM imalat endeksi (Aralık)",
+    "10:00: Açık iş sayısı, JOLTS (Kasım)",
+    "13:00: AMD'nin CES basın toplantısı"
+   ]
+  },
+  {
+   "day": "Çarşamba 6 Oca",
+   "items": [
+    "CES teknoloji fuarı Las Vegas'ta başlıyor (9 Ocak'a kadar)",
+    "08:15: ADP özel sektör istihdamı (Aralık)",
+    "Kapanıştan sonra: Constellation Brands bilançosu"
+   ]
+  },
+  {
+   "day": "Perşembe 7 Oca",
+   "items": [
+    "08:30: Haftalık işsizlik başvuruları",
+    "08:30: Dış ticaret dengesi (Kasım)",
+    "10:00: ISM hizmet endeksi (Aralık)"
+   ]
+  },
+  {
+   "day": "Cuma 8 Oca",
+   "items": [
+    "08:30: İstihdam raporu (Aralık)",
+    "10:00: Michigan tüketici güveni (Ocak, ilk veri)"
+   ]
+  },
+  {
+   "day": "Salı 12 Oca",
+   "items": [
+    "Delta Air Lines bilançosu"
+   ]
+  },
+  {
+   "day": "Çarşamba 13 Oca",
+   "items": [
+    "08:30: Tüketici enflasyonu, TÜFE (Aralık)"
+   ]
+  },
+  {
+   "day": "Perşembe 14 Oca",
+   "items": [
+    "08:30: Üretici enflasyonu, ÜFE (Aralık)",
+    "Açılıştan önce: JPMorgan, Morgan Stanley ve Citigroup bilançoları"
+   ]
+  },
+  {
+   "day": "Cuma 15 Oca",
+   "items": [
+    "08:30: Perakende satışlar (Aralık)",
+    "Açılıştan önce: Bank of America bilançosu"
+   ]
+  },
+  {
+   "day": "Çarşamba 27 Oca",
+   "items": [
+    "14:00: Fed faiz kararı"
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "en": "Good morning. Here is the U.S. market summary for Thursday, December thirty-first, the last trading day of the year.",
+   "tr": "Günaydın. Yılın son işlem günü olan 31 Aralık Perşembe gününün ABD piyasa özeti."
+  },
+  {
+   "en": "Wall Street fell for a third day on Wednesday. The S&P 500 lost about zero point eight percent.",
+   "tr": "Wall Street çarşamba günü üçüncü kez üst üste düştü. S&P 500 yaklaşık %0,8 geriledi."
+  },
+  {
+   "en": "The index is still up about seven percent for the year.",
+   "tr": "Endeks yılbaşından bu yana yine de yaklaşık %7 artıda."
+  },
+  {
+   "en": "Minutes from the Federal Reserve show that almost all officials expect more rate hikes.",
+   "tr": "Fed tutanakları, üyelerin neredeyse tamamının yeni faiz artışları beklediğini gösteriyor."
+  },
+  {
+   "en": "Oil jumped about six percent this morning after a report that the U.S. is weighing new strikes on Iran.",
+   "tr": "Petrol, ABD'nin İran'a yeni saldırıları değerlendirdiği haberiyle bu sabah yaklaşık %6 sıçradı."
+  },
+  {
+   "en": "No final decision has been made. Brent crude is above eighty-nine dollars a barrel.",
+   "tr": "Henüz kesin bir karar yok. Brent petrolün varili 89 doların üzerinde."
+  },
+  {
+   "en": "The U.S. will put a fifteen percent tariff on imported refined copper, starting tomorrow.",
+   "tr": "ABD, yarından itibaren ithal rafine bakıra %15 gümrük vergisi uygulayacak."
+  },
+  {
+   "en": "Copper miners rose before the opening bell. Freeport-McMoRan gained nearly thirteen percent.",
+   "tr": "Bakır madencileri açılış öncesinde yükseldi. Freeport-McMoRan %13'e yakın arttı."
+  },
+  {
+   "en": "The ten-year Treasury yield is near five point one four percent. It may end a year above five percent for the first time since two thousand one.",
+   "tr": "10 yıllık tahvil faizi %5,14 civarında. 2001'den beri ilk kez bir yılı %5'in üzerinde bitirebilir."
+  },
+  {
+   "en": "That is the summary for today. This is news, not investment advice.",
+   "tr": "Bugünün özeti bu kadar. Bu bir haberdir, yatırım tavsiyesi değildir."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Eurasia Business News: Wall Street üçüncü günü de düşüşle kapattı",
+   "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
+  },
+  {
+   "title": "CEO Economy: Fed tutanakları: Üyelerin neredeyse tamamı yeni faiz artışı bekliyor",
+   "url": "https://ceoeconomy.com/article/fed-minutes-show-nearly-all-officials-back-more-rate-hikes-some-weighe"
+  },
+  {
+   "title": "Business Recorder (Reuters): Petrol, İran haberiyle yaklaşık %6 sıçradı",
+   "url": "https://www.brecorder.com/news/40456135/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes"
+  },
+  {
+   "title": "Investing.com: ABD ithal rafine bakıra %15 gümrük vergisi getiriyor",
+   "url": "https://uk.investing.com/news/stock-market-news/premarket-movers-copper-miners-cybersecurity-stocks-rally-in-2026-final-session-5056197"
+  },
+  {
+   "title": "Quartz: 10 yıllık tahvil faizi yılı %5'in üzerinde bitirmeye hazırlanıyor",
+   "url": "https://qz.com/treasury-10-year-yield-end-2026-above-5-123126"
+  },
+  {
+   "title": "The Next Web: Haber: FBI, Google'daki kod hırsızlığını araştırıyor",
+   "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft"
+  },
+  {
+   "title": "H2S Media: Çin'e çip satışını sınırlayan yasa yarın başlıyor",
+   "url": "https://news.how2shout.com/chip-export-law-restricted-covered-chips/"
+  },
+  {
+   "title": "Rolling Out: SpaceX ve Tesla, Anthropic'in yapay zekâsına yeniden erişiyor",
+   "url": "https://rollingout.com/2026/12/30/spacex-regains-anthropic-ai-access"
+  },
+  {
+   "title": "The Daily Record (Reuters): Şirket birleşmeleri 2026'da 5,2 trilyon dolara ulaştı",
+   "url": "https://thedailyrecord.com/2026/12/31/megadeals-mergers-acquisitions-2027/"
+  },
+  {
+   "title": "Invezz: Açılış öncesi görünüm",
+   "url": "https://invezz.com/news/2026/12/31/dow-futures-crash-over-290-points-5-things-to-know-before-wall-street-opens/"
+  },
+  {
+   "title": "SRN News (Reuters): Bakır vergisi",
+   "url": "https://srnnews.com/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1/"
+  },
+  {
+   "title": "The Storm Media: Çip yasası ve Pekin'in tutumu",
+   "url": "https://world.storm.mg/articles/1196227"
+  },
+  {
+   "title": "EVXL: Tesla teslimat beklentisi",
+   "url": "https://evxl.co/2026/12/30/tesla-own-q4-consensus-481871-short-of-record-year/"
+  },
+  {
+   "title": "Global-View: Günün takvimi",
+   "url": "https://global-view.com/market-desk/us-session-ahead-year-end-oil-jump/"
+  },
+  {
+   "title": "Admiral Markets: 4-8 Ocak haftasının takvimi",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+  }
+ ]
+}

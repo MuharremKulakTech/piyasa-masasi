@@ -1,153 +1,150 @@
 {
- "date": "2026-12-30",
- "asOfLabel": "30 Ara 2026 Çarşamba · 08:23 (ABD Doğu)",
- "headline": "Teknoloji hisseleri geriledi, piyasa bugün Fed tutanaklarını bekliyor",
- "summary": "Wall Street salı günü büyük teknoloji ve çip hisselerinin etkisiyle ikinci kez üst üste düştü. Çarşamba sabahı erken saatlerde Nasdaq vadeli işlemleri hafif artıda, diğerleri yatay. Google iki yapay zekâ modelinin kodunun çalındığını açıkladı. Fed'in aralık toplantısı tutanakları bugün 14:00'te (ABD Doğu) yayımlanıyor.",
+ "date": "2026-12-31",
+ "asOfLabel": "31 Ara 2026 Perşembe · 08:24 (ABD Doğu)",
+ "headline": "Yılın son işlem gününde petrol sıçradı, vadeli işlemler ekside",
+ "summary": "Wall Street çarşamba günü üçüncü kez üst üste düştü; Fed tutanakları yeni faiz artışlarına işaret etti. Perşembe sabahı petrol, ABD'nin İran'a yeni saldırıları değerlendirdiği haberiyle yaklaşık %6 yükseldi. ABD, ithal rafine bakıra yarından itibaren %15 gümrük vergisi uygulayacak. Vadeli işlemler açılış öncesinde yaklaşık %0,4 ekside.",
  "news": [
   {
-   "title": "Wall Street ikinci günü de ekside kapattı",
-   "summary": "S&P 500 salı günü %0,3, Nasdaq %0,6 geriledi. Düşüşte büyük teknoloji ve çip hisseleri etkili oldu; Micron %4,5 değer kaybetti. Cuma günü yürürlüğe girecek çip ihracatı yasası ve ABD'nin Küba saldırısı da havayı bozdu. S&P 500 yine de yılbaşından bu yana %8 artıda.",
+   "title": "Wall Street üçüncü günü de düşüşle kapattı",
+   "summary": "S&P 500 çarşamba günü yaklaşık %0,8, Dow Jones yaklaşık %1 geriledi. On bir sektörün hepsi ekside kaldı; Nvidia %2,5 düştü. Fed tutanaklarının yeni faiz artışlarına işaret etmesi satışlarda etkili oldu. S&P 500 yılın son gününe yine de %7 civarında yıllık kazançla giriyor.",
    "impact": "down",
    "sector": "Borsa",
    "tickers": [
-    "MU",
-    "GOOGL",
-    "NVDA"
+    "NVDA",
+    "META",
+    "MU"
    ],
-   "source": "Pittsburgh Post-Gazette (AP)",
-   "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/"
+   "source": "Eurasia Business News",
+   "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
   },
   {
-   "title": "Gözler bugün açıklanacak Fed tutanaklarında",
-   "summary": "Fed, 8-9 Aralık toplantısının tutanaklarını bugün 14:00'te (ABD Doğu) yayımlıyor. Kurul o toplantıda faizi oybirliğiyle %4-%4,25 aralığına çıkarmıştı. Piyasa ocak ayında bir artış daha gelmesine %80'in üzerinde olasılık veriyor. Tutanaklar, üyelerin yeni artışlara ne kadar istekli olduğunu gösterebilir.",
-   "impact": "neutral",
+   "title": "Fed tutanakları: Üyelerin neredeyse tamamı yeni faiz artışı bekliyor",
+   "summary": "Fed'in 8-9 Aralık toplantısının tutanaklarına göre üyelerin neredeyse tamamı faizin biraz daha yükselmesini uygun görüyor. Birkaç üye yarım puanlık artışa da sıcak baktı, ancak çeyrek puanlık artışı destekledi. Üyeler, enflasyon %2 hedefine doğru ikna edici biçimde inmezse daha büyük adımların gündeme gelebileceğini belirtti.",
+   "impact": "down",
    "sector": "Makro",
    "tickers": [],
-   "source": "investingLive",
-   "url": "https://investinglive.com/central-banks/fed-minutes-preview-three-things-to-watch-as-markets-bet-on-a-january-rate-hike/"
+   "source": "CEO Economy",
+   "url": "https://ceoeconomy.com/article/fed-minutes-show-nearly-all-officials-back-more-rate-hikes-some-weighe"
   },
   {
-   "title": "Google'ın iki Gemini modelinin kodu çalındı",
-   "summary": "Saldırgan, bir çalışanın giriş bilgisiyle ilgili açığı kullanarak 24-25 Aralık'ta buluttaki bir test ortamına girdi ve iki yapay zekâ modelinin kodunu kopyaladı. Google erişimi kestiğini, müşteri veya kullanıcı verisine ulaşıldığına dair iz bulunmadığını söylüyor. Şirket kolluk kuvvetleriyle çalışıyor; ne kadar kod çalındığını açıklamadı.",
+   "title": "Petrol, İran haberiyle yaklaşık %6 sıçradı",
+   "summary": "New York Times, Başkan Trump'ın İran'a yeni saldırıları değerlendirdiğini yazdı; henüz verilmiş bir karar yok. Brent petrol perşembe sabahı 89 doların üzerine çıktı. Husilerin Suudi Arabistan'a saldırıları ve yılbaşı öncesinin düşük işlem hacmi de hareketi büyüttü. Petrol, 2021'den bu yana en büyük yıllık artışına gidiyor.",
+   "impact": "up",
+   "sector": "Enerji",
+   "tickers": [],
+   "source": "Business Recorder (Reuters)",
+   "url": "https://www.brecorder.com/news/40456135/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes"
+  },
+  {
+   "title": "ABD ithal rafine bakıra %15 gümrük vergisi getiriyor",
+   "summary": "Vergi 1 Ocak'ta başlıyor ve bir yıl sonra %30'a çıkacak. Cevher, konsantre ve hurda kapsam dışında. ABD'de üretim yapan bakır şirketleri açılış öncesinde yükseldi; Freeport-McMoRan %13'e yakın artıda. Vergi, bakır kullanan sanayi için maliyetin artması anlamına gelebilir.",
+   "impact": "up",
+   "sector": "Makro",
+   "tickers": [
+    "FCX",
+    "SCCO",
+    "HBM",
+    "TECK"
+   ],
+   "source": "Investing.com",
+   "url": "https://uk.investing.com/news/stock-market-news/premarket-movers-copper-miners-cybersecurity-stocks-rally-in-2026-final-session-5056197"
+  },
+  {
+   "title": "10 yıllık tahvil faizi yılı %5'in üzerinde bitirmeye hazırlanıyor",
+   "summary": "ABD'nin 10 yıllık tahvil faizi, petroldeki sıçramayla birlikte perşembe sabahı %5,14 civarına çıktı. Yıl bu düzeyde kapanırsa 2001'den beri ilk kez bir yıl %5'in üzerinde bitmiş olacak. Bu faiz konut kredilerini ve şirketlerin borçlanma maliyetini de etkiliyor.",
+   "impact": "down",
+   "sector": "Makro",
+   "tickers": [],
+   "source": "Quartz",
+   "url": "https://qz.com/treasury-10-year-yield-end-2026-above-5-123126"
+  },
+  {
+   "title": "Haber: FBI, Google'daki kod hırsızlığını araştırıyor",
+   "summary": "Financial Times'a göre Google, iki Gemini modelinin kodunun çalınmasını FBI'a bildirdi. FBI soruşturmayı ne doğruladı ne de yalanladı. Saldırganın, modelin asıl değerli parçası olan eğitilmiş ağırlıkları da alıp almadığı bilinmiyor; Google bu konuda bilgi vermedi. Kamuya açıklanmış bir şüpheli yok.",
    "impact": "down",
    "sector": "Yapay zekâ",
    "tickers": [
     "GOOGL"
    ],
-   "source": "Business Standard",
-   "url": "https://business-standard.com/technology/tech-news/google-reports-gemini-model-code-theft-in-cyberattack-here-s-what-happened-126123000124_1.html"
+   "source": "The Next Web",
+   "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft"
   },
   {
-   "title": "Yılın son büyük tahvil ihalesine ilgi zayıf kaldı",
-   "summary": "Hazine salı günü 44 milyar dolarlık 7 yıllık tahvili %4,985 faizle sattı. Gelen teklifler satılan miktarın 2,3 katında kaldı; önceki altı ihalenin ortalaması yaklaşık 2,5 kattı. Yabancı talebin göstergesi sayılan alıcı grubunun payı da düştü. Zayıf talep, devletin daha yüksek faizle borçlanması anlamına gelebilir.",
+   "title": "Çin'e çip satışını sınırlayan yasa yarın başlıyor",
+   "summary": "Yasa, Nvidia'nın Blackwell sınıfı çiplerinin Çinli alıcılara satışını yasaklıyor. H200 gibi daha alt düzey çipler için izin gerekecek. Çinli kullanıcıların bu çiplere bulut üzerinden erişimine dair kurallar 60 gün içinde yazılacak. Pekin daha önce kararlı karşı adımlar atacağı uyarısını yapmıştı.",
    "impact": "down",
-   "sector": "Makro",
-   "tickers": [],
-   "source": "Crypto Briefing",
-   "url": "https://cryptobriefing.com/treasury-7-year-note-auction-weak-demand/"
+   "sector": "Çip",
+   "tickers": [
+    "NVDA",
+    "AMD"
+   ],
+   "source": "H2S Media",
+   "url": "https://news.how2shout.com/chip-export-law-restricted-covered-chips/"
   },
   {
-   "title": "Petrol, stok artışı haberiyle geriledi",
-   "summary": "Brent petrol çarşamba sabahı erken saatlerde yaklaşık %1 düşerek 88 dolar civarına indi. Sektör verisi, ABD ham petrol stoklarının geçen hafta 8,5 milyon varil arttığını gösterdi; resmî rakam bugün açıklanıyor. Husiler Suudi Arabistan'da petrol tesislerini vurduklarını öne sürdü. Riyad saldırıları doğrulamadı, ancak bölgedeki gerginlik sürüyor.",
-   "impact": "down",
-   "sector": "Enerji",
-   "tickers": [],
-   "source": "Eastern Herald",
-   "url": "https://easternherald.com/market/brent-crude-oil-price-december-30-2026-us-crude-build-houthi-saudi/"
-  },
-  {
-   "title": "Haber: Oracle, OpenAI'ın çipleri için 16 milyar dolara yakın borçlanıyor",
-   "summary": "The Information'ın haberine göre Oracle, OpenAI'ın veri merkezleri için tasarladığı özel çipleri bu parayla satın alacak. Haber isimsiz kaynaklara dayanıyor; Reuters bilgiyi hemen doğrulayamadı. Anlaşma, yapay zekâ altyapısının giderek daha fazla borçla kurulduğuna yeni bir örnek.",
+   "title": "SpaceX ve Tesla, Anthropic'in yapay zekâsına yeniden erişiyor",
+   "summary": "New York Times, SpaceX çalışanlarının Grok'u eğitmek için Anthropic'in Claude modelini kullandığını yazdı. Elon Musk haberin anlatımına itiraz etti ve kısa kesintinin veri sahipliğiyle ilgili ayrı bir anlaşmazlıktan kaynaklandığını söyledi. Musk'a göre sorun birkaç günde çözüldü ve Tesla uzun vadeli bir anlaşma imzaladı.",
    "impact": "neutral",
    "sector": "Yapay zekâ",
    "tickers": [
-    "ORCL"
+    "TSLA",
+    "SPCX"
    ],
-   "source": "The Star (Reuters)",
-   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/30/oracle-borrowing-up-to-16-billion-to-buy-openai039s-jalapeo-chips-the-information-reports"
+   "source": "Rolling Out",
+   "url": "https://rollingout.com/2026/12/30/spacex-regains-anthropic-ai-access"
   },
   {
-   "title": "Çinli Moore Threads yeni yapay zekâ çipini tanıttı",
-   "summary": "Şirket, MTT S6000 adlı çipin büyük yapay zekâ modellerini eğitmek için tasarlandığını ve önceki modelin üç katı işlem gücü sunduğunu söylüyor. Üretim takvimi verilmedi. Tanıtım, ABD'nin Çin'e gelişmiş çip satışını sınırlayan yasasının 1 Ocak'ta yürürlüğe girmesinden birkaç gün önce geldi. Pekin yasaya karşılık vereceği uyarısında bulundu.",
-   "impact": "neutral",
-   "sector": "Çip",
-   "tickers": [
-    "NVDA"
-   ],
-   "source": "Fortune",
-   "url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect"
-  },
-  {
-   "title": "Moderna 1,3 milyar dolarlık ek ödemeden kurtuldu",
-   "summary": "ABD'de bir temyiz mahkemesi, Moderna'nın Covid aşısı patent uzlaşmasındaki ek ödemeyi yapmak zorunda olmadığına karar verdi. Mahkemeye göre şirket, aşıyı devletle yaptığı sözleşme kapsamında ürettiği için korunuyor. Moderna hissesi salı günü %6,9 yükseldi, davanın karşı tarafı Arbutus %18 düştü. Arbutus karara itiraz edebilir.",
+   "title": "Şirket birleşmeleri 2026'da 5,2 trilyon dolara ulaştı",
+   "summary": "LSEG verisine göre dünyada birleşme ve satın almaların toplam değeri bu yıl %15 arttı. Artışın büyük bölümü dev anlaşmalardan geldi; en hareketli alan teknoloji oldu. SpaceX'in xAI'ı 250 milyar dolara alması kayıtlardaki en büyük anlaşma. Bankacılar 2027'de de hareketli bir yıl bekliyor.",
    "impact": "up",
-   "sector": "Sağlık",
+   "sector": "Finans",
    "tickers": [
-    "MRNA",
-    "ABUS",
-    "ROIV"
+    "SPCX",
+    "CRWD",
+    "MRVL"
    ],
-   "source": "MarketScreener (Reuters)",
-   "url": "https://www.marketscreener.com/news/moderna-wins-us-appeal-avoids-1-3-billion-payment-in-arbutus-patent-settlement-ce7959d8da81f221"
-  },
-  {
-   "title": "Mahkeme tek hisseye bağlı süresiz vadeli işlemleri durdurdu",
-   "summary": "New York'ta bir federal yargıç, Kalshi, Coinbase ve Bitnomial'ın sunduğu bu ürünlere verilen onayı askıya aldı. Ürünler, vade tarihi olmadan ve borçla büyütülmüş tutarlarla hisse fiyatı üzerine işlem yapmaya izin veriyor. Şirketlerin işlemleri 5 Ocak'a kadar durdurması gerekiyor. Onayı veren kurum CFTC, karara itiraz edeceğini duyurdu.",
-   "impact": "down",
-   "sector": "Kripto",
-   "tickers": [
-    "COIN",
-    "CBOE"
-   ],
-   "source": "CoinCodex",
-   "url": "https://coincodex.com/article/97705/cftc-to-appeal-court-ruling-blocking-stock-perpetuals-on-kalshi-coinbase"
+   "source": "The Daily Record (Reuters)",
+   "url": "https://thedailyrecord.com/2026/12/31/megadeals-mergers-acquisitions-2027/"
   }
  ],
  "bigcaps": [
   {
-   "ticker": "GOOGL",
-   "name": "Alphabet",
-   "note": "Google'ın iki Gemini modelinin kodunun çalındığı açıklandı. Hisse salı günü %1,6 düştü, çarşamba sabahı açılış öncesinde de hafif ekside."
-  },
-  {
    "ticker": "NVDA",
    "name": "Nvidia",
-   "note": "Salı günü %1,2 geriledi. Çin'e çip satışını sınırlayan yasa cuma günü yürürlüğe giriyor."
+   "note": "Çarşamba günü yaklaşık %2,5 düştü. Blackwell çiplerinin Çin'e satışını yasaklayan yasa yarın yürürlüğe giriyor."
   },
   {
-   "ticker": "MU",
-   "name": "Micron",
-   "note": "Salı günü %4,5 düştü. Pentagon'un Çinli rakibi CXMT'yi kısıtlı şirketler listesinden çıkarması rekabet endişesini artırdı."
+   "ticker": "GOOGL",
+   "name": "Alphabet",
+   "note": "Financial Times'a göre FBI, iki Gemini modelinin kodunun çalınmasını araştırıyor. Hisse çarşamba günü %1,2 geriledi."
+  },
+  {
+   "ticker": "META",
+   "name": "Meta",
+   "note": "Çarşamba günü %2,3 düşerek büyük teknoloji hisseleri arasında en çok gerileyenlerden biri oldu."
+  },
+  {
+   "ticker": "FCX",
+   "name": "Freeport-McMoRan",
+   "note": "İthal rafine bakıra gümrük vergisi kararının ardından açılış öncesinde %13'e yakın yükseldi."
   },
   {
    "ticker": "CRWD",
    "name": "CrowdStrike",
-   "note": "Google'daki kod hırsızlığının ardından siber güvenlik hisseleri çarşamba sabahı açılış öncesinde yükseldi; CrowdStrike %3'ten fazla artıda."
-  },
-  {
-   "ticker": "ORCL",
-   "name": "Oracle",
-   "note": "OpenAI'ın özel çiplerini almak için 16 milyar dolara yakın borçlandığı bildirildi. Haber henüz bağımsız olarak doğrulanmadı."
+   "note": "Büyük şirketlerdeki güvenlik olaylarının ardından siber güvenlik hisseleri yükseliyor; CrowdStrike açılış öncesinde yaklaşık %3 artıda."
   },
   {
    "ticker": "TSLA",
    "name": "Tesla",
-   "note": "Dördüncü çeyrek teslimat raporu 2 Ocak'ta bekleniyor. Analist tahminleri, iki yıllık düşüşün ardından yıllık teslimatların yeniden artacağını gösteriyor."
+   "note": "Dördüncü çeyrek teslimat raporu 2 Ocak'ta bekleniyor. Şirketin derlediği analist ortalaması yaklaşık 482 bin araç; bu, 2023'teki yıllık rekorun çok az altında bir yıla işaret ediyor."
   }
  ],
  "calendar": [
   {
-   "day": "Çarşamba 30 Ara",
-   "items": [
-    "09:45: Chicago PMI (Aralık)",
-    "10:30: Haftalık petrol stokları",
-    "14:00: Fed'in 8-9 Aralık toplantısının tutanakları"
-   ]
-  },
-  {
    "day": "Perşembe 31 Ara",
    "items": [
     "08:30: Haftalık işsizlik başvuruları",
+    "10:30: Haftalık doğal gaz stokları",
     "14:00: Tahvil piyasası erken kapanıyor",
     "16:00: Borsada yılın son kapanışı"
    ]
@@ -156,7 +153,7 @@
    "day": "Cuma 1 Oca",
    "items": [
     "Yılbaşı: ABD borsaları kapalı",
-    "Çip ihracatı yasası yürürlüğe giriyor"
+    "Çip ihracatı yasası ve bakır vergisi yürürlüğe giriyor"
    ]
   },
   {
@@ -168,7 +165,6 @@
   {
    "day": "Pazartesi 4 Oca",
    "items": [
-    "Açılıştan önce: IonQ, S&P MidCap 400 endeksine; Axiom Solutions, S&P 500'e giriyor",
     "10:00: İnşaat harcamaları (Kasım)"
    ]
   },
@@ -176,12 +172,14 @@
    "day": "Salı 5 Oca",
    "items": [
     "10:00: ISM imalat endeksi (Aralık)",
-    "10:00: Açık iş sayısı, JOLTS (Kasım)"
+    "10:00: Açık iş sayısı, JOLTS (Kasım)",
+    "13:00: AMD'nin CES basın toplantısı"
    ]
   },
   {
    "day": "Çarşamba 6 Oca",
    "items": [
+    "CES teknoloji fuarı Las Vegas'ta başlıyor (9 Ocak'a kadar)",
     "08:15: ADP özel sektör istihdamı (Aralık)",
     "Kapanıştan sonra: Constellation Brands bilançosu"
    ]
@@ -190,6 +188,7 @@
    "day": "Perşembe 7 Oca",
    "items": [
     "08:30: Haftalık işsizlik başvuruları",
+    "08:30: Dış ticaret dengesi (Kasım)",
     "10:00: ISM hizmet endeksi (Aralık)"
    ]
   },
@@ -235,40 +234,40 @@
  ],
  "audio": [
   {
-   "en": "Good morning. Here is the U.S. market summary for Wednesday, December thirtieth.",
-   "tr": "Günaydın. 30 Aralık Çarşamba gününün ABD piyasa özeti."
+   "en": "Good morning. Here is the U.S. market summary for Thursday, December thirty-first, the last trading day of the year.",
+   "tr": "Günaydın. Yılın son işlem günü olan 31 Aralık Perşembe gününün ABD piyasa özeti."
   },
   {
-   "en": "Wall Street fell for a second day on Tuesday. The S&P 500 lost about zero point three percent.",
-   "tr": "Wall Street salı günü ikinci kez üst üste düştü. S&P 500 yaklaşık %0,3 geriledi."
+   "en": "Wall Street fell for a third day on Wednesday. The S&P 500 lost about zero point eight percent.",
+   "tr": "Wall Street çarşamba günü üçüncü kez üst üste düştü. S&P 500 yaklaşık %0,8 geriledi."
   },
   {
-   "en": "Big technology and chip stocks led the decline. Micron fell four and a half percent.",
-   "tr": "Düşüşte büyük teknoloji ve çip hisseleri öne çıktı. Micron %4,5 geriledi."
+   "en": "The index is still up about seven percent for the year.",
+   "tr": "Endeks yılbaşından bu yana yine de yaklaşık %7 artıda."
   },
   {
-   "en": "The Federal Reserve publishes the minutes of its December meeting today at two p.m. Eastern.",
-   "tr": "Fed, aralık toplantısının tutanaklarını bugün ABD Doğu saatiyle 14:00'te yayımlıyor."
+   "en": "Minutes from the Federal Reserve show that almost all officials expect more rate hikes.",
+   "tr": "Fed tutanakları, üyelerin neredeyse tamamının yeni faiz artışları beklediğini gösteriyor."
   },
   {
-   "en": "Markets see a more than eighty percent chance of another rate hike in January.",
-   "tr": "Piyasa, ocak ayında yeni bir faiz artışına %80'in üzerinde olasılık veriyor."
+   "en": "Oil jumped about six percent this morning after a report that the U.S. is weighing new strikes on Iran.",
+   "tr": "Petrol, ABD'nin İran'a yeni saldırıları değerlendirdiği haberiyle bu sabah yaklaşık %6 sıçradı."
   },
   {
-   "en": "Google says an attacker copied code from two of its Gemini A.I. models.",
-   "tr": "Google, bir saldırganın iki Gemini yapay zekâ modelinin kodunu kopyaladığını açıkladı."
+   "en": "No final decision has been made. Brent crude is above eighty-nine dollars a barrel.",
+   "tr": "Henüz kesin bir karar yok. Brent petrolün varili 89 doların üzerinde."
   },
   {
-   "en": "The company sees no sign that customer or user data was reached.",
-   "tr": "Şirket, müşteri veya kullanıcı verisine ulaşıldığına dair iz görmüyor."
+   "en": "The U.S. will put a fifteen percent tariff on imported refined copper, starting tomorrow.",
+   "tr": "ABD, yarından itibaren ithal rafine bakıra %15 gümrük vergisi uygulayacak."
   },
   {
-   "en": "Demand was weak at the year's last big Treasury auction, a sale of forty-four billion dollars of seven-year notes.",
-   "tr": "Yılın son büyük tahvil ihalesinde talep zayıf kaldı. Hazine 44 milyar dolarlık 7 yıllık tahvil sattı."
+   "en": "Copper miners rose before the opening bell. Freeport-McMoRan gained nearly thirteen percent.",
+   "tr": "Bakır madencileri açılış öncesinde yükseldi. Freeport-McMoRan %13'e yakın arttı."
   },
   {
-   "en": "Oil is lower this morning. Brent crude is near eighty-eight dollars a barrel after a report of rising U.S. stockpiles.",
-   "tr": "Petrol bu sabah ekside. ABD stoklarının arttığı haberinin ardından Brent'in varili 88 dolar civarında."
+   "en": "The ten-year Treasury yield is near five point one four percent. It may end a year above five percent for the first time since two thousand one.",
+   "tr": "10 yıllık tahvil faizi %5,14 civarında. 2001'den beri ilk kez bir yılı %5'in üzerinde bitirebilir."
   },
   {
    "en": "That is the summary for today. This is news, not investment advice.",
@@ -277,64 +276,60 @@
  ],
  "sources": [
   {
-   "title": "Pittsburgh Post-Gazette (AP): Wall Street ikinci günü de ekside kapattı",
-   "url": "https://www.post-gazette.com/business/economy/stock-markets-today-december-29-2026-V27NEM334B3E5T2WCBUPFT24R4/"
+   "title": "Eurasia Business News: Wall Street üçüncü günü de düşüşle kapattı",
+   "url": "https://eurasiabusinessnews.com/2026/12/31/stock-market-today-december-30-2026-wall-street-falls-for-a-third-day-after-hawkish-fed-minutes/"
   },
   {
-   "title": "investingLive: Gözler bugün açıklanacak Fed tutanaklarında",
-   "url": "https://investinglive.com/central-banks/fed-minutes-preview-three-things-to-watch-as-markets-bet-on-a-january-rate-hike/"
+   "title": "CEO Economy: Fed tutanakları: Üyelerin neredeyse tamamı yeni faiz artışı bekliyor",
+   "url": "https://ceoeconomy.com/article/fed-minutes-show-nearly-all-officials-back-more-rate-hikes-some-weighe"
   },
   {
-   "title": "Business Standard: Google'ın iki Gemini modelinin kodu çalındı",
-   "url": "https://business-standard.com/technology/tech-news/google-reports-gemini-model-code-theft-in-cyberattack-here-s-what-happened-126123000124_1.html"
+   "title": "Business Recorder (Reuters): Petrol, İran haberiyle yaklaşık %6 sıçradı",
+   "url": "https://www.brecorder.com/news/40456135/oil-prices-up-6-after-report-that-us-is-weighing-new-iran-strikes"
   },
   {
-   "title": "Crypto Briefing: Yılın son büyük tahvil ihalesine ilgi zayıf kaldı",
-   "url": "https://cryptobriefing.com/treasury-7-year-note-auction-weak-demand/"
+   "title": "Investing.com: ABD ithal rafine bakıra %15 gümrük vergisi getiriyor",
+   "url": "https://uk.investing.com/news/stock-market-news/premarket-movers-copper-miners-cybersecurity-stocks-rally-in-2026-final-session-5056197"
   },
   {
-   "title": "Eastern Herald: Petrol, stok artışı haberiyle geriledi",
-   "url": "https://easternherald.com/market/brent-crude-oil-price-december-30-2026-us-crude-build-houthi-saudi/"
+   "title": "Quartz: 10 yıllık tahvil faizi yılı %5'in üzerinde bitirmeye hazırlanıyor",
+   "url": "https://qz.com/treasury-10-year-yield-end-2026-above-5-123126"
   },
   {
-   "title": "The Star (Reuters): Haber: Oracle, OpenAI'ın çipleri için 16 milyar dolara yakın borçlanıyor",
-   "url": "https://www.thestar.com.my/tech/tech-news/2026/12/30/oracle-borrowing-up-to-16-billion-to-buy-openai039s-jalapeo-chips-the-information-reports"
+   "title": "The Next Web: Haber: FBI, Google'daki kod hırsızlığını araştırıyor",
+   "url": "https://thenextweb.com/news/fbi-investigates-google-gemini-code-theft"
   },
   {
-   "title": "Fortune: Çinli Moore Threads yeni yapay zekâ çipini tanıttı",
-   "url": "https://fortune.com/2026/12/30/one-of-chinas-budding-nvidia-challengers-debuts-a-new-ai-training-chip-just-days-before-new-export-controls-take-effect"
+   "title": "H2S Media: Çin'e çip satışını sınırlayan yasa yarın başlıyor",
+   "url": "https://news.how2shout.com/chip-export-law-restricted-covered-chips/"
   },
   {
-   "title": "MarketScreener (Reuters): Moderna 1,3 milyar dolarlık ek ödemeden kurtuldu",
-   "url": "https://www.marketscreener.com/news/moderna-wins-us-appeal-avoids-1-3-billion-payment-in-arbutus-patent-settlement-ce7959d8da81f221"
+   "title": "Rolling Out: SpaceX ve Tesla, Anthropic'in yapay zekâsına yeniden erişiyor",
+   "url": "https://rollingout.com/2026/12/30/spacex-regains-anthropic-ai-access"
   },
   {
-   "title": "CoinCodex: Mahkeme tek hisseye bağlı süresiz vadeli işlemleri durdurdu",
-   "url": "https://coincodex.com/article/97705/cftc-to-appeal-court-ruling-blocking-stock-perpetuals-on-kalshi-coinbase"
+   "title": "The Daily Record (Reuters): Şirket birleşmeleri 2026'da 5,2 trilyon dolara ulaştı",
+   "url": "https://thedailyrecord.com/2026/12/31/megadeals-mergers-acquisitions-2027/"
   },
   {
-   "title": "KFGO (Reuters): Vadeli işlemler ve açılış öncesi hareketler",
-   "url": "https://kfgo.com/2026/12/30/wall-st-futures-subdued-as-ai-jitters-persist-fed-minutes-on-tap/"
+   "title": "Invezz: Açılış öncesi görünüm",
+   "url": "https://invezz.com/news/2026/12/31/dow-futures-crash-over-290-points-5-things-to-know-before-wall-street-opens/"
   },
   {
-   "title": "StockTitan: Salı seansının özeti",
-   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+   "title": "SRN News (Reuters): Bakır vergisi",
+   "url": "https://srnnews.com/trump-signs-proclamation-imposing-15-import-duty-on-refined-copper-from-january-1/"
   },
   {
-   "title": "TipRanks: Siber güvenlik hisseleri",
-   "url": "https://www.tipranks.com/news/article/why-cybersecurity-stocks-okta-crowdstrike-and-palo-alto-are-climbing-wednesday-and-what-wall-street-sees-next"
+   "title": "The Storm Media: Çip yasası ve Pekin'in tutumu",
+   "url": "https://world.storm.mg/articles/1196227"
   },
   {
-   "title": "Invezz: Tesla teslimat beklentisi",
-   "url": "https://invezz.com/news/2026/12/30/why-tesla-shares-are-up-on-wednesday/"
+   "title": "EVXL: Tesla teslimat beklentisi",
+   "url": "https://evxl.co/2026/12/30/tesla-own-q4-consensus-481871-short-of-record-year/"
   },
   {
-   "title": "Decrypt: Süresiz vadeli işlem kararı",
-   "url": "https://decrypt.co/385762/cftc-overstepped-approving-stock-perps-kalshi-coinbase"
-  },
-  {
-   "title": "Finviz: Ekonomik takvim",
-   "url": "https://finviz.com/calendar/economic?dateFrom=2026-12-28"
+   "title": "Global-View: Günün takvimi",
+   "url": "https://global-view.com/market-desk/us-session-ahead-year-end-oil-jump/"
   },
   {
    "title": "Admiral Markets: 4-8 Ocak haftasının takvimi",
