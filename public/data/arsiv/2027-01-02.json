@@ -1,0 +1,325 @@
+{
+ "date": "2027-01-02",
+ "asOfLabel": "2 Oca 2027 Cumartesi · 08:25 (ABD Doğu) · hafta sonu özeti",
+ "headline": "ABD ve İsrail İran'a saldırıları yeniden başlattı; gözler pazartesi petrol ve borsada",
+ "summary": "ABD ve İsrail cuma akşamı İran'ı yeniden vurmaya başladı, İran da İsrail'e ve Körfez ülkelerine füze ve insansız hava araçlarıyla karşılık verdi. Piyasalar kapalı olduğu için ilk tam tepki pazartesi görülecek; analistler petrolde sert bir yükseliş bekliyor. S&P 500 yılın son haftasını yaklaşık %2,2 düşüşle kapatmıştı. Yeni haftanın en önemli verisi cuma günkü istihdam raporu.",
+ "news": [
+  {
+   "title": "ABD ve İsrail, İran'a saldırıları yeniden başlattı",
+   "summary": "ABD saatiyle cuma akşamı başlayan saldırılarda Tahran dahil birçok kentte patlamalar bildirildi. Trump, İran'ın dini liderinin de hedef alındığını söyledi; akıbeti doğrulanmadı. İran, İsrail'e ve Körfez'e füze ve insansız hava araçlarıyla karşılık verdi. İran, Kuveyt ve Dubai'den can kaybı haberleri geldi. Durum hızla değişiyor.",
+   "impact": "down",
+   "sector": "Makro",
+   "tickers": [],
+   "source": "ABC News (Avustralya)",
+   "url": "https://abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+  },
+  {
+   "title": "Petrolde pazartesi için sert yükseliş bekleniyor",
+   "summary": "Brent petrol perşembe günü %7,1 artışla 90,33 dolara çıkmıştı. Hafta sonu işlem yapılan IG platformunda ABD petrolü yaklaşık %8 daha yükseldi; bu resmi bir kapanış fiyatı değil. Devrim Muhafızları, tankerlerin Körfez'deki petrol terminallerine yanaşmasını yasakladığını duyurdu. Bazı analistler varil fiyatının 100 dolara ulaşabileceğini söylüyor.",
+   "impact": "up",
+   "sector": "Enerji",
+   "tickers": [],
+   "source": "TimesLIVE (Reuters)",
+   "url": "https://www.timeslive.co.za/news/world/2027-01-02-renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/"
+  },
+  {
+   "title": "Wall Street yılın son haftasını kayıpla kapattı",
+   "summary": "Dört işlem gününün tamamında düşüş vardı: S&P 500 haftayı yaklaşık %2,2, Nasdaq yaklaşık %2,8 aşağıda bitirdi. Çip hisseleri %5 geriledi, siber güvenlik hisseleri ise öne çıktı. Endeksler İran'a saldırı endişesi ve yükselen tahvil faizinin baskısındaydı. 2026'nın tamamında S&P 500 yaklaşık %6 kazandırdı.",
+   "impact": "down",
+   "sector": "Borsa",
+   "tickers": [
+    "PANW"
+   ],
+   "source": "Red Sail Trading",
+   "url": "https://redsailtrade.substack.com/p/red-sail-trading-weekend-report-6"
+  },
+  {
+   "title": "Fed tutanakları: Yetkililerin çoğu yeni faiz artışı bekliyor",
+   "summary": "Aralık toplantısının notlarına göre neredeyse bütün yetkililer faizin daha da artmasını olası görüyor. Çoğu, enflasyonu %2 hedefine indirme çabasının yerinde saydığını düşünüyor. Fed faizi aralıkta %4,00-4,25 aralığına çıkarmıştı. Sıradaki karar 27 Ocak'ta; petroldeki yeni artış enflasyon kaygısını büyütebilir.",
+   "impact": "down",
+   "sector": "Makro",
+   "tickers": [],
+   "source": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/fed-minutes-december-2026/"
+  },
+  {
+   "title": "Çin'e çip satışını kısıtlayan yasa yürürlüğe girdi",
+   "summary": "Kongre'den geçen yasa, Trump imzalamadığı ve veto etmediği için 1 Ocak'ta kendiliğinden yasalaştı. Nvidia'nın Blackwell çiplerinin Çin'e satışı yasaklanıyor; diğer kuralların çoğu zamana yayılacak. Pekin karşı adım atacağını söyledi, ancak henüz somut bir önlem açıklamadı. Çin'in askıdaki nadir toprak kısıtlamaları 10 Ocak'ta geri dönebilir.",
+   "impact": "down",
+   "sector": "Çip",
+   "tickers": [
+    "NVDA",
+    "AMD",
+    "AVGO",
+    "ASML"
+   ],
+   "source": "Unbiased Headlines",
+   "url": "https://unbiasedheadlines.com/article/chip-export-curbs-on-china-became-law-jan-1-without-trumps-signature"
+  },
+  {
+   "title": "Kanada'dan gelen otomobillere vergi %35'e çıkıyor",
+   "summary": "Trump, Kanada yapımı otomobiller ve temel parçalar için gümrük vergisini %25'ten %35'e yükseltme kararı aldı. Başlangıç tarihi henüz belli değil. Ticaret anlaşmasına uyan araçlarda vergi yalnız ABD dışında üretilen kısma uygulanacak. Kanada Başbakanı Carney kararı haksız buldu. En çok etkilenebilecek şirketler arasında Toyota ve Honda gösteriliyor.",
+   "impact": "down",
+   "sector": "Makro",
+   "tickers": [
+    "TM",
+    "HMC",
+    "GM",
+    "F",
+    "STLA"
+   ],
+   "source": "Stock Analysis",
+   "url": "https://stockanalysis.com/news/trump-raises-canadian-auto-tariffs-to-35/"
+  },
+  {
+   "title": "Tesla'nın teslimat raporu bekleniyor, rekor sınırda",
+   "summary": "Tesla'nın dördüncü çeyrek teslimatlarını bu günlerde açıklaması bekleniyor. Şirketin 2023'teki yıllık rekorunu geçmesi için son çeyrekte 483.900'den fazla araç teslim etmesi gerekiyor. Analistlerin ortalama tahmini bu sayının biraz altında. Tesla 2025'te yaklaşık 1,64 milyon araç teslim etmiş, yılı %9 düşüşle kapatmıştı.",
+   "impact": "neutral",
+   "sector": "Teknoloji",
+   "tickers": [
+    "TSLA"
+   ],
+   "source": "Electrek",
+   "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/"
+  },
+  {
+   "title": "BYD 2026'da yerinde saydı, yurt dışı satışları sıçradı",
+   "summary": "Çinli üretici 2026'da yaklaşık 4,6 milyon elektrikli ve hibrit araç sattı; bu, bir önceki yılla neredeyse aynı. Çin'deki satışlar yaklaşık %23 düşerken yurt dışı satışlar %76,5 arttı. Tablo, Çin'deki fiyat rekabetinin sertleştiğini ve Tesla'nın diğer pazarlarda daha güçlü bir rakiple karşılaştığını gösteriyor.",
+   "impact": "neutral",
+   "sector": "Teknoloji",
+   "tickers": [
+    "TSLA"
+   ],
+   "source": "The Boston Report",
+   "url": "https://thebostonreport.com/2027/01/02/byd-2026-sales-flat"
+  },
+  {
+   "title": "Apple 2026'da büyük teknoloji şirketlerini geride bıraktı",
+   "summary": "Apple hissesi yılı yaklaşık %24 artışla kapattı ve yedi büyük teknoloji şirketi arasında ilk sırayı aldı. Aynı grupta Nvidia, Tesla, Alphabet ve Microsoft yılı ekside bitirdi. Şirketin başına eylülde Tim Cook'un yerine John Ternus geçmişti. Pahalanan bellek çipleri ise Apple'ın kâr marjını baskılıyor.",
+   "impact": "up",
+   "sector": "Teknoloji",
+   "tickers": [
+    "AAPL",
+    "NVDA",
+    "MSFT",
+    "GOOGL"
+   ],
+   "source": "iThinkDifferent",
+   "url": "https://www.ithinkdiff.com/apple-stock-2026-magnificent-seven/"
+  }
+ ],
+ "bigcaps": [
+  {
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "note": "Yeni yasa Blackwell çiplerinin Çin'e satışını yasaklıyor. Reuters'a konuşan kaynaklara göre şirket, Çin'e satmasına izin verilen dört çipin sevkiyatını da durduruyor; Nvidia yorum yapmadı."
+  },
+  {
+   "ticker": "TSLA",
+   "name": "Tesla",
+   "note": "Dördüncü çeyrek teslimat raporu bekleniyor. Yıllık rekorun kırılıp kırılmayacağı birkaç bin araçlık farka bağlı."
+  },
+  {
+   "ticker": "AAPL",
+   "name": "Apple",
+   "note": "Hisse 2026'yı yaklaşık %24 artışla bitirdi ve büyük teknoloji şirketleri arasında yılın en çok yükseleni oldu."
+  },
+  {
+   "ticker": "TM",
+   "name": "Toyota",
+   "note": "Kanada'daki fabrikalarından ABD'ye araç gönderdiği için %35'lik yeni gümrük vergisinden en çok etkilenebilecek üreticiler arasında gösteriliyor."
+  }
+ ],
+ "calendar": [
+  {
+   "day": "Cumartesi 2 Oca",
+   "items": [
+    "09:00: Trump'ın İran konulu basın toplantısı",
+    "Tesla'nın 4. çeyrek teslimat raporu bekleniyor"
+   ]
+  },
+  {
+   "day": "Pazartesi 4 Oca",
+   "items": [
+    "09:30: Yılın ilk işlem günü başlıyor",
+    "10:00: İnşaat harcamaları (Kasım)"
+   ]
+  },
+  {
+   "day": "Salı 5 Oca",
+   "items": [
+    "10:00: ISM imalat endeksi (Aralık)",
+    "10:00: Açık iş sayısı, JOLTS (Kasım)",
+    "13:00: AMD'nin CES basın toplantısı",
+    "18:00: Intel'in CES sunumu"
+   ]
+  },
+  {
+   "day": "Çarşamba 6 Oca",
+   "items": [
+    "CES teknoloji fuarı Las Vegas'ta başlıyor",
+    "08:15: ADP özel sektör istihdamı (Aralık)",
+    "Kapanıştan sonra: Constellation Brands bilançosu"
+   ]
+  },
+  {
+   "day": "Perşembe 7 Oca",
+   "items": [
+    "08:30: Haftalık işsizlik başvuruları",
+    "08:30: Dış ticaret dengesi (Kasım)",
+    "10:00: ISM hizmet endeksi (Aralık)"
+   ]
+  },
+  {
+   "day": "Cuma 8 Oca",
+   "items": [
+    "08:30: İstihdam raporu (Aralık)",
+    "10:00: Michigan tüketici güveni (Ocak, ilk veri)"
+   ]
+  },
+  {
+   "day": "Salı 12 Oca",
+   "items": [
+    "Delta Air Lines bilançosu"
+   ]
+  },
+  {
+   "day": "Çarşamba 13 Oca",
+   "items": [
+    "08:30: Tüketici enflasyonu, TÜFE (Aralık)"
+   ]
+  },
+  {
+   "day": "Perşembe 14 Oca",
+   "items": [
+    "08:30: Üretici enflasyonu, ÜFE (Aralık)",
+    "Açılıştan önce: JPMorgan, Morgan Stanley ve Citigroup bilançoları"
+   ]
+  },
+  {
+   "day": "Cuma 15 Oca",
+   "items": [
+    "08:30: Perakende satışlar (Aralık)",
+    "Açılıştan önce: Bank of America bilançosu"
+   ]
+  },
+  {
+   "day": "Çarşamba 27 Oca",
+   "items": [
+    "14:00: Fed faiz kararı"
+   ]
+  }
+ ],
+ "audio": [
+  {
+   "en": "Here is the weekend market summary for Saturday, January second. U.S. markets are closed until Monday.",
+   "tr": "2 Ocak Cumartesi, hafta sonu piyasa özeti. ABD borsaları pazartesiye kadar kapalı."
+  },
+  {
+   "en": "The United States and Israel restarted strikes on Iran on Friday evening.",
+   "tr": "ABD ve İsrail cuma akşamı İran'a saldırıları yeniden başlattı."
+  },
+  {
+   "en": "Iran answered with missiles and drones aimed at Israel and the Gulf.",
+   "tr": "İran, İsrail'e ve Körfez'e yönelik füze ve insansız hava araçlarıyla karşılık verdi."
+  },
+  {
+   "en": "Analysts expect oil to open sharply higher on Monday. Brent crude closed at about ninety dollars on Thursday.",
+   "tr": "Analistler petrolün pazartesi sert yükselişle açılmasını bekliyor. Brent perşembe günü yaklaşık 90 dolardan kapanmıştı."
+  },
+  {
+   "en": "Wall Street lost ground in the last week of the year. The S&P 500 fell about two point two percent.",
+   "tr": "Wall Street yılın son haftasında geriledi. S&P 500 yaklaşık %2,2 düştü."
+  },
+  {
+   "en": "Chip stocks fell five percent for the week.",
+   "tr": "Çip hisseleri haftalık %5 düştü."
+  },
+  {
+   "en": "Minutes from the December Fed meeting show that almost all officials see more rate increases as likely.",
+   "tr": "Fed'in aralık tutanaklarına göre neredeyse bütün yetkililer yeni faiz artışlarını olası görüyor."
+  },
+  {
+   "en": "The next Fed decision is on January twenty-seventh.",
+   "tr": "Fed'in sıradaki kararı 27 Ocak'ta."
+  },
+  {
+   "en": "A new law that limits chip sales to China took effect on January first. It bars sales of Nvidia's Blackwell chips.",
+   "tr": "Çin'e çip satışını kısıtlayan yeni yasa 1 Ocak'ta yürürlüğe girdi. Yasa, Nvidia'nın Blackwell çiplerinin satışını yasaklıyor."
+  },
+  {
+   "en": "The December jobs report comes out next Friday.",
+   "tr": "Aralık ayı istihdam raporu gelecek cuma açıklanacak."
+  },
+  {
+   "en": "That is the summary for today. This is news, not investment advice.",
+   "tr": "Bugünün özeti bu kadar. Bu bir haberdir, yatırım tavsiyesi değildir."
+  }
+ ],
+ "sources": [
+  {
+   "title": "ABC News (Avustralya): ABD ve İsrail, İran'a saldırıları yeniden başlattı",
+   "url": "https://abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110"
+  },
+  {
+   "title": "TimesLIVE (Reuters): Petrolde pazartesi için sert yükseliş bekleniyor",
+   "url": "https://www.timeslive.co.za/news/world/2027-01-02-renewed-attacks-on-iran-put-fresh-upward-pressure-on-oil-prices/"
+  },
+  {
+   "title": "Red Sail Trading: Wall Street yılın son haftasını kayıpla kapattı",
+   "url": "https://redsailtrade.substack.com/p/red-sail-trading-weekend-report-6"
+  },
+  {
+   "title": "Stock Analysis: Fed tutanakları: Yetkililerin çoğu yeni faiz artışı bekliyor",
+   "url": "https://stockanalysis.com/news/fed-minutes-december-2026/"
+  },
+  {
+   "title": "Unbiased Headlines: Çin'e çip satışını kısıtlayan yasa yürürlüğe girdi",
+   "url": "https://unbiasedheadlines.com/article/chip-export-curbs-on-china-became-law-jan-1-without-trumps-signature"
+  },
+  {
+   "title": "Stock Analysis: Kanada'dan gelen otomobillere vergi %35'e çıkıyor",
+   "url": "https://stockanalysis.com/news/trump-raises-canadian-auto-tariffs-to-35/"
+  },
+  {
+   "title": "Electrek: Tesla'nın teslimat raporu bekleniyor, rekor sınırda",
+   "url": "https://electrek.co/2026/12/28/tesla-q4-2026-deliveries-483900-record/"
+  },
+  {
+   "title": "The Boston Report: BYD 2026'da yerinde saydı, yurt dışı satışları sıçradı",
+   "url": "https://thebostonreport.com/2027/01/02/byd-2026-sales-flat"
+  },
+  {
+   "title": "iThinkDifferent: Apple 2026'da büyük teknoloji şirketlerini geride bıraktı",
+   "url": "https://www.ithinkdiff.com/apple-stock-2026-magnificent-seven/"
+  },
+  {
+   "title": "The National: Saldırıların petrole etkisi",
+   "url": "https://www.thenationalnews.com/business/energy/2027/01/02/oil-prices-expected-to-surge-further-after-latest-strikes-on-iran/"
+  },
+  {
+   "title": "NPR Illinois: Trump'ın basın toplantısı",
+   "url": "https://www.nprillinois.org/2027-01-02/trump-to-hold-news-conference-on-renewed-attacks-on-iran"
+  },
+  {
+   "title": "BLS: Ocak 2027 veri takvimi",
+   "url": "https://www.bls.gov/schedule/2027/01_sched_list.htm"
+  },
+  {
+   "title": "Earnings Whispers: Ekonomik takvim",
+   "url": "https://www.earningswhispers.com/economic-calendar/20270104"
+  },
+  {
+   "title": "Finviz: 4-8 Ocak haftası",
+   "url": "https://finviz.com/news/437086/the-week-ahead-december-jobs-report-kicks-off-2027"
+  },
+  {
+   "title": "Stock Titan: CES 2027 sunum saatleri",
+   "url": "https://www.stocktitan.net/articles/ces-2027-dates-keynote-schedule-amd-intel-nvidia"
+  },
+  {
+   "title": "Admiral Markets: Ocak bilanço tarihleri",
+   "url": "https://admiralmarkets.com/analytics/traders-blog/earnings-season-january-2027"
+  }
+ ]
+}
